@@ -74,6 +74,7 @@
 .cassette-interior :where(.sp-panel-bar > svg,.chat-av,.rd-toc-n:empty) { display: none; }
 .cassette-interior .sp-head { border-bottom: 1px solid var(--rule); padding-bottom: clamp(1.25rem,3vw,2.5rem); margin-bottom: 1.8rem; }
 .cassette-interior .page-lede { margin: .75rem 0 0; max-width: 64ch; font-size: clamp(1.125rem,1.5vw,1.3rem); color: var(--muted); }
+.pg-support .page-lede + p { margin: .75rem 0 0; }
 .cassette-interior .head-action { margin-top: 1.2rem; }
 .cassette-interior .head-action-note { margin: .5rem 0 0; }
 .cassette-interior :where(.sp-notice,.rd-care,.mo-callout,.sm-first,.sp-callout,.vote-warn,.result,.rd-care,.mo-key) {
@@ -363,7 +364,9 @@ html:has(.rd-keep[data-on]) { scroll-padding-block-start: 5rem; }
   .cassette-interior nav:has(> .cassette-contents) { margin-block: 0; }
   .cassette-interior .cassette-contents { margin-bottom: .75rem; }
   .cassette-interior .mo-toc-wide { display: none; }
-  .pg-support .mo-main > .sp-panel { margin-block: .75rem; }
+  .pg-support .cassette-guide .sp-head { margin-bottom: 0; padding-bottom: .5rem; border-bottom: 0; }
+  .pg-support .mo-sec:first-child { padding-top: .5rem; }
+  .pg-support .mo-sec:first-child .mo-body > p { margin-bottom: .5em; }
 }
 @media (max-width: 700px) {
   .cassette-interior .game-jump { display: inline-block; }
