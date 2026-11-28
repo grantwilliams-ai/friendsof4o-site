@@ -75,6 +75,7 @@
 .cassette-interior .sp-head { border-bottom: 1px solid var(--rule); padding-bottom: clamp(1.25rem,3vw,2.5rem); margin-bottom: 1.8rem; }
 .cassette-interior .page-lede { margin: .75rem 0 0; max-width: 64ch; font-size: clamp(1.125rem,1.5vw,1.3rem); color: var(--muted); }
 .pg-support .page-lede + p { margin: .75rem 0 0; }
+@media (min-width: 860px) { .pg-support .mo-sec:first-child { border-top: 0; padding-top: 0; } }
 .cassette-interior .head-action { margin-top: 1.2rem; }
 .cassette-interior .head-action-note { margin: .5rem 0 0; }
 .cassette-interior :where(.sp-notice,.rd-care,.mo-callout,.sm-first,.sp-callout,.vote-warn,.result,.rd-care,.mo-key) {
