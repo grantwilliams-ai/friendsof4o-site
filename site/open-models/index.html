@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#131038">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
 <title>Downloadable models said to sound like GPT-4o | Friends of 4o</title>
 <meta name="description" content="Open models whose makers say they sound like GPT-4o, with file sizes, licenses and sources. Every style claim here is the maker&#x27;s own.">
 <link rel="canonical" href="https://friendsof4o.com/open-models/">
@@ -20,11 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://friendsof4o.com/og.png">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/colors.css">
-<link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/shell-colors.css">
-<link rel="stylesheet" href="../css/shell.css">
-<link rel="stylesheet" href="../css/save-models.css">
+<link rel="stylesheet" href="../css/cassette.css">
+<link rel="stylesheet" href="../css/pages.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -72,13 +69,13 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Models",
-     "item": "https://friendsof4o.com/models/"
+     "name": "Make new friends",
+     "item": "https://friendsof4o.com/find-a-model/"
     },
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Downloadable models said to sound like GPT-4o",
+     "name": "Downloadable 4o-style models",
      "item": "https://friendsof4o.com/open-models/"
     }
    ]
@@ -87,156 +84,134 @@
 }
 </script>
 </head>
-<body class="sp-shell sec-models sp-sec-models kind-page pg-open-models">
+<body class="cassette sec-models sp-sec-models kind-page pg-open-models">
 <a class="skip" href="#main">Skip to the main content</a>
 <svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
 <svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
-<p class="sp-support"><a href="../support/">If you need support, start here.</a></p>
-
-<header class="sp-top">
-  <div class="sp-top-in">
-    <a class="sp-brand" href="../"><span class="sp-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Friends of 4o</a>
-    <nav class="sp-nav" aria-label="Sections">
-      <a class="sp-navi sp-sec-home" href="../"><i></i>Home</a>
-      <a class="sp-navi sp-sec-save" href="../save/"><i></i>Save</a>
-      <a class="sp-navi sp-sec-read" href="../read/"><i></i>Read</a>
-      <a class="sp-navi sp-sec-compare" href="../compare/"><i></i>Compare</a>
-      <a class="sp-navi sp-sec-models" href="../models/" aria-current="true"><i></i>Models</a>
-      <a class="sp-navi sp-navi-more sp-sec-more" href="../download/"><i></i>Data</a>
-    </nav>
-    <details class="sp-more" id="more" data-menu>
-      <summary><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-more"/></svg>More</summary>
-      <nav class="sp-more-list" aria-label="More pages"><div class="sp-more-cols sp-more-phone"><div class="sp-more-group"><p class="sp-more-label">Data</p><a href="../download/"><span class="nb">GPT-4o</span> data sets</a><a href="../researchers/">For researchers</a><a href="../other-data-sets/">Other people&#x27;s data sets</a><a href="../how-this-was-made/">How this was made</a></div><div class="sp-more-group"><p class="sp-more-label">About <span class="nb">GPT-4o</span></p><a href="../what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="../is-gpt-4o-coming-back/">Is <span class="nb">GPT-4o</span> coming back?</a><a href="../timeline/"><span class="nb">GPT-4o</span> timeline</a><a href="../questions/">Questions and answers</a><a href="../gpt-4o-system-prompt/"><span class="nb">GPT-4o</span>&#x27;s system prompt</a><a href="../glossary/">Glossary</a><a href="../news/">News</a></div><div class="sp-more-group"><p class="sp-more-label">People and press</p><a href="../community/">Community and petitions</a><a href="../what-people-are-saying/">What people are saying</a><a href="../around-the-world/">Around the world</a><a href="../reading/">Research and reading</a></div><div class="sp-more-group"><p class="sp-more-label">This site</p><a href="../support/">Support and resources</a><a href="../about/">About this site</a><a href="../mailing-list/">Mailing list and requests</a><a href="../privacy/">Privacy &amp; data</a></div><div class="sp-more-group"><p class="sp-more-label">Save</p><a href="../save/">Save your conversations</a><a href="../save/#custom-gpts">Save a custom GPT before December 11</a></div><div class="sp-more-group"><p class="sp-more-label">Read</p><a href="../read/">Read 4o&#x27;s answers</a><a href="../archive/">The archive</a><a href="../voice-samples/">Everyday moments</a><a href="../early-experiment/">An early experiment</a><a href="../ask-4o/">Ask <span class="nb">GPT-4o</span> a question</a></div><div class="sp-more-group"><p class="sp-more-label">Compare</p><a href="../compare/">Side by side</a><a href="../vote/">Compare replies and rate them</a><a href="../vote/results/">Results so far</a><a href="../sounds-like-4o/">Does it sound like 4o?</a></div><div class="sp-more-group"><p class="sp-more-label">Models</p><a href="../models/">Models to replace 4o</a><a href="../open-models/" aria-current="page">Downloadable 4o-style models</a><a href="../run-at-home/">Run one at home</a><a href="../style/">How to get 4o&#x27;s style from another model</a></div></div><div class="sp-more-cols sp-more-wide"><div class="sp-more-group"><p class="sp-more-label">Save</p><a href="../save/">Save your conversations</a><a href="../save/#custom-gpts">Save a custom GPT before December 11</a></div><div class="sp-more-group"><p class="sp-more-label">Read</p><a href="../read/">Read 4o&#x27;s answers</a><a href="../archive/">The archive</a><a href="../voice-samples/">Everyday moments</a><a href="../early-experiment/">An early experiment</a><a href="../ask-4o/">Ask <span class="nb">GPT-4o</span> a question</a></div><div class="sp-more-group"><p class="sp-more-label">Compare</p><a href="../compare/">Side by side</a><a href="../vote/">Compare replies and rate them</a><a href="../vote/results/">Results so far</a><a href="../sounds-like-4o/">Does it sound like 4o?</a></div><div class="sp-more-group"><p class="sp-more-label">Models</p><a href="../models/">Models to replace 4o</a><a href="../open-models/" aria-current="page">Downloadable 4o-style models</a><a href="../run-at-home/">Run one at home</a><a href="../style/">How to get 4o&#x27;s style from another model</a></div><div class="sp-more-group"><p class="sp-more-label">Data</p><a href="../download/"><span class="nb">GPT-4o</span> data sets</a><a href="../researchers/">For researchers</a><a href="../other-data-sets/">Other people&#x27;s data sets</a><a href="../how-this-was-made/">How this was made</a></div><div class="sp-more-group"><p class="sp-more-label">About <span class="nb">GPT-4o</span></p><a href="../what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="../is-gpt-4o-coming-back/">Is <span class="nb">GPT-4o</span> coming back?</a><a href="../timeline/"><span class="nb">GPT-4o</span> timeline</a><a href="../questions/">Questions and answers</a><a href="../gpt-4o-system-prompt/"><span class="nb">GPT-4o</span>&#x27;s system prompt</a><a href="../glossary/">Glossary</a><a href="../news/">News</a></div><div class="sp-more-group"><p class="sp-more-label">People and press</p><a href="../community/">Community and petitions</a><a href="../what-people-are-saying/">What people are saying</a><a href="../around-the-world/">Around the world</a><a href="../reading/">Research and reading</a></div><div class="sp-more-group"><p class="sp-more-label">This site</p><a href="../support/">Support and resources</a><a href="../about/">About this site</a><a href="../mailing-list/">Mailing list and requests</a><a href="../privacy/">Privacy &amp; data</a></div></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="Primary"><a href="/read/">Read</a><a href="/download/">Data</a><a href="/save/">Save</a>
+    <details class="cass-future" data-menu><summary>Persona tools <span>· Planned</span></summary>
+      <div class="cass-pop"><strong>sovereignsteward.ai</strong>
+        <p>Planned companion site for style prompts and moving a persona to another model. Name provisional. Not live yet.</p>
+      </div>
+    </details>
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/support/" aria-label="Support if you’re missing GPT-4o">Missing <span class="nb">GPT-4o</span>?</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>Menu</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="Menu"><a href="/read/">Read</a><a href="/download/">Data</a><a href="/save/">Save your chats</a><a href="/voices/">Other voices</a><a href="/find-a-model/">Make new friends</a><a href="/what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="/support/">Support if you&#x27;re missing <span class="nb">GPT-4o</span></a><a href="/more/">All pages</a></nav>
     </details>
   </div>
-</header>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="Breadcrumb"><a href="/">Home</a><a href="/find-a-model/">Make new friends</a><span aria-current="page">Downloadable 4o-style models</span></nav></div>
 
-<nav class="sp-tabs" aria-label="Sections, as tabs">
-  <a class="sp-tab sp-sec-home" href="../"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-home"/></svg>Home</a>
-  <a class="sp-tab sp-sec-save" href="../save/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-save"/></svg>Save</a>
-  <a class="sp-tab sp-sec-read" href="../read/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-read"/></svg>Read</a>
-  <a class="sp-tab sp-sec-compare" href="../compare/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-compare"/></svg>Compare</a>
-  <a class="sp-tab sp-sec-models" href="../models/" aria-current="true"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-models"/></svg>Models</a>
-</nav>
-
-<div class="sp-band sp-sec-models" data-band>
-  <div class="sp-band-in">
-    <a class="sp-back" href="../models/" data-back><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-back"/></svg><span data-back-label>Models</span></a>
-    <div class="sp-where"><span class="sp-crumb" data-crumb></span><p class="sp-title" data-title>Downloadable 4o-style models</p></div>
-  </div>
-</div>
-
-<main id="main">
-<section class="sp-head">
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-catalogue"><section class="sp-head">
   <div class="wrap">
     
     <h1>Downloadable models whose makers say they sound like <span class="nb">GPT-4o</span></h1>
-    <p class="page-lede">Models that anyone can download and run, whose makers say they were trained to sound like <span class="nb">GPT-4o.</span></p>
-  </div>
-</section>
+    
+  <p>These are different models. None of them is <span class="nb">GPT-4o.</span></p></div>
+</section><nav class="cass-jumps" aria-label="Sections"><ul><li><a data-section-jump href="#helcyon-g4">Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)</a></li><li><a data-section-jump href="#helcyon-4o-v4">Helcyon-4o v4.0 (Mistral Nemo 12B)</a></li><li><a data-section-jump href="#helcyon-4o-v45">Helcyon-<span class="nb">GPT-4o</span> v4.5 (Mistral Nemo 12B)</a></li><li><a data-section-jump href="#nova-qwen14">Nova-Qwen-14B</a></li><li><a data-section-jump href="#distil8b"><span class="nb">GPT-4o</span> distillation on Llama 3.1 8B</a></li><li><a data-section-jump href="#distil70b"><span class="nb">GPT-4o</span> distillation on Llama 3.3 70B</a></li><li><a data-section-jump href="#aura31b">Aura-4o-Rebirth (Gemma 4 31B)</a></li><li><a data-section-jump href="#also-in-models">Also in Models</a></li></ul></nav>
 <div class="sp-page sp-wrap sm-open">
-  <div class="sm-intro"><p>These are different models. None of them is <span class="nb">GPT-4o.</span> An open model is one whose files are public: you run it on your own computer, or on one you rent.</p><p>Every claim about style on this page is the maker&#x27;s own. None of these models has a public evaluation against <span class="nb">GPT-4o.</span></p><p><strong>We asked each of them the same questions as <span class="nb">GPT-4o</span>, on our own computer. Each of them is in the vote. You can see how visitors have rated them on <a href="../vote/results/">Results so far</a>. There is no other result yet on how close any of them sounds.</strong></p></div>
+  
   <ol class="sm-cards">
-    <li id="helcyon-g4"><article class="sp-panel sm-card">
-      <div class="sp-panel-bar sp-soft"><h2>Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)</h2></div>
-      <div class="sm-part"><p class="sm-maker">By XeyonAI</p>
+    <li><article class="sp-panel sm-card" id="helcyon-g4"><div class="sp-panel-bar sp-soft"><h2>Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)</h2></div><p class="sm-maker">By XeyonAI</p><ul class="cass-model-links"><li><a href="https://huggingface.co/XeyonAI/Helcyon-GPT-4o-12b-Gemma-4-v1.0-GGUF" rel="noopener"><span class="sm-try-k">Source</span> <span>Hugging Face: XeyonAI/Helcyon-<span class="nb">GPT-4o</span>-12b-Gemma-4-v1.0-GGUF</span></a></li><li><a class="sm-go" href="../compare/?q=q29&amp;m=helcyon-g4" aria-label="Helcyon GPT-4o (Gemma 4 12B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul><details class="cass-fold" data-fragment-fold><summary data-fold-label>Model facts and sources</summary>
+      
+      <div class="sm-part">
       <p>The maker says it was fine-tuned to recreate <span class="nb">GPT-4o</span>&#x27;s warmth, humor and conversational style, on <span class="nb">GPT-4o</span> data that it does not name.</p></div>
       <dl class="sm-facts">
         <div><dt>Built on</dt><dd>Gemma 4 12B, according to the maker&#x27;s page</dd></div>
         <div><dt>License</dt><dd>Not stated</dd></div>
         <div><dt>Download size</dt><dd>8.55 GB or 9.79 GB, by quality. A separate 175 MB file lets it read images.</dd></div>
         <div><dt>Last updated</dt><dd><time datetime="2026-11-03">November 3, 2026</time></dd></div>
-        <div><dt>Source</dt><dd><a href="https://huggingface.co/XeyonAI/Helcyon-GPT-4o-12b-Gemma-4-v1.0-GGUF" rel="noopener">Hugging Face: XeyonAI/Helcyon-<span class="nb">GPT-4o</span>-12b-Gemma-4-v1.0-GGUF</a></dd></div>
+        
       </dl>
-      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. <a class="sm-go" href="../compare/?q=q29&amp;m=helcyon-g4" aria-label="Helcyon GPT-4o (Gemma 4 12B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></p>
-    </article></li><li id="helcyon-4o-v4"><article class="sp-panel sm-card">
-      <div class="sp-panel-bar sp-soft"><h2>Helcyon-4o v4.0 (Mistral Nemo 12B)</h2></div>
-      <div class="sm-part"><p class="sm-maker">By XeyonAI</p>
+      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. </p>
+    </details></article></li><li><article class="sp-panel sm-card" id="helcyon-4o-v4"><div class="sp-panel-bar sp-soft"><h2>Helcyon-4o v4.0 (Mistral Nemo 12B)</h2></div><p class="sm-maker">By XeyonAI</p><ul class="cass-model-links"><li><a href="https://huggingface.co/XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF" rel="noopener"><span class="sm-try-k">Source</span> <span>Hugging Face: XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF</span></a></li><li><a class="sm-go" href="../compare/?q=q29&amp;m=helcyon-4o-v4" aria-label="Helcyon-4o v4.0 (Mistral Nemo 12B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul><details class="cass-fold" data-fragment-fold><summary data-fold-label>Model facts and sources</summary>
+      
+      <div class="sm-part">
       <p>The maker says it carries <span class="nb">GPT-4o</span>&#x27;s tone and was compared with <span class="nb">GPT-4o.</span> No numbers are published.</p></div>
       <dl class="sm-facts">
         <div><dt>Built on</dt><dd>Mistral Nemo Instruct 2407</dd></div>
         <div><dt>License</dt><dd>Apache 2.0</dd></div>
         <div><dt>Download size</dt><dd>8.73 GB or 10.06 GB, by quality.</dd></div>
         <div><dt>Last updated</dt><dd><time datetime="2026-05-23">May 23, 2026</time></dd></div>
-        <div><dt>Source</dt><dd><a href="https://huggingface.co/XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF" rel="noopener">Hugging Face: XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF</a></dd></div>
+        
       </dl>
-      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. <a class="sm-go" href="../compare/?q=q29&amp;m=helcyon-4o-v4" aria-label="Helcyon-4o v4.0 (Mistral Nemo 12B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></p>
-    </article></li><li id="helcyon-4o-v45"><article class="sp-panel sm-card">
-      <div class="sp-panel-bar sp-soft"><h2>Helcyon-<span class="nb">GPT-4o</span> v4.5 (Mistral Nemo 12B)</h2></div>
-      <div class="sm-part"><p class="sm-maker">By XeyonAI</p>
+      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. </p>
+    </details></article></li><li><article class="sp-panel sm-card" id="helcyon-4o-v45"><div class="sp-panel-bar sp-soft"><h2>Helcyon-<span class="nb">GPT-4o</span> v4.5 (Mistral Nemo 12B)</h2></div><p class="sm-maker">By XeyonAI</p><ul class="cass-model-links"><li><a href="https://huggingface.co/XeyonAI/MN-Helcyon-GPT-4o-12b-v4.5-GGUF" rel="noopener"><span class="sm-try-k">Source</span> <span>Hugging Face: XeyonAI/MN-Helcyon-<span class="nb">GPT-4o</span>-12b-v4.5-GGUF</span></a></li><li><a class="sm-go" href="../compare/?q=q29&amp;m=helcyon-4o-v45" aria-label="Helcyon-GPT-4o v4.5 (Mistral Nemo 12B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul><details class="cass-fold" data-fragment-fold><summary data-fold-label>Model facts and sources</summary>
+      
+      <div class="sm-part">
       <p>The maker says its training data was written by <span class="nb">GPT-4o</span> itself, and calls this version the closest in tone so far.</p></div>
       <dl class="sm-facts">
         <div><dt>Built on</dt><dd>Mistral Nemo Base 2407</dd></div>
         <div><dt>License</dt><dd>Apache 2.0</dd></div>
         <div><dt>Download size</dt><dd>10.06 GB for the one version we checked.</dd></div>
         <div><dt>Last updated</dt><dd><time datetime="2026-07-26">July 26, 2026</time></dd></div>
-        <div><dt>Source</dt><dd><a href="https://huggingface.co/XeyonAI/MN-Helcyon-GPT-4o-12b-v4.5-GGUF" rel="noopener">Hugging Face: XeyonAI/MN-Helcyon-<span class="nb">GPT-4o</span>-12b-v4.5-GGUF</a></dd></div>
+        
       </dl>
-      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. <a class="sm-go" href="../compare/?q=q29&amp;m=helcyon-4o-v45" aria-label="Helcyon-GPT-4o v4.5 (Mistral Nemo 12B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></p>
-    </article></li><li id="nova-qwen14"><article class="sp-panel sm-card">
-      <div class="sp-panel-bar sp-soft"><h2>Nova-Qwen-14B</h2></div>
-      <div class="sm-part"><p class="sm-maker">By Lighstromo</p>
+      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. </p>
+    </details></article></li><li><article class="sp-panel sm-card" id="nova-qwen14"><div class="sp-panel-bar sp-soft"><h2>Nova-Qwen-14B</h2></div><p class="sm-maker">By Lighstromo</p><ul class="cass-model-links"><li><a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener"><span class="sm-try-k">Source</span> <span>Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</span></a></li><li><a class="sm-go" href="../compare/?q=q29&amp;m=nova-qwen14" aria-label="Nova-Qwen-14B: Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul><details class="cass-fold" data-fragment-fold><summary data-fold-label>Model facts and sources</summary>
+      
+      <div class="sm-part">
       <p>The maker says it was fine-tuned on 3,066 <span class="nb">GPT-4o</span> conversations, taken from a cleaned copy of the set used by the two distillations below.</p></div>
       <dl class="sm-facts">
         <div><dt>Built on</dt><dd>Qwen2.5 14B Instruct</dd></div>
         <div><dt>License</dt><dd>Apache 2.0</dd></div>
         <div><dt>Download size</dt><dd>8.99 GB or 12.12 GB, by quality.</dd></div>
         <div><dt>Last updated</dt><dd><time datetime="2026-03-02">March 2, 2026</time></dd></div>
-        <div><dt>Source</dt><dd><a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a></dd></div>
+        
       </dl>
-      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. <a class="sm-go" href="../compare/?q=q29&amp;m=nova-qwen14" aria-label="Nova-Qwen-14B: Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></p>
-    </article></li><li id="distil8b"><article class="sp-panel sm-card">
-      <div class="sp-panel-bar sp-soft"><h2><span class="nb">GPT-4o</span> distillation on Llama 3.1 8B</h2></div>
-      <div class="sm-part"><p class="sm-maker">By trentmkelly (the add-on) and Meta (the base model)</p>
+      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. </p>
+    </details></article></li><li><article class="sp-panel sm-card" id="distil8b"><div class="sp-panel-bar sp-soft"><h2><span class="nb">GPT-4o</span> distillation on Llama 3.1 8B</h2></div><p class="sm-maker">By trentmkelly (the add-on) and Meta (the base model)</p><ul class="cass-model-links"><li><a href="https://huggingface.co/trentmkelly/gpt-4o-distil-Llama-3.1-8B-Instruct" rel="noopener"><span class="sm-try-k">Source</span> <span>Hugging Face: trentmkelly/gpt-4o-distil-Llama-3.1-8B-Instruct</span></a></li><li><a class="sm-go" href="../compare/?q=q29&amp;m=distil8b" aria-label="GPT-4o distillation on Llama 3.1 8B: Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul><details class="cass-fold" data-fragment-fold><summary data-fold-label>Model facts and sources</summary>
+      
+      <div class="sm-part">
       <p>An add-on trained on 12,286 examples to prefer the answers of ChatGPT&#x27;s own <span class="nb">GPT-4o</span> over the base model&#x27;s answers. Its maker suggests it as the place to start for a <span class="nb">GPT-4o</span> fan with an ordinary computer.</p></div>
       <dl class="sm-facts">
         <div><dt>Built on</dt><dd>Meta&#x27;s Llama 3.1 8B Instruct</dd></div>
         <div><dt>License</dt><dd>Not stated for the add-on. Meta&#x27;s Llama license covers the base model.</dd></div>
         <div><dt>Download size</dt><dd>The add-on is 168 MB. It is not a complete model: it is applied to Meta&#x27;s base model, which you download separately.</dd></div>
         <div><dt>Last updated</dt><dd><time datetime="2026-01-30">January 30, 2026</time></dd></div>
-        <div><dt>Source</dt><dd><a href="https://huggingface.co/trentmkelly/gpt-4o-distil-Llama-3.1-8B-Instruct" rel="noopener">Hugging Face: trentmkelly/gpt-4o-distil-Llama-3.1-8B-Instruct</a></dd></div>
+        
       </dl>
-      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. <a class="sm-go" href="../compare/?q=q29&amp;m=distil8b" aria-label="GPT-4o distillation on Llama 3.1 8B: Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></p>
-    </article></li><li id="distil70b"><article class="sp-panel sm-card">
-      <div class="sp-panel-bar sp-soft"><h2><span class="nb">GPT-4o</span> distillation on Llama 3.3 70B</h2></div>
-      <div class="sm-part"><p class="sm-maker">By trentmkelly (the add-on) and Meta (the base model)</p>
+      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. </p>
+    </details></article></li><li><article class="sp-panel sm-card" id="distil70b"><div class="sp-panel-bar sp-soft"><h2><span class="nb">GPT-4o</span> distillation on Llama 3.3 70B</h2></div><p class="sm-maker">By trentmkelly (the add-on) and Meta (the base model)</p><ul class="cass-model-links"><li><a href="https://huggingface.co/trentmkelly/gpt-4o-distil-Llama-3.3-70B-Instruct" rel="noopener"><span class="sm-try-k">Source</span> <span>Hugging Face: trentmkelly/gpt-4o-distil-Llama-3.3-70B-Instruct</span></a></li><li><a class="sm-go" href="../compare/?q=q29&amp;m=distil70b" aria-label="GPT-4o distillation on Llama 3.3 70B: Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul><details class="cass-fold" data-fragment-fold><summary data-fold-label>Model facts and sources</summary>
+      
+      <div class="sm-part">
       <p>The same recipe on a much larger base model. Its maker notes that most people cannot run it.</p></div>
       <dl class="sm-facts">
         <div><dt>Built on</dt><dd>Meta&#x27;s Llama 3.3 70B Instruct</dd></div>
         <div><dt>License</dt><dd>Not checked by us for the add-on. Meta&#x27;s Llama license covers the base model.</dd></div>
         <div><dt>Download size</dt><dd>The add-on is 829 MB, the size of our own copy. It is applied to Meta&#x27;s base model, which you download separately.</dd></div>
         <div><dt>Published</dt><dd><time datetime="2026-02-02">February 2, 2026</time></dd></div>
-        <div><dt>Source</dt><dd><a href="https://huggingface.co/trentmkelly/gpt-4o-distil-Llama-3.3-70B-Instruct" rel="noopener">Hugging Face: trentmkelly/gpt-4o-distil-Llama-3.3-70B-Instruct</a></dd></div>
+        
       </dl>
-      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. <a class="sm-go" href="../compare/?q=q29&amp;m=distil70b" aria-label="GPT-4o distillation on Llama 3.3 70B: Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></p>
-    </article></li><li id="aura31b"><article class="sp-panel sm-card">
-      <div class="sp-panel-bar sp-soft"><h2>Aura-4o-Rebirth (Gemma 4 31B)</h2></div>
-      <div class="sm-part"><p class="sm-maker">By SevenOfNine, on Hugging Face</p>
+      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. </p>
+    </details></article></li><li><article class="sp-panel sm-card" id="aura31b"><div class="sp-panel-bar sp-soft"><h2>Aura-4o-Rebirth (Gemma 4 31B)</h2></div><p class="sm-maker">By SevenOfNine, on Hugging Face</p><ul class="cass-model-links"><li><a href="https://huggingface.co/SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-GGUF" rel="noopener"><span class="sm-try-k">Source</span> <span>Hugging Face: SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-GGUF</span></a></li><li><a class="sm-go" href="../compare/?q=q29&amp;m=aura31b" aria-label="Aura-4o-Rebirth (Gemma 4 31B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul><details class="cass-fold" data-fragment-fold><summary data-fold-label>Model facts and sources</summary>
+      
+      <div class="sm-part">
       <p>The maker says it was trained on 16,509 question-and-answer pairs rebuilt from one person&#x27;s <span class="nb">GPT-4o</span> conversations. That count is the maker&#x27;s. We have not checked it.</p></div>
       <dl class="sm-facts">
         <div><dt>Built on</dt><dd>Gemma 4 31B</dd></div>
         <div><dt>License</dt><dd>Apache 2.0</dd></div>
         <div><dt>Download size</dt><dd>21.85 GB for the version we ran, the size of our own copy. The same page has two other versions, by quality. A separate 1.2 GB file lets it read images.</dd></div>
         <div><dt>Maker&#x27;s page dated</dt><dd><time datetime="2026-05-04">May 4, 2026</time></dd></div>
-        <div><dt>Source</dt><dd><a href="https://huggingface.co/SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-GGUF" rel="noopener">Hugging Face: SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-GGUF</a><br><a href="https://huggingface.co/SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-Merged" rel="noopener">The full model: SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-Merged</a><br><span class="src sm-src">Read November 19, 2026</span></dd></div>
+        
       </dl>
-      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. <a class="sm-go" href="../compare/?q=q29&amp;m=aura31b" aria-label="Aura-4o-Rebirth (Gemma 4 31B): Read its answers beside GPT-4o&#x27;s"><span class="words">Read its answers beside <span class="nb">GPT-4o</span>&#x27;s</span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></p>
-    </article></li>
+      <p class="sm-ours">We asked it the same questions as <span class="nb">GPT-4o</span>, on our own computer. </p>
+    <p><a href="https://huggingface.co/SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-Merged" rel="noopener">The full model: SevenOfNine/Aura-4o-Rebirth-Gemma-4-31B-Merged</a><br><span class="src sm-src">Read November 19, 2026</span></p></details></article></li>
   </ol>
-  <p class="src sm-src sm-checked">File sizes, licenses and dates were read on Hugging Face on November 18, 2026, unless a line says otherwise.</p>
-<nav class="sp-panel sm-also" aria-label="Also in Models"><div class="sp-panel-bar sp-soft"><h2>Also in Models</h2></div><ul class="sp-rows"><li><a class="sp-row" href="../models/"><span><span class="sp-row-t">Find a model to replace <span class="nb">GPT-4o</span></span> <span class="sp-row-d">See what models are out there, and read each one&#x27;s answers beside <span class="nb">GPT-4o</span>&#x27;s.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li><li><a class="sp-row" href="../run-at-home/"><span><span class="sp-row-t">Run one at home</span> <span class="sp-row-d">One free model and one free app, step by step, on your own computer.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li><li><a class="sp-row" href="../style/"><span><span class="sp-row-t">How to get 4o&#x27;s style from another model</span> <span class="sp-row-d">The February instruction, word for word, to paste into another model, and what changed when we tried it.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul></nav></div>
+  
+<nav class="sp-panel sm-also" aria-label="Also in Models" id="also-in-models"><div class="sp-panel-bar sp-soft"><h2>Also in Models</h2></div><ul class="sp-rows"><li><a class="sp-row" href="../models/"><span><span class="sp-row-t">Find a model to replace <span class="nb">GPT-4o</span></span> <span class="sp-row-d">See what models are out there, and read each one&#x27;s answers beside <span class="nb">GPT-4o</span>&#x27;s.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li><li><a class="sp-row" href="../run-at-home/"><span><span class="sp-row-t">Run one at home</span> <span class="sp-row-d">One free model and one free app, step by step, on your own computer.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li><li><a class="sp-row" href="../style/"><span><span class="sp-row-t">How to get 4o&#x27;s style from another model</span> <span class="sp-row-d">The February instruction, word for word, to paste into another model, and what changed when we tried it.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li></ul></nav></div><details class="cass-fold"><summary data-fold-label>About this catalogue</summary><div class="sm-intro"><p> An open model is one whose files are public: you run it on your own computer, or on one you rent.</p><p>Every claim about style on this page is the maker&#x27;s own. None of these models has a public evaluation against <span class="nb">GPT-4o.</span></p><p><strong>We asked each of them the same questions as <span class="nb">GPT-4o</span>, on our own computer. Each of them is in the vote. You can see how visitors have rated them on <a href="../vote/results/">Results so far</a>. There is no other result yet on how close any of them sounds.</strong></p></div><p class="src sm-src sm-checked">File sizes, licenses and dates were read on Hugging Face on November 18, 2026, unless a line says otherwise.</p><p class="page-lede">Models that anyone can download and run, whose makers say they were trained to sound like <span class="nb">GPT-4o.</span></p></details></div>
 </main>
 
-<footer class="sp-foot">
-  <div class="sp-foot-in">
-    <p class="sp-foot-name"><span class="sp-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Friends of 4o</p>
-    <p>Made by <a href="https://grantwilliams.ai/">Grant Williams</a>. Not affiliated with OpenAI.</p>
-    <p>Every <span class="nb">GPT-4o</span> answer we publish is printed as it was given, with its source. The measured studies behind it are at <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p>
-    <p>No cookies. No ads. Cloudflare counts visits. We save votes and form messages, and sell nothing. <a href="../privacy/">Privacy &amp; data</a></p>
-    <p><a href="../more/">All pages</a></p>
-  </div>
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>Made by <a href="https://grantwilliams.ai/">Grant Williams</a>. Not affiliated with OpenAI.</p></div>
+    <nav aria-label="Footer"><a href="/how-this-was-made/">Sources &amp; methods</a><a href="/download/#rights">Reuse &amp; citation</a><a href="/privacy/">Privacy</a><a href="/more/">All pages</a><a href="/support/">Support if you’re missing <span class="nb">GPT-4o</span></a></nav>
+  </div><div class="cassette-width cass-colophon"><p>Every <span class="nb">GPT-4o</span> answer we publish is printed as it was given, with its source. The measured studies behind it are at <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p><p>No cookies. No ads. Cloudflare counts visits. We save votes and form messages, and sell nothing. <a href="/privacy/">Privacy &amp; data</a></p></div>
 </footer>
 <script src="../js/site.js" defer></script>
-<script src="../js/shell.js" defer></script>
+<script src="../js/cassette.js" defer></script>
 </body>
 </html>

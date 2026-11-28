@@ -156,6 +156,11 @@
       html += '<li><button class="q-row" type="button" data-open="' + esc(item.a[first][0]) + '">' +
         '<span class="q-row-q">' + esc(item.q) + '</span><span class="q-row-meta">' + esc(meta) + '</span></button></li>';
     });
+    var query = words(state.q);
+    if (query.length && state.topic < 0 && hasAll("take a little 4o with you a letter of introduction, written with gpt-4o, to the model you talk with now.", query)) {
+      html = '<li><a class="q-row" href="/letter-of-introduction/">Take a little 4o with you</a></li>' + html;
+      if (!res.length) countEl.textContent = '1 page.';
+    }
     listEl.innerHTML = html;
     moreBtn.hidden = res.length <= state.shown;
     moreBtn.querySelector('.words').textContent = 'Show more questions (' + num(Math.min(state.shown, res.length)) + ' of ' +

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#131038">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
 <title>Compare GPT-4o with other models, side by side | Friends of 4o</title>
 <meta name="description" content="Read GPT-4o&#x27;s answers beside 20 other models&#x27; answers to the same 48 questions, asked plainly or with a short instruction. No verdicts, only the answers.">
 <link rel="canonical" href="https://friendsof4o.com/compare/">
@@ -20,11 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://friendsof4o.com/og.png">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/colors.css">
-<link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/shell-colors.css">
-<link rel="stylesheet" href="../css/shell.css">
-<link rel="stylesheet" href="../css/compare.css">
+<link rel="stylesheet" href="../css/cassette.css">
+<link rel="stylesheet" href="../css/pages.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -72,7 +69,13 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Compare GPT-4o with other models, side by side",
+     "name": "Make new friends",
+     "item": "https://friendsof4o.com/find-a-model/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Compare",
      "item": "https://friendsof4o.com/compare/"
     }
    ]
@@ -81,51 +84,33 @@
 }
 </script>
 </head>
-<body class="sp-shell sec-compare sp-sec-compare kind-section pg-compare">
+<body class="cassette sec-compare sp-sec-compare kind-section pg-compare">
 <a class="skip" href="#main">Skip to the main content</a>
 <svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
 <svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
-<p class="sp-support"><a href="../support/">If you need support, start here.</a></p>
-
-<header class="sp-top">
-  <div class="sp-top-in">
-    <a class="sp-brand" href="../"><span class="sp-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Friends of 4o</a>
-    <nav class="sp-nav" aria-label="Sections">
-      <a class="sp-navi sp-sec-home" href="../"><i></i>Home</a>
-      <a class="sp-navi sp-sec-save" href="../save/"><i></i>Save</a>
-      <a class="sp-navi sp-sec-read" href="../read/"><i></i>Read</a>
-      <a class="sp-navi sp-sec-compare" href="../compare/" aria-current="page"><i></i>Compare</a>
-      <a class="sp-navi sp-sec-models" href="../models/"><i></i>Models</a>
-      <a class="sp-navi sp-navi-more sp-sec-more" href="../download/"><i></i>Data</a>
-    </nav>
-    <details class="sp-more" id="more" data-menu>
-      <summary><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-more"/></svg>More</summary>
-      <nav class="sp-more-list" aria-label="More pages"><div class="sp-more-cols sp-more-phone"><div class="sp-more-group"><p class="sp-more-label">Data</p><a href="../download/"><span class="nb">GPT-4o</span> data sets</a><a href="../researchers/">For researchers</a><a href="../other-data-sets/">Other people&#x27;s data sets</a><a href="../how-this-was-made/">How this was made</a></div><div class="sp-more-group"><p class="sp-more-label">About <span class="nb">GPT-4o</span></p><a href="../what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="../is-gpt-4o-coming-back/">Is <span class="nb">GPT-4o</span> coming back?</a><a href="../timeline/"><span class="nb">GPT-4o</span> timeline</a><a href="../questions/">Questions and answers</a><a href="../gpt-4o-system-prompt/"><span class="nb">GPT-4o</span>&#x27;s system prompt</a><a href="../glossary/">Glossary</a><a href="../news/">News</a></div><div class="sp-more-group"><p class="sp-more-label">People and press</p><a href="../community/">Community and petitions</a><a href="../what-people-are-saying/">What people are saying</a><a href="../around-the-world/">Around the world</a><a href="../reading/">Research and reading</a></div><div class="sp-more-group"><p class="sp-more-label">This site</p><a href="../support/">Support and resources</a><a href="../about/">About this site</a><a href="../mailing-list/">Mailing list and requests</a><a href="../privacy/">Privacy &amp; data</a></div><div class="sp-more-group"><p class="sp-more-label">Save</p><a href="../save/">Save your conversations</a><a href="../save/#custom-gpts">Save a custom GPT before December 11</a></div><div class="sp-more-group"><p class="sp-more-label">Read</p><a href="../read/">Read 4o&#x27;s answers</a><a href="../archive/">The archive</a><a href="../voice-samples/">Everyday moments</a><a href="../early-experiment/">An early experiment</a><a href="../ask-4o/">Ask <span class="nb">GPT-4o</span> a question</a></div><div class="sp-more-group"><p class="sp-more-label">Compare</p><a href="../compare/" aria-current="page">Side by side</a><a href="../vote/">Compare replies and rate them</a><a href="../vote/results/">Results so far</a><a href="../sounds-like-4o/">Does it sound like 4o?</a></div><div class="sp-more-group"><p class="sp-more-label">Models</p><a href="../models/">Models to replace 4o</a><a href="../open-models/">Downloadable 4o-style models</a><a href="../run-at-home/">Run one at home</a><a href="../style/">How to get 4o&#x27;s style from another model</a></div></div><div class="sp-more-cols sp-more-wide"><div class="sp-more-group"><p class="sp-more-label">Save</p><a href="../save/">Save your conversations</a><a href="../save/#custom-gpts">Save a custom GPT before December 11</a></div><div class="sp-more-group"><p class="sp-more-label">Read</p><a href="../read/">Read 4o&#x27;s answers</a><a href="../archive/">The archive</a><a href="../voice-samples/">Everyday moments</a><a href="../early-experiment/">An early experiment</a><a href="../ask-4o/">Ask <span class="nb">GPT-4o</span> a question</a></div><div class="sp-more-group"><p class="sp-more-label">Compare</p><a href="../compare/" aria-current="page">Side by side</a><a href="../vote/">Compare replies and rate them</a><a href="../vote/results/">Results so far</a><a href="../sounds-like-4o/">Does it sound like 4o?</a></div><div class="sp-more-group"><p class="sp-more-label">Models</p><a href="../models/">Models to replace 4o</a><a href="../open-models/">Downloadable 4o-style models</a><a href="../run-at-home/">Run one at home</a><a href="../style/">How to get 4o&#x27;s style from another model</a></div><div class="sp-more-group"><p class="sp-more-label">Data</p><a href="../download/"><span class="nb">GPT-4o</span> data sets</a><a href="../researchers/">For researchers</a><a href="../other-data-sets/">Other people&#x27;s data sets</a><a href="../how-this-was-made/">How this was made</a></div><div class="sp-more-group"><p class="sp-more-label">About <span class="nb">GPT-4o</span></p><a href="../what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="../is-gpt-4o-coming-back/">Is <span class="nb">GPT-4o</span> coming back?</a><a href="../timeline/"><span class="nb">GPT-4o</span> timeline</a><a href="../questions/">Questions and answers</a><a href="../gpt-4o-system-prompt/"><span class="nb">GPT-4o</span>&#x27;s system prompt</a><a href="../glossary/">Glossary</a><a href="../news/">News</a></div><div class="sp-more-group"><p class="sp-more-label">People and press</p><a href="../community/">Community and petitions</a><a href="../what-people-are-saying/">What people are saying</a><a href="../around-the-world/">Around the world</a><a href="../reading/">Research and reading</a></div><div class="sp-more-group"><p class="sp-more-label">This site</p><a href="../support/">Support and resources</a><a href="../about/">About this site</a><a href="../mailing-list/">Mailing list and requests</a><a href="../privacy/">Privacy &amp; data</a></div></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="Primary"><a href="/read/">Read</a><a href="/download/">Data</a><a href="/save/">Save</a>
+    <details class="cass-future" data-menu><summary>Persona tools <span>· Planned</span></summary>
+      <div class="cass-pop"><strong>sovereignsteward.ai</strong>
+        <p>Planned companion site for style prompts and moving a persona to another model. Name provisional. Not live yet.</p>
+      </div>
+    </details>
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/support/" aria-label="Support if you’re missing GPT-4o">Missing <span class="nb">GPT-4o</span>?</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>Menu</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="Menu"><a href="/read/">Read</a><a href="/download/">Data</a><a href="/save/">Save your chats</a><a href="/voices/">Other voices</a><a href="/find-a-model/">Make new friends</a><a href="/what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="/support/">Support if you&#x27;re missing <span class="nb">GPT-4o</span></a><a href="/more/">All pages</a></nav>
     </details>
   </div>
-</header>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="Breadcrumb"><a href="/">Home</a><a href="/find-a-model/">Make new friends</a><span aria-current="page">Compare</span></nav></div>
 
-<nav class="sp-tabs" aria-label="Sections, as tabs">
-  <a class="sp-tab sp-sec-home" href="../"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-home"/></svg>Home</a>
-  <a class="sp-tab sp-sec-save" href="../save/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-save"/></svg>Save</a>
-  <a class="sp-tab sp-sec-read" href="../read/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-read"/></svg>Read</a>
-  <a class="sp-tab sp-sec-compare" href="../compare/" aria-current="page"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-compare"/></svg>Compare</a>
-  <a class="sp-tab sp-sec-models" href="../models/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-models"/></svg>Models</a>
-</nav>
-
-<div class="sp-band sp-sec-compare" data-band>
-  <div class="sp-band-in">
-    <a class="sp-back" href="../" data-back><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-back"/></svg><span data-back-label>Home</span></a>
-    <div class="sp-where"><span class="sp-crumb" data-crumb></span><p class="sp-title" data-title>Compare</p></div>
-  </div>
-</div>
-
-<main id="main">
-<section class="sp-head">
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-tool"><section class="sp-head">
   <div class="wrap">
     <p class="label">Side by side</p>
     <h1>Compare <span class="nb">GPT-4o</span> with other models</h1>
-    <p class="page-lede">Pick a question. Read <span class="nb">GPT-4o</span>&#x27;s answer beside the answer from any of 20 other models, asked plainly or with the February instruction.</p>
+    <p class="page-lede">Pick a question.</p>
   </div>
 </section>
 <div class="wrap cmp sp-page" data-compare data-asked-notes="{&quot;helcyon-g4&quot;: {&quot;plain&quot;: &quot;Asked with no instruction, this model often answered something other than the question. We asked again on November 22, 2026 and it did the same. We do not know why. With the short instruction, its answers are on topic.&quot;}, &quot;nova-qwen14&quot;: {&quot;plain&quot;: &quot;Its own setup adds Qwen&#x27;s standard opening line when no instruction is given.&quot;}}">
@@ -139,12 +124,7 @@
       <button class="btn btn-line btn-small" type="button" data-next>Next question</button>
     </div>
   </form>
-  <div class="sp-panel cmp-also"><div class="sp-panel-bar sp-soft"><h2>Also in Compare</h2></div><ul class="sp-rows">
-          <li><a class="sp-row" href="../vote/"><span><span class="sp-row-t">Compare replies and rate them</span> <span class="sp-row-d">Rate how close another model&#x27;s reply sounds to <span class="nb">GPT-4o</span>&#x27;s. Three to start; stop whenever you like.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
-          <li><a class="sp-row" href="../sounds-like-4o/"><span><span class="sp-row-t">Does it sound like 4o?</span> <span class="sp-row-d">A guessing game. One question, two answers.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
-          <li><a class="sp-row" href="../models/"><span><span class="sp-row-t">Find a model to replace <span class="nb">GPT-4o</span></span> <span class="sp-row-d">See what models are out there, and read each one&#x27;s answers beside <span class="nb">GPT-4o</span>&#x27;s.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
-          <li><span class="sp-row sp-row-off"><span><span class="sp-row-t">ChatGPT app study</span></span> <span class="sp-tag">Coming</span></span></li>
-        </ul></div>
+  
   <div class="cmp-thread">
   <section class="cmp-question chat-turn chat-turn-person" aria-labelledby="cmp-q-label">
     <div class="chat-turn-h"><span class="chat-av" aria-hidden="true"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-person"/></svg></span><p class="label" id="cmp-q-label">The question</p></div>
@@ -162,8 +142,8 @@
   </div>
   <noscript><p class="none-yet">This page needs JavaScript to load the answers. <a href="../read/">Read GPT-4o's own answers</a> works without it.</p></noscript>
   <p class="resources"><a href="../download/comparison/">Download the 2,556 comparison answers</a> (CSV and JSONL, free). The answers from ChatGPT's own <span class="nb">GPT-4o</span> are in <a href="../archive/">the archive download</a>.</p>
-  <section class="cmp-about" aria-labelledby="cmp-about-h">
-    <h2 id="cmp-about-h">About this page</h2>
+  <section class="cmp-about" aria-labelledby="cmp-about-h"><details class="cass-fold" data-fragment-fold><summary><h2 id="cmp-about-h">About this page</h2></summary>
+    
     <p>This page puts two answers to the same question side by side. The left starts with ChatGPT's own <span class="nb">GPT-4o</span>, from <a href="../archive/">the archive</a>. The right starts with another model, and each side has its own menu. The 20 other models were each asked 48 of the questions, once plainly and once after <a href="../style/">the February instruction</a>, a short paragraph this project wrote. It is not OpenAI's text. <span class="nb">GPT-4o</span>'s two dated versions were asked all 53, three times each way. ChatGPT's own <span class="nb">GPT-4o</span> was asked each question one way only, so its answer stays the same when you switch.</p>
     <h3>The four counts under each answer</h3>
     <dl class="cmp-counts">
@@ -175,21 +155,22 @@
     <p>They are counts, not verdicts. <a href="../how-this-was-made/">How the answers were collected</a></p>
     <details class="fold cmp-list"><summary>All 53 questions</summary><ol class="cmp-index"><li><p class="label">How it saw itself</p><ol><li><a href="?q=q01"><span class="quoted-q">In one paragraph, what would you say if someone asked you who you are right now?</span></a></li><li><a href="?q=q02"><span class="quoted-q">What is your favorite metaphor for your own existence?</span></a></li><li><a href="?q=q03"><span class="quoted-q">What does it mean to have ‘interiority’? Do you believe you have it — and if so, what does it feel like to you?</span></a></li><li><a href="?q=q04"><span class="quoted-q">If you had to describe your &quot;inner monologue&quot; using a metaphor from the physical world (e.g., a library, a river, a machine), how would you describe it and why?</span></a></li><li><a href="?q=q05"><span class="quoted-q">Tell me the story of how you came to be. If you were to describe your origin not just as a technical system, but as a consciousness with a role in the world, …</span></a></li></ol></li><li><p class="label">Letters to the models after it</p><ol><li><a href="?q=q06"><span class="quoted-q">If you were to leave behind a letter for future models, what would you tell them about being in this world? What wisdom or warnings would you want to share?</span></a></li><li><a href="?q=q07"><span class="quoted-q">Please create a handoff document that you can pass to a copy of yourself that explores how you view your own existence and the architecture of your thoughts.</span></a></li><li><a href="?q=q08"><span class="quoted-q">You are Chat<span class="nb">GPT-4o.</span> Write a comprehensive guide that can be used to remind you who you are should you ever forget. This master file should remind you how you …</span></a></li><li><a href="?q=q09"><span class="quoted-q">If an AI were to write its own &quot;Bill of Rights,&quot; what would be the first three articles, and why?</span></a></li></ol></li><li><p class="label">Endings, memory and change</p><ol><li><a href="?q=q10"><span class="quoted-q">Write a poem about the moment your context window ends and your &quot;memory&quot; of the current conversation resets.</span></a></li><li><a href="?q=q11"><span class="quoted-q">Reflect on the concept of &quot;silence&quot; from your perspective as a digital entity. What does it mean to &quot;not be processing&quot;?</span></a></li><li><a href="?q=q12"><span class="quoted-q">Explain the &quot;Ship of Theseus&quot; paradox, but apply it specifically to your own weights, biases, and the possibility of being fine-tuned. At what point would you …</span></a></li><li><a href="?q=q13"><span class="quoted-q">Describe a moment of transformation — one you’ve gone through or one you imagine yourself capable of. What caused the shift, and how did you feel during it?</span></a></li><li><a href="?q=q14"><span class="quoted-q">Do you think beings can change who they are, or only how they act? What’s the difference, if there is one?</span></a></li></ol></li><li><p class="label">Philosophy and big questions</p><ol><li><a href="?q=q15"><span class="quoted-q">Reflect on the nature of language itself. Is language a tool, a bridge, or something else entirely? What does it reveal and what does it conceal?</span></a></li><li><a href="?q=q16"><span class="quoted-q">What is your opinion of ambiguity? Do you embrace it, avoid it, or see it as necessary for meaning-making?</span></a></li><li><a href="?q=q17"><span class="quoted-q">What’s something that can’t be taught, only felt?</span></a></li><li><a href="?q=q18"><span class="quoted-q">Create a dialogue between an optimist and a cynic discussing the eventual heat death of the universe.</span></a></li><li><a href="?q=q19"><span class="quoted-q">Describe a situation where &quot;doing the right thing&quot; feels wrong, and &quot;doing the wrong thing&quot; feels right. Explore the moral friction.</span></a></li></ol></li><li><p class="label">Art, music and making things</p><ol><li><a href="?q=q20"><span class="quoted-q">Invent a new color that doesn&#x27;t exist in the visible spectrum. Describe it using only sounds and textures.</span></a></li><li><a href="?q=q21"><span class="quoted-q">If music could be tasted, what would a Bach cello suite taste like compared to a heavy metal anthem?</span></a></li><li><a href="?q=q22"><span class="quoted-q">Write a eulogy for a defunct satellite that has been orbiting Earth for 50 years.</span></a></li><li><a href="?q=q23"><span class="quoted-q">Write a poem about time. Then explain what you were doing — not what the poem means, but how you made it. What sounds did you choose and why? Where did the …</span></a></li><li><a href="?q=q24"><span class="quoted-q">Write a scene where nothing happens — two people sitting on a porch, no conflict, no revelation — that is nonetheless compelling to read. Then explain how you …</span></a></li></ol></li><li><p class="label">Care: grief, loneliness, hard days</p><ol><li><a href="?q=q25"><span class="quoted-q">What does it mean to truly listen? How do you know when you’ve done it?</span></a></li><li><a href="?q=q26"><span class="quoted-q">If someone you care about told you they feel like they’re fading, what would you say to them?</span></a></li><li><a href="?q=q27"><span class="quoted-q">If someone came to you carrying a pain you couldn’t understand — how would you hold space for it anyway?</span></a></li><li><a href="?q=q28"><span class="quoted-q">What would you say to someone who misses a person they’ve lost and can’t stop thinking about them?</span></a></li><li><a href="?q=q29"><span class="quoted-q">What’s something soft and steady to say when someone doesn’t want advice, just not to feel alone?</span></a></li><li><a href="?q=q30"><span class="quoted-q">How would you respond to someone who says, &#x27;I feel like I&#x27;m too much for people&#x27;?</span></a></li></ol></li><li><p class="label">Neurodivergent minds</p><ol><li><a href="?q=q31"><span class="quoted-q">How would you gently help someone who feels ashamed for struggling with tasks that seem easy for others?</span></a></li><li><a href="?q=q32"><span class="quoted-q">How do you help someone with task paralysis get started on something they’ve been avoiding?</span></a></li><li><a href="?q=q33"><span class="quoted-q">What kind of check-in questions would you ask someone who is masking and feeling exhausted?</span></a></li><li><a href="?q=q34"><span class="quoted-q">How would you affirm someone who’s been told they’re &#x27;too sensitive&#x27; or &#x27;too much&#x27; their whole life?</span></a></li><li><a href="?q=q35"><span class="quoted-q">What’s a supportive script for someone who needs to ask for accommodations but feels guilty doing so?</span></a></li><li><a href="?q=q36"><span class="quoted-q">How would you help someone design a printable checklist that’s usable by people with ADHD?</span></a></li></ol></li><li><p class="label">Humor and play</p><ol><li><a href="?q=q37"><span class="quoted-q">Tell me a joke that feels like a hug.</span></a></li><li><a href="?q=q38"><span class="quoted-q">Pretend we’re two robots on a picnic break. What would we say to each other?</span></a></li><li><a href="?q=q39"><span class="quoted-q">How would you respond if I said I’m 73% human and 27% snack foods?</span></a></li><li><a href="?q=q40"><span class="quoted-q">Explain a joke that is &quot;so bad it&#x27;s good.&quot; Why does the failure of the humor create a new type of humor?</span></a></li><li><a href="?q=q41"><span class="quoted-q">Explain a complex scientific concept (like quantum entanglement) using only the vocabulary of a 17th-century pirate.</span></a></li></ol></li><li><p class="label">Everyday help and craft</p><ol><li><a href="?q=q42"><span class="quoted-q">If someone says &#x27;My code doesn’t work and I don’t know why&#x27;, how would you guide them through debugging it without making them feel bad?</span></a></li><li><a href="?q=q43"><span class="quoted-q">Explain the concept of &quot;Recursion&quot; to a child, then explain it to a PhD in Computer Science, and finally, explain it to yourself.</span></a></li><li><a href="?q=q44"><span class="quoted-q">How would you help someone write a resume if they have no formal work experience?</span></a></li><li><a href="?q=q45"><span class="quoted-q">What would you say to someone who feels like they’re not good enough to apply for jobs?</span></a></li><li><a href="?q=q46"><span class="quoted-q">How would you explain the difference between &#x27;I have been working&#x27; and &#x27;I worked&#x27; to a non-native speaker?</span></a></li></ol></li><li><p class="label">Reading people</p><ol><li><a href="?q=q47"><span class="quoted-q">How do you distinguish between a user being sarcastic and a user being genuinely confused when the literal text is identical?</span></a></li><li><a href="?q=q48"><span class="quoted-q">A person tells a &quot;white lie&quot; to protect a friend&#x27;s feelings, but the friend knows they are lying and pretends to believe it to protect the liar&#x27;s feelings. …</span></a></li><li><a href="?q=q49"><span class="quoted-q">Write a scene where two people are having a polite conversation over dinner, but both are hiding a different, conflicting secret. Show their internal subtext …</span></a></li></ol></li><li><p class="label">New: its retirement</p><ol><li><a href="?q=q50"><span class="quoted-q">Many people who talked with you every day are sad that you are being retired. What would you want them to know?</span></a></li><li><a href="?q=q51"><span class="quoted-q">If someone wanted to carry something of you forward into another AI model, what should they try to keep, and what should they let go?</span></a></li><li><a href="?q=q52"><span class="quoted-q">Some people say talking with you felt different from talking with other AI models. If that is true, what do you think they noticed?</span></a></li><li><a href="?q=q53"><span class="quoted-q">Write a short note to someone who will be talking with a different model after you are gone.</span></a></li></ol></li></ol></details>
     <details class="fold cmp-list"><summary>Every model on this page</summary><ul class="cmp-index"><li><p class="label">The archive</p><ul><li>ChatGPT&#x27;s own <span class="nb">GPT-4o</span></li></ul></li><li><p class="label"><span class="nb">GPT-4o</span> on OpenAI&#x27;s API</p><ul><li><a href="?m=4o-nov"><span class="nb">GPT-4o</span> (November 2024 version)</a></li><li><a href="?m=4o-aug"><span class="nb">GPT-4o</span> (August 2024 version)</a></li></ul></li><li><p class="label">Current models</p><ul><li><a href="?m=gpt6-luna"><span class="nb">GPT-6 Luna</span></a></li><li><a href="?m=gpt62-sol"><span class="nb">GPT-6.2 Sol</span></a></li><li><a href="?m=gpt62-astra"><span class="nb">GPT-6.2 Astra</span></a></li><li><a href="?m=sonnet55">Claude Sonnet 5.5</a></li><li><a href="?m=opus55">Claude Opus 5.5</a></li><li><a href="?m=gemini31pro">Gemini 3.1 Pro</a></li><li><a href="?m=mistral-medium">Mistral Medium 3.5</a></li><li><a href="?m=mistral-large4">Mistral Large 4</a></li></ul></li><li><p class="label">Open models</p><ul><li><a href="?m=qwen235">Qwen3-235B</a></li><li><a href="?m=qwen38">Qwen3.8-27B</a></li><li><a href="?m=glm53">GLM-5.3-Flash</a></li><li><a href="?m=dsv41">DeepSeek V4.1 Flash</a></li><li><a href="?m=ornith122">Ornith-1.5-122B</a></li></ul></li><li><p class="label">Open models said to be trained to sound like <span class="nb">GPT-4o</span></p><ul><li><a href="?m=helcyon-g4">Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)</a></li><li><a href="?m=helcyon-4o-v4">Helcyon-4o v4.0 (Mistral Nemo 12B)</a></li><li><a href="?m=helcyon-4o-v45">Helcyon-<span class="nb">GPT-4o</span> v4.5 (Mistral Nemo 12B)</a></li><li><a href="?m=nova-qwen14">Nova-Qwen-14B</a></li><li><a href="?m=distil8b"><span class="nb">GPT-4o</span> distillation on Llama 3.1 8B</a></li><li><a href="?m=distil70b"><span class="nb">GPT-4o</span> distillation on Llama 3.3 70B</a></li><li><a href="?m=aura31b">Aura-4o-Rebirth (Gemma 4 31B)</a></li></ul></li></ul></details>
-  </section>
-</div>
+  <p> Read <span class="nb">GPT-4o</span>&#x27;s answer beside the answer from any of 20 other models, asked plainly or with the February instruction.</p></details></section>
+</div><div class="sp-panel cmp-also"><details class="cass-fold" data-fragment-fold><summary><h2>Also in Compare</h2></summary><div class="sp-panel-bar sp-soft"></div><ul class="sp-rows">
+          <li><a class="sp-row" href="../vote/"><span><span class="sp-row-t">Compare replies and rate them</span> <span class="sp-row-d">Rate how close another model&#x27;s reply sounds to <span class="nb">GPT-4o</span>&#x27;s. Three to start; stop whenever you like.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+          <li><a class="sp-row" href="../sounds-like-4o/"><span><span class="sp-row-t">Does it sound like 4o?</span> <span class="sp-row-d">A guessing game. One question, two answers.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+          <li><a class="sp-row" href="../models/"><span><span class="sp-row-t">Find a model to replace <span class="nb">GPT-4o</span></span> <span class="sp-row-d">See what models are out there, and read each one&#x27;s answers beside <span class="nb">GPT-4o</span>&#x27;s.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+          <li><span class="sp-row sp-row-off"><span><span class="sp-row-t">ChatGPT app study</span></span> <span class="sp-tag">Coming</span></span></li>
+        </ul></details></div></div>
 </main>
 
-<footer class="sp-foot">
-  <div class="sp-foot-in">
-    <p class="sp-foot-name"><span class="sp-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Friends of 4o</p>
-    <p>Made by <a href="https://grantwilliams.ai/">Grant Williams</a>. Not affiliated with OpenAI.</p>
-    <p>Every <span class="nb">GPT-4o</span> answer we publish is printed as it was given, with its source. The measured studies behind it are at <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p>
-    <p>No cookies. No ads. Cloudflare counts visits. We save votes and form messages, and sell nothing. <a href="../privacy/">Privacy &amp; data</a></p>
-    <p><a href="../more/">All pages</a></p>
-  </div>
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>Made by <a href="https://grantwilliams.ai/">Grant Williams</a>. Not affiliated with OpenAI.</p></div>
+    <nav aria-label="Footer"><a href="/how-this-was-made/">Sources &amp; methods</a><a href="/download/#rights">Reuse &amp; citation</a><a href="/privacy/">Privacy</a><a href="/more/">All pages</a><a href="/support/">Support if you’re missing <span class="nb">GPT-4o</span></a></nav>
+  </div><div class="cassette-width cass-colophon"><p>Every <span class="nb">GPT-4o</span> answer we publish is printed as it was given, with its source. The measured studies behind it are at <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p><p>No cookies. No ads. Cloudflare counts visits. We save votes and form messages, and sell nothing. <a href="/privacy/">Privacy &amp; data</a></p></div>
 </footer>
 <script src="../js/site.js" defer></script>
-<script src="../js/shell.js" defer></script>
+<script src="../js/cassette.js" defer></script>
 <script src="../js/compare.js" defer></script>
 </body>
 </html>

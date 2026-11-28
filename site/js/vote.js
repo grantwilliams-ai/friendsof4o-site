@@ -282,7 +282,7 @@
     opts = opts || {};
     var m = cfg.models[key] || { name: key, maker: '', tested: '' };
     var d = make('details', 'vote-details');
-    d.appendChild(make('summary', '', 'Details'));
+    d.appendChild(make('summary', '', 'Details of the tested model'));
     var body = make('div', 'vote-details-body');
     if (opts.lead) {
       if (m.maker) { body.appendChild(make('p', 'vote-fact', 'Made by ' + m.maker + '.')); }
@@ -476,29 +476,35 @@
       });
       totalsEl.textContent = totalsText + ' This view counts ' + count(shown, 'vote') + '.';
     }
-    function noVotes(words) {
+    function resultsMessage(words, offerDownload) {
       boxes.forEach(function (b) { b.hidden = true; });
-      if (download) { download.hidden = true; }
-      none.textContent = words || 'No votes yet.';
+      if (download) { download.hidden = !offerDownload; }
+      none.textContent = words;
       none.hidden = false;
     }
 
     getSettings().then(function (s) { cfg = s; return getResults(); }).then(function (d) {
       // the counts are of finished days: the server says through which day
-      if (!(Number(d.votes) > 0)) { noVotes('No votes from finished days yet. Today\'s votes are added tomorrow.'); return; }
+      if (!Number.isSafeInteger(d.votes) || d.votes < 0 || (d.votes === 0) !== (d.rows.length === 0)) {
+        throw new Error('results: invalid counts');
+      }
+      var cutoff = /^\d{4}-\d\d-\d\d$/.test(d.through || '')
+        ? ' Counted through ' + F.usDate(d.through) + ". Today's votes are added tomorrow." : '';
+      if (d.votes === 0) { resultsMessage('No votes yet.' + cutoff, false); return; }
       data = d;
       var flagged = 0;
       d.rows.forEach(function (r) { if (r.flagged) { flagged += Number(r.n) || 0; } });
       totalsText = count(Number(d.votes), 'vote') + ' counted, in ' + count(Number(d.sittings) || 0, 'sitting') + '.' +
-        (flagged ? ' ' + count(flagged, 'flagged vote') + (flagged === 1 ? ' is' : ' are') + ' left out of the numbers here.' : '') +
-        (/^\d{4}-\d\d-\d\d$/.test(d.through || '') ? ' Counted through ' + F.usDate(d.through) + '. Today\'s votes are added tomorrow.' : '');
+        (flagged ? ' ' + count(flagged, 'flagged vote') + (flagged === 1 ? ' is' : ' are') + ' left out of the numbers here.' : '') + cutoff;
       view = viewSel.value || 'all';
       viewSel.addEventListener('change', function () { view = viewSel.value; draw(); });
       draw();
       none.hidden = true;
       boxes.forEach(function (b) { b.hidden = false; });
       if (download) { download.hidden = false; }
-    }).catch(function () { noVotes(); });
+    }).catch(function () {
+      resultsMessage('The votes could not be loaded. Please try again in a moment.', true);
+    });
     return;
   }
 

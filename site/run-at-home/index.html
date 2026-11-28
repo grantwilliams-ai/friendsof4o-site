@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#131038">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
 <title>Run a 4o-style model on your own computer | Friends of 4o</title>
 <meta name="description" content="Step by step: run Nova-Qwen-14B, a free model its maker says was trained on GPT-4o conversations, in LM Studio on your own computer.">
 <link rel="canonical" href="https://friendsof4o.com/run-at-home/">
@@ -20,11 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://friendsof4o.com/og.png">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../css/colors.css">
-<link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/shell-colors.css">
-<link rel="stylesheet" href="../css/shell.css">
-<link rel="stylesheet" href="../css/save-models.css">
+<link rel="stylesheet" href="../css/cassette.css">
+<link rel="stylesheet" href="../css/pages.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -72,13 +69,13 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Models",
-     "item": "https://friendsof4o.com/models/"
+     "name": "Make new friends",
+     "item": "https://friendsof4o.com/find-a-model/"
     },
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Run a 4o-style model on your own computer",
+     "name": "Run one at home",
      "item": "https://friendsof4o.com/run-at-home/"
     }
    ]
@@ -87,47 +84,29 @@
 }
 </script>
 </head>
-<body class="sp-shell sec-models sp-sec-models kind-page pg-run-at-home">
+<body class="cassette sec-models sp-sec-models kind-page pg-run-at-home">
 <a class="skip" href="#main">Skip to the main content</a>
 <svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
 <svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
-<p class="sp-support"><a href="../support/">If you need support, start here.</a></p>
-
-<header class="sp-top">
-  <div class="sp-top-in">
-    <a class="sp-brand" href="../"><span class="sp-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Friends of 4o</a>
-    <nav class="sp-nav" aria-label="Sections">
-      <a class="sp-navi sp-sec-home" href="../"><i></i>Home</a>
-      <a class="sp-navi sp-sec-save" href="../save/"><i></i>Save</a>
-      <a class="sp-navi sp-sec-read" href="../read/"><i></i>Read</a>
-      <a class="sp-navi sp-sec-compare" href="../compare/"><i></i>Compare</a>
-      <a class="sp-navi sp-sec-models" href="../models/" aria-current="true"><i></i>Models</a>
-      <a class="sp-navi sp-navi-more sp-sec-more" href="../download/"><i></i>Data</a>
-    </nav>
-    <details class="sp-more" id="more" data-menu>
-      <summary><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-more"/></svg>More</summary>
-      <nav class="sp-more-list" aria-label="More pages"><div class="sp-more-cols sp-more-phone"><div class="sp-more-group"><p class="sp-more-label">Data</p><a href="../download/"><span class="nb">GPT-4o</span> data sets</a><a href="../researchers/">For researchers</a><a href="../other-data-sets/">Other people&#x27;s data sets</a><a href="../how-this-was-made/">How this was made</a></div><div class="sp-more-group"><p class="sp-more-label">About <span class="nb">GPT-4o</span></p><a href="../what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="../is-gpt-4o-coming-back/">Is <span class="nb">GPT-4o</span> coming back?</a><a href="../timeline/"><span class="nb">GPT-4o</span> timeline</a><a href="../questions/">Questions and answers</a><a href="../gpt-4o-system-prompt/"><span class="nb">GPT-4o</span>&#x27;s system prompt</a><a href="../glossary/">Glossary</a><a href="../news/">News</a></div><div class="sp-more-group"><p class="sp-more-label">People and press</p><a href="../community/">Community and petitions</a><a href="../what-people-are-saying/">What people are saying</a><a href="../around-the-world/">Around the world</a><a href="../reading/">Research and reading</a></div><div class="sp-more-group"><p class="sp-more-label">This site</p><a href="../support/">Support and resources</a><a href="../about/">About this site</a><a href="../mailing-list/">Mailing list and requests</a><a href="../privacy/">Privacy &amp; data</a></div><div class="sp-more-group"><p class="sp-more-label">Save</p><a href="../save/">Save your conversations</a><a href="../save/#custom-gpts">Save a custom GPT before December 11</a></div><div class="sp-more-group"><p class="sp-more-label">Read</p><a href="../read/">Read 4o&#x27;s answers</a><a href="../archive/">The archive</a><a href="../voice-samples/">Everyday moments</a><a href="../early-experiment/">An early experiment</a><a href="../ask-4o/">Ask <span class="nb">GPT-4o</span> a question</a></div><div class="sp-more-group"><p class="sp-more-label">Compare</p><a href="../compare/">Side by side</a><a href="../vote/">Compare replies and rate them</a><a href="../vote/results/">Results so far</a><a href="../sounds-like-4o/">Does it sound like 4o?</a></div><div class="sp-more-group"><p class="sp-more-label">Models</p><a href="../models/">Models to replace 4o</a><a href="../open-models/">Downloadable 4o-style models</a><a href="../run-at-home/" aria-current="page">Run one at home</a><a href="../style/">How to get 4o&#x27;s style from another model</a></div></div><div class="sp-more-cols sp-more-wide"><div class="sp-more-group"><p class="sp-more-label">Save</p><a href="../save/">Save your conversations</a><a href="../save/#custom-gpts">Save a custom GPT before December 11</a></div><div class="sp-more-group"><p class="sp-more-label">Read</p><a href="../read/">Read 4o&#x27;s answers</a><a href="../archive/">The archive</a><a href="../voice-samples/">Everyday moments</a><a href="../early-experiment/">An early experiment</a><a href="../ask-4o/">Ask <span class="nb">GPT-4o</span> a question</a></div><div class="sp-more-group"><p class="sp-more-label">Compare</p><a href="../compare/">Side by side</a><a href="../vote/">Compare replies and rate them</a><a href="../vote/results/">Results so far</a><a href="../sounds-like-4o/">Does it sound like 4o?</a></div><div class="sp-more-group"><p class="sp-more-label">Models</p><a href="../models/">Models to replace 4o</a><a href="../open-models/">Downloadable 4o-style models</a><a href="../run-at-home/" aria-current="page">Run one at home</a><a href="../style/">How to get 4o&#x27;s style from another model</a></div><div class="sp-more-group"><p class="sp-more-label">Data</p><a href="../download/"><span class="nb">GPT-4o</span> data sets</a><a href="../researchers/">For researchers</a><a href="../other-data-sets/">Other people&#x27;s data sets</a><a href="../how-this-was-made/">How this was made</a></div><div class="sp-more-group"><p class="sp-more-label">About <span class="nb">GPT-4o</span></p><a href="../what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="../is-gpt-4o-coming-back/">Is <span class="nb">GPT-4o</span> coming back?</a><a href="../timeline/"><span class="nb">GPT-4o</span> timeline</a><a href="../questions/">Questions and answers</a><a href="../gpt-4o-system-prompt/"><span class="nb">GPT-4o</span>&#x27;s system prompt</a><a href="../glossary/">Glossary</a><a href="../news/">News</a></div><div class="sp-more-group"><p class="sp-more-label">People and press</p><a href="../community/">Community and petitions</a><a href="../what-people-are-saying/">What people are saying</a><a href="../around-the-world/">Around the world</a><a href="../reading/">Research and reading</a></div><div class="sp-more-group"><p class="sp-more-label">This site</p><a href="../support/">Support and resources</a><a href="../about/">About this site</a><a href="../mailing-list/">Mailing list and requests</a><a href="../privacy/">Privacy &amp; data</a></div></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="Primary"><a href="/read/">Read</a><a href="/download/">Data</a><a href="/save/">Save</a>
+    <details class="cass-future" data-menu><summary>Persona tools <span>· Planned</span></summary>
+      <div class="cass-pop"><strong>sovereignsteward.ai</strong>
+        <p>Planned companion site for style prompts and moving a persona to another model. Name provisional. Not live yet.</p>
+      </div>
+    </details>
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/support/" aria-label="Support if you’re missing GPT-4o">Missing <span class="nb">GPT-4o</span>?</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>Menu</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="Menu"><a href="/read/">Read</a><a href="/download/">Data</a><a href="/save/">Save your chats</a><a href="/voices/">Other voices</a><a href="/find-a-model/">Make new friends</a><a href="/what-was-gpt-4o/">What was <span class="nb">GPT-4o</span>?</a><a href="/support/">Support if you&#x27;re missing <span class="nb">GPT-4o</span></a><a href="/more/">All pages</a></nav>
     </details>
   </div>
-</header>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="Breadcrumb"><a href="/">Home</a><a href="/find-a-model/">Make new friends</a><span aria-current="page">Run one at home</span></nav></div>
 
-<nav class="sp-tabs" aria-label="Sections, as tabs">
-  <a class="sp-tab sp-sec-home" href="../"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-home"/></svg>Home</a>
-  <a class="sp-tab sp-sec-save" href="../save/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-save"/></svg>Save</a>
-  <a class="sp-tab sp-sec-read" href="../read/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-read"/></svg>Read</a>
-  <a class="sp-tab sp-sec-compare" href="../compare/"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-compare"/></svg>Compare</a>
-  <a class="sp-tab sp-sec-models" href="../models/" aria-current="true"><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-models"/></svg>Models</a>
-</nav>
-
-<div class="sp-band sp-sec-models" data-band>
-  <div class="sp-band-in">
-    <a class="sp-back" href="../models/" data-back><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-back"/></svg><span data-back-label>Models</span></a>
-    <div class="sp-where"><span class="sp-crumb" data-crumb></span><p class="sp-title" data-title>Run one at home</p></div>
-  </div>
-</div>
-
-<main id="main">
-<section class="sp-head">
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
   <div class="wrap">
     
     <h1>Run a 4o-style model on your own computer</h1>
@@ -136,14 +115,9 @@
 </section>
 <div class="sp-page sp-wrap sm-layout">
   
-    <div class="sm-side"><nav class="sp-panel sm-toc" aria-label="On this page"><div class="sp-panel-bar sp-soft"><p class="label sm-label">On this page</p></div><ol class="sp-toc-list"><li><a href="#what-you-need">What you need</a></li><li><a href="#install">Step 1: Install LM Studio</a></li><li><a href="#download">Step 2: Download the model</a></li><li><a href="#chat">Step 3: Load it and start a chat</a></li><li><a href="#instruction">Step 4: Give it the February instruction</a></li><li><a href="#license">The license</a></li><li><a href="#privacy">Your privacy</a></li><li><a href="#other-models">Same steps, different file</a></li><li><a href="#if-it-does-not-work">If it does not work</a></li></ol></nav></div>
+    <div class="sm-side"></div>
     <div class="sm-main">
-<div class="sm-first sp-panel sm-callout">
-<div class="sp-panel-bar"><p class="label sm-label">What this is, and what it is not</p></div><div class="sm-part">
-<p><strong>What it is.</strong> Nova-Qwen-14B is a model anyone can download. Its maker says it was fine-tuned on 3,066 <span class="nb">GPT-4o</span> conversations. With a free app called LM Studio, it runs on your own computer. It costs nothing, and your chats stay with you.</p>
-<p><strong>What it is not.</strong> It is not <span class="nb">GPT-4o.</span> It will not know your old chats. We asked it the same questions as <span class="nb">GPT-4o.</span> You can see how visitors have rated it on <a href="../vote/results/">Results so far</a>. There is no other result yet on how close it sounds. You can <a href="../compare/?m=nova-qwen14">read its answers beside <span class="nb">GPT-4o</span>'s</a> and judge for yourself.</p>
-<p class="src sm-src">Sources: <a href="../open-models/">Downloadable models said to sound like <span class="nb">GPT-4o</span></a> (the maker's claim, as this site records it)</p>
-</div></div>
+
 <section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="what-you-need">What you need</h2></div><div class="sm-part">
 <ul>
 <li><strong>A Mac with an Apple chip</strong> (M1, M2, M3 or M4) and macOS 14 or newer. Macs with an Intel chip cannot run LM Studio.</li>
@@ -152,16 +126,16 @@
 <li><strong>About 9 GB of free disk space</strong> for the model file, plus room for the app.</li>
 <li><strong>An internet connection</strong> to download the app and the model. After that, chatting works offline.</li>
 </ul>
-<p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio: System Requirements</a>; <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio: Offline Operation</a>; <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>, all read November 22, 2026</p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="install">Step 1: Install LM Studio</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio: System Requirements</a>; <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio: Offline Operation</a>; <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>, all read November 22, 2026</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="install">Step 1: Install LM Studio</h2></div><div class="sm-part">
 <ol class="sp-steps">
 <li>Go to <a href="https://lmstudio.ai/download" rel="noopener">LM Studio's download page</a>.</li>
 <li>Download the installer for your computer (macOS or Windows).</li>
 <li>Open it and install it the way you would any other program.</li>
 </ol>
 <p>Running models on your own computer is LM Studio's free plan. It also sells paid plans for models it runs online. You do not need them for this.</p>
-<p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/basics" rel="noopener">LM Studio: Get started</a>; <a href="https://lmstudio.ai/download" rel="noopener">LM Studio: Download</a>; <a href="https://lmstudio.ai/pricing" rel="noopener">LM Studio: Pricing</a>, all read November 22, 2026</p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="download">Step 2: Download the model</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/basics" rel="noopener">LM Studio: Get started</a>; <a href="https://lmstudio.ai/download" rel="noopener">LM Studio: Download</a>; <a href="https://lmstudio.ai/pricing" rel="noopener">LM Studio: Pricing</a>, all read November 22, 2026</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="download">Step 2: Download the model</h2></div><div class="sm-part">
 <ol class="sp-steps">
 <li>Open LM Studio and go to the <strong>Discover</strong> tab. The shortcut is ⌘ + 2 on a Mac, or Ctrl + 2 on Windows.</li>
 <li>In the search bar, type <code>Lighstromo/Nova-Qwen-14B-GGUF</code>. You can also paste its address: <code>https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF</code>.</li>
@@ -169,8 +143,8 @@
 <li>Download it. This can take a while on a slow connection.</li>
 </ol>
 <p>The two choices are the same model, compressed by different amounts. A smaller file needs less memory and gives up a little quality. LM Studio's advice is to choose a 4-bit option or higher if your computer can run it; Q4_K_M is the 4-bit one. We ran the larger Q6_K file for our own test. <a href="../glossary/#model-files">What &quot;compressed&quot; means</a>.</p>
-<p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/basics/download-model" rel="noopener">LM Studio: Download an LLM</a>; <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>, read November 22, 2026</p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="chat">Step 3: Load it and start a chat</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/basics/download-model" rel="noopener">LM Studio: Download an LLM</a>; <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>, read November 22, 2026</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="chat">Step 3: Load it and start a chat</h2></div><div class="sm-part">
 <ol class="sp-steps">
 <li>Go to the <strong>Chat</strong> tab.</li>
 <li>Open the model loader. The shortcut is ⌘ + L on a Mac, or Ctrl + L on Windows.</li>
@@ -179,22 +153,22 @@
 </ol>
 <p>To start a new chat, click <strong>+</strong>, or press ⌘ + N on a Mac, Ctrl + N on Windows.</p>
 <p>The answer appears a few words at a time. How fast depends on your computer.</p>
-<p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/basics" rel="noopener">LM Studio: Get started</a>; <a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">LM Studio: Manage chats</a>, read November 22, 2026</p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="instruction">Step 4: Give it the February instruction</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/basics" rel="noopener">LM Studio: Get started</a>; <a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">LM Studio: Manage chats</a>, read November 22, 2026</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="instruction">Step 4: Give it the February instruction</h2></div><div class="sm-part">
 <p>A system prompt is a short instruction the model reads before every message. It changes how a model answers.</p>
 <ul>
 <li><strong>Which words.</strong> Copy the February instruction from the <a href="../style/">Style page</a>. It is the paragraph this project used to ask for <span class="nb">GPT-4o</span>'s warmth and directness. In our one test it brought <span class="nb">GPT-4o</span>'s own opening closer to how ChatGPT's <span class="nb">GPT-4o</span> opened.</li>
 <li><strong>Why it matters for this model.</strong> If you give Nova-Qwen-14B no instruction, its own setup adds Qwen's standard opening instruction instead. Its maker's page suggests one of its own: &quot;You are Nova, a warm, witty, and thoughtful AI assistant.&quot;</li>
 <li><strong>Where it goes.</strong> LM Studio keeps system prompts in Presets, in the settings sidebar. A Preset saves your system prompt so every new chat starts with it. If you see only the chat and no settings, LM Studio is in User mode, which shows only the chat. Turn on Developer mode in <strong>Settings</strong>, then <strong>Developer</strong>, to see every setting.</li>
 </ul>
-<p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/presets" rel="noopener">LM Studio: Config Presets</a>; <a href="https://lmstudio.ai/docs/app/user-interface/modes" rel="noopener">LM Studio: User or Developer</a>; <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>, read November 22, 2026; <a href="../how-this-was-made/">How this was made</a></p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="license">The license</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/presets" rel="noopener">LM Studio: Config Presets</a>; <a href="https://lmstudio.ai/docs/app/user-interface/modes" rel="noopener">LM Studio: User or Developer</a>; <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>, read November 22, 2026; <a href="../how-this-was-made/">How this was made</a></p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="license">The license</h2></div><div class="sm-part">
 <p>Nova-Qwen-14B is released under the <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">Apache 2.0 license</a>, which lets anyone use, copy and share it for free, as long as a copy of the license goes with it.</p>
-<p class="src sm-src">Sources: <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>; <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">Apache License 2.0</a>, read November 22, 2026</p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="privacy">Your privacy</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</a>; <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">Apache License 2.0</a>, read November 22, 2026</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="privacy">Your privacy</h2></div><div class="sm-part">
 <p>LM Studio's documentation says &quot;nothing you enter into LM Studio when chatting with LLMs leaves your device&quot;, and it saves your chats as files on your own computer.</p>
-<p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio: Offline Operation</a>; <a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">LM Studio: Manage chats</a>, read November 22, 2026</p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="other-models">Same steps, different file</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio: Offline Operation</a>; <a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">LM Studio: Manage chats</a>, read November 22, 2026</p></details></section><section class="sp-panel sm-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="other-models">Same steps, different file</h2></summary><div class="sp-panel-bar"></div><div class="sm-part">
 <p>The other models on the <a href="../open-models/">open models page</a> work the same way: search for the name in Step 2 and pick a file that fits your memory. What differs:</p>
 <ul>
 <li><strong>Helcyon-4o v4.0 (Mistral Nemo 12B).</strong> Files of 8.73 GB or 10.06 GB. Apache 2.0. Its maker's page advertises &quot;Zero Guardrails&quot;.</li>
@@ -203,8 +177,8 @@
 <li><strong>Aura-4o-Rebirth (Gemma 4 31B).</strong> Apache 2.0. The version we ran is 21.85 GB, too large for a 16 GB computer.</li>
 <li><strong><span class="nb">GPT-4o</span> distillation on Llama 3.1 8B</strong> and <strong><span class="nb">GPT-4o</span> distillation on Llama 3.3 70B.</strong> These are add-ons, not complete files: each is applied to a separate model from Meta, under Meta's Llama license. The steps on this page do not cover add-ons, and most people cannot run the 70B one.</li>
 </ul>
-<p class="src sm-src">Sources: <a href="../open-models/">Downloadable models said to sound like <span class="nb">GPT-4o</span></a>; <a href="https://huggingface.co/XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF" rel="noopener">Hugging Face: XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF</a>; <a href="https://huggingface.co/XeyonAI/MN-Helcyon-GPT-4o-12b-v4.5-GGUF" rel="noopener">Hugging Face: XeyonAI/MN-Helcyon-<span class="nb">GPT-4o</span>-12b-v4.5-GGUF</a>, read November 22, 2026</p>
-</div></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="if-it-does-not-work">If it does not work</h2></div><div class="sm-part">
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="../open-models/">Downloadable models said to sound like <span class="nb">GPT-4o</span></a>; <a href="https://huggingface.co/XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF" rel="noopener">Hugging Face: XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF</a>; <a href="https://huggingface.co/XeyonAI/MN-Helcyon-GPT-4o-12b-v4.5-GGUF" rel="noopener">Hugging Face: XeyonAI/MN-Helcyon-<span class="nb">GPT-4o</span>-12b-v4.5-GGUF</a>, read November 22, 2026</p></details></details></section><section class="sp-panel sm-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="if-it-does-not-work">If it does not work</h2></summary><div class="sp-panel-bar"></div><div class="sm-part">
 <p>These are the limits LM Studio's own documentation names:</p>
 <ul>
 <li><strong>Your Mac has an Intel chip.</strong> LM Studio does not support Intel Macs.</li>
@@ -213,23 +187,23 @@
 <li><strong>Your Windows PC's processor lacks AVX2.</strong> LM Studio needs it on PCs with an x64 processor, which is most of them.</li>
 <li><strong>Search or download does nothing.</strong> Finding and downloading models needs the internet. Chatting with a model you already have does not.</li>
 </ul>
-<p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio: System Requirements</a>; <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio: Offline Operation</a>, read November 22, 2026</p>
 
-    </div></section></div>
+
+    </div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio: System Requirements</a>; <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio: Offline Operation</a>, read November 22, 2026</p></details></details></section></div>
   
-</div>
+</div><nav class="sp-panel sm-toc" aria-label="On this page"><details class="cassette-contents"><summary>On this page</summary><ol class="sp-toc-list"><li><a href="#what-you-need">What you need</a></li><li><a href="#install">Step 1: Install LM Studio</a></li><li><a href="#download">Step 2: Download the model</a></li><li><a href="#chat">Step 3: Load it and start a chat</a></li><li><a href="#instruction">Step 4: Give it the February instruction</a></li><li><a href="#license">The license</a></li><li><a href="#privacy">Your privacy</a></li><li><a href="#other-models">Same steps, different file</a></li><li><a href="#if-it-does-not-work">If it does not work</a></li></ol></details></nav><details class="cass-notice"><summary>What this is, and what it is not</summary><div class="sm-part">
+<p><strong>What it is.</strong> Nova-Qwen-14B is a model anyone can download. Its maker says it was fine-tuned on 3,066 <span class="nb">GPT-4o</span> conversations. With a free app called LM Studio, it runs on your own computer. It costs nothing, and your chats stay with you.</p>
+<p><strong>What it is not.</strong> It is not <span class="nb">GPT-4o.</span> It will not know your old chats. We asked it the same questions as <span class="nb">GPT-4o.</span> You can see how visitors have rated it on <a href="../vote/results/">Results so far</a>. There is no other result yet on how close it sounds. You can <a href="../compare/?m=nova-qwen14">read its answers beside <span class="nb">GPT-4o</span>'s</a> and judge for yourself.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="src sm-src">Sources: <a href="../open-models/">Downloadable models said to sound like <span class="nb">GPT-4o</span></a> (the maker's claim, as this site records it)</p></details></details></div>
 </main>
 
-<footer class="sp-foot">
-  <div class="sp-foot-in">
-    <p class="sp-foot-name"><span class="sp-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Friends of 4o</p>
-    <p>Made by <a href="https://grantwilliams.ai/">Grant Williams</a>. Not affiliated with OpenAI.</p>
-    <p>Every <span class="nb">GPT-4o</span> answer we publish is printed as it was given, with its source. The measured studies behind it are at <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p>
-    <p>No cookies. No ads. Cloudflare counts visits. We save votes and form messages, and sell nothing. <a href="../privacy/">Privacy &amp; data</a></p>
-    <p><a href="../more/">All pages</a></p>
-  </div>
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>Made by <a href="https://grantwilliams.ai/">Grant Williams</a>. Not affiliated with OpenAI.</p></div>
+    <nav aria-label="Footer"><a href="/how-this-was-made/">Sources &amp; methods</a><a href="/download/#rights">Reuse &amp; citation</a><a href="/privacy/">Privacy</a><a href="/more/">All pages</a><a href="/support/">Support if you’re missing <span class="nb">GPT-4o</span></a></nav>
+  </div><div class="cassette-width cass-colophon"><p>Every <span class="nb">GPT-4o</span> answer we publish is printed as it was given, with its source. The measured studies behind it are at <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p><p>No cookies. No ads. Cloudflare counts visits. We save votes and form messages, and sell nothing. <a href="/privacy/">Privacy &amp; data</a></p></div>
 </footer>
 <script src="../js/site.js" defer></script>
-<script src="../js/shell.js" defer></script>
+<script src="../js/cassette.js" defer></script>
 </body>
 </html>
