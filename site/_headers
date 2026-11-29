@@ -29,6 +29,12 @@
 /google3f6445eb0d3457b7.html
   X-Robots-Tag: noindex
 
+https://friendsof4o-site.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.friendsof4o-site.pages.dev/*
+  X-Robots-Tag: noindex
+
 /vote/*
   X-Robots-Tag: noindex
 
