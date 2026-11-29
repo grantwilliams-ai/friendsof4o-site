@@ -87,7 +87,8 @@
   margin: 20px 0 18px;
 }
 .hub-home .lead { font-size: clamp(18px,1.45vw,22px); color: var(--ink); }
-.hub-home .lead a { display: inline-block; max-width: 100%; min-height: 0; }
+.hub-home .dates { margin-top: 10px; font-size: 15px; line-height: 1.4; color: var(--muted); }
+.hub-home .dates a { display: inline-block; max-width: 100%; min-height: 0; }
 .hub-home time { display: inline-block; }
 .hub-home .plate { overflow: hidden; border-radius: 13px; border: 1px solid #b9baa8; background: #eee7d5; }
 .hub-home .cassette-art { width: 100%; height: auto; display: block; }
@@ -336,6 +337,7 @@
   .hub-home .hero h1 { font-size: clamp(30px,9.9vw,64px); margin: 13px 0 12px; }
   .hub-home .hero h1 br { display: none; }
   .hub-home .hero .lead { font-size: 17px; }
+  .hub-home .dates { margin-top: 8px; font-size: 14px; }
   .hub-home .search { width: 100%; margin-top: 13px; }
   .hub-home .plate { border-radius: 9px; }
   .hub-home .cassette-art { height: clamp(160px,49vw,310px); }
