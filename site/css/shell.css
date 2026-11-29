@@ -1,48 +1,3 @@
-/* Friends of 4o: the "Sunset Panels" shell and its reusable pieces (Grant's choice, 2026-11-25).
-   The one copy, in static_panels/: a plain build never copies it. Loaded after today's colors.css and site.css,
-   and after css/shell-colors.css, which names every colour used here. sitebuild/panels/shell.py writes the markup.
-
-   The shell, on every page:
-     sp-support             the support line at the very top
-     sp-top                 the night top bar: the wordmark, the five sections on a wide screen, and More
-     sp-band                the sticky section band: a back button that names where it goes, the place, the
-                            current screen and, in a sitting of the vote, the progress
-     sp-tabs                five fixed bottom tabs on a phone, each capped with its section's colour
-     sp-foot                the night footer
-     sp-head                a page's own title block under the band (site.head() in the new frame)
-   Pieces for a page that has been converted. A converted region wears class "sp-page"; inside it headings and
-   paragraphs start from nothing, and these are made for it. (The rules say `main :where(.sp-page) h2`: they count
-   as much as `main h2` and no more, so one class of a page's own is enough to change them.)
-     sp-wrap, sp-hub, sp-stack   the page's column; two panels side by side on a wide screen; a stack of panels
-     sp-h1, sp-h2, sp-lead, sp-note   type
-     sp-panel               a dark-edged panel with a title bar (sp-panel-bar, sp-soft for the quiet kind)
-     sp-rows, sp-row        a panel's list of places to go (sp-row-off: named, not built, with a tag)
-     sp-toc-list            "On this page": a panel's list of links that go down the page
-     sp-steps               numbered steps: a numbered square for each (shell.steps() puts the class on an <ol>)
-     vbtn, vlink            a button with a solid lip under it (vbtn-primary: the section's colour), a text link
-     sp-tag                 a small tag ("Coming")
-     sp-field, sp-check     a form field with its label; a tick box
-     sp-article             long reading text: headings, lists, quotes, sources
-     sp-table-wrap, sp-table     a table in its own frame; under 700 px each row is a block, so it fits a 320 px
-                            screen (a cell with data-th shows that column's name before its words)
-     sp-callout, sp-notice  a note that stands out; a quiet boxed note
-     sp-answer              a printed answer outside a conversation
-     sp-pager               previous and next
-     sp-thread, chat-turn   a conversation: a person on the right, models on the left, each with a mark and a label.
-                            Colour by speaker (chat-turn-person, chat-turn-model for GPT-4o, chat-turn-other), never by side.
-                            sp-av-4o on a chat-av draws GPT-4o's "4o" here, so it adds no word to the page.
-     sp-saved, sp-try       a line that says what was answered; the "Where to try it" box
-   A page says which section it is in with one class: sp-sec-save, sp-sec-read, sp-sec-compare, sp-sec-models,
-   sp-sec-home or sp-sec-more. In the whole-site build it is on <body>; panels, buttons and the band take its colour.
-
-   What sticks, and how tall it is (set on <body>, for a page's own sticky pieces):
-     --sp-stick-top         everything stuck at the top: the band on a phone; the top bar and the band on a wide screen
-     --sp-stick-bottom      everything stuck at the bottom: the tabs on a phone; nothing on a wide screen
-     (--sp-bar-h, --sp-band-h, --sp-tabs-h are the parts.)  Use: top: calc(var(--sp-stick-top) + 12px).
-
-   The floor: reading text 18 px, nothing under 16 px, a button at least 54 px tall, any other target at least 48.
-   The last part of this file dresses today's page bodies inside the shell until a page builder converts them. */
-
 /* ---------- What a region uses when no section owns it, and the four sections ---------- */
 :root {
   --sp-c: var(--sp-night); --sp-on: var(--sp-white); --sp-deep: var(--sp-night2); --sp-chip: var(--sp-night2);
@@ -73,7 +28,7 @@ html { --sp-bar-h: 0px; --sp-band-h: 59px; --sp-tabs-h: calc(71px + env(safe-are
 html:has(body.kind-home) { --sp-band-h: 0px; }       /* the home page has no band */
 body { background: var(--sp-bg); color: var(--sp-ink); font: 400 18px/1.55 var(--sans); padding-bottom: var(--sp-tabs-h); }
 body.kind-home { --sp-band-h: 0px; --sp-stick-top: var(--sp-bar-h); }      /* the same, for a browser without :has() */
-/* today's own margins for a place a link lands on (css/site.css) would now be added to the padding above */
+
 :target, .finder-group, .finder-card, .turn, .voice-view { scroll-margin-top: 0; }
 main :where(.sp-page) h1, main :where(.sp-page) h2, main :where(.sp-page) h3, main :where(.sp-page) h4, main :where(.sp-page) h5, .sp-band h1 { margin: 0; font-size: inherit; font-weight: 700; line-height: 1.25; letter-spacing: 0; text-wrap: wrap; }
 /* a short screen is still a whole screen: the footer starts under it, and the page can always be scrolled up to the band */
@@ -216,7 +171,7 @@ main :where(.sp-page) a.sp-row { color: var(--sp-ink); }
 .sp-row-off:hover { background: none; }
 
 /* "On this page": a panel whose rows go down the page (a soft title bar, then <ol class="sp-toc-list"> of links) */
-main .sp-toc-list { list-style: none; margin: 0; padding: 0; border: 0; }       /* "main": it also counts for more than today's .toc rules */
+main .sp-toc-list { list-style: none; margin: 0; padding: 0; border: 0; }
 main .sp-toc-list a { display: block; position: relative; min-height: 54px; margin: 0; padding: 13px 48px 13px 16px; border: 0; border-top: 2px solid var(--sp-line);
   color: var(--sp-ink); font-size: 18px; font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
 main .sp-toc-list li:first-child a { border-top: 0; }
@@ -459,7 +414,7 @@ main :where(.sp-page) .sp-answer .answer-text :is(h2, h3, h4, h5, h6) { font-siz
 }
 @media (prefers-reduced-motion: reduce) {
   .vbtn:active, .vbtn[aria-pressed="true"] { transform: none; }
-  *::before, *::after { transition: none !important; animation: none !important; }     /* today's rule stops at the elements themselves */
+  *::before, *::after { transition: none !important; animation: none !important; }
 }
 
 /* ---------- A short or a very narrow screen (a phone or a laptop zoomed to 200%) ----------
@@ -478,16 +433,11 @@ main :where(.sp-page) .sp-answer .answer-text :is(h2, h3, h4, h5, h6) { font-siz
   body.sp-shell .cmp-tabs { position: static; }
 }
 
-/* =====================================================================================================
-   Today's page bodies inside the shell (the whole-site build, body.sp-shell).
-   A page a builder has not converted keeps today's markup and site.css. These rules only make it sit right
-   under the band and above the tabs, and give every page its title block. A page builder takes over a page
-   by restyling it in its own stylesheet; nothing here needs to be undone first.
-   ===================================================================================================== */
-body.sp-shell { --gutter: var(--sp-gutter); }                       /* today's column lines up with the band's */
+
+body.sp-shell { --gutter: var(--sp-gutter); }
 body.sp-shell .wrap:not(.wrap-narrow) { max-width: var(--sp-max); }
 
-/* the page's own title block (site.head() in the new frame): the same parts as today's, on the section's tint */
+
 .sp-head { position: relative; background: var(--sp-tint); color: var(--sp-ink); border-bottom: 2px solid var(--sp-edge); padding: 16px 0 18px; }
 .sp-head h1 { margin: 0 0 8px; max-width: 24em; font-size: clamp(26px, 3vw, 36px); font-weight: 700; line-height: 1.15; letter-spacing: -.015em; overflow-wrap: break-word; }
 .sp-head h1.share-q { max-width: 30em; font-size: clamp(23px, 3.1vw, 34px); font-weight: 600; line-height: 1.28; letter-spacing: -.01em; text-wrap: pretty; }
@@ -518,7 +468,7 @@ body.sp-shell .sp-head.is-narrow .wrap { max-width: calc(760px + 2 * var(--gutte
 /* the archive's search box used to ride up over the night sky: under the title block it starts below it */
 body.sp-shell .arch-find { margin-top: 24px; }
 
-/* today's sticky and fixed pieces, moved to sit under the band and above the tabs */
+
 body.sp-shell .keep-bar { top: var(--sp-stick-top); z-index: 20; }
 body.sp-shell .keep-bar:not([data-on]) { visibility: hidden; }      /* it used to wait above the screen's top edge */
 body.sp-shell .cmp-tabs { top: var(--sp-stick-top); }

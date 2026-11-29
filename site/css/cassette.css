@@ -85,7 +85,7 @@ button, summary { cursor: pointer; }
 .cass-crumb > a { min-height: var(--tap); }
 .cass-crumb > a:hover { text-decoration: underline; }
 .cass-crumb > :has(~ :not(:empty):not([hidden]))::after { content: "\00a0/"; color: var(--muted); }
-.cass-vote-hub:has(+ [data-back][href="/find-a-model/"]), .cass-crumb > :empty { display: none; }
+.cass-crumb > :empty { display: none; }
 .cass-vote-title {
   font-size: clamp(32px, 4.4vw, 62px); letter-spacing: -.045em; line-height: 1.03;
   font-weight: 600; margin: 22px 0 18px; text-wrap: balance;

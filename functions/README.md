@@ -4,14 +4,14 @@ Cloudflare Pages Functions for friendsof4o.com. Cloudflare serves `site/` as the
 this folder beside them: `functions/api/signup.js` answers at `/api/signup`, and so on. `lib/forms.js` (beside
 this folder) holds what they share.
 
-Each one answers "not connected" (501) and keeps nothing until its setting exists in the Pages project.
+A handler that lacks a required binding answers "not connected" (501). The guessing game keeps no picks.
 
 | File | For | Switched on by |
 |---|---|---|
 | `api/signup.js` | A mailing-list signup. The address goes to the mailing service (Kit) and nowhere else. | `KIT_API_KEY` (secret), `KIT_FORM_ID`, and the database `DB` (for the hourly limits only) |
-| `api/suggestion.js` | "Tell us what you need". Stored in the site's own database. | a D1 database bound as `DB` |
+| `api/suggestion.js` | "Tell us what you need" and feedback on the letter of introduction. Stored in the site's own database. | a D1 database bound as `DB` |
 | `api/ask.js` | A question for GPT-4o. Stored in the same database, marked as a question. | the same `DB` |
-| `api/pick.js` | One pick in "Does it sound like 4o?". Not written yet: always "not connected". | nothing yet |
+| `api/pick.js` | One pick in "Does it sound like 4o?". Picks are not recorded. | none |
 | `api/vote.js` | One vote in "Which model sounds most like GPT-4o?" (`lib/vote.js`). | the database `DB` AND the setting `VOTE_OPEN` = `yes` |
 | `api/vote-pref.js` | The answer to "Would you like a reply like this?" for a saved vote. | the same two |
 | `api/vote-opened.js` | Marks that "See which model wrote this" was pressed for a saved vote. | the same two |
@@ -59,7 +59,9 @@ The handlers are tested locally with a fake database and a fake Kit (nothing is 
 `node ../2026-11-22_fo4o-site-review/helpers/forms/test_handlers.mjs .` from the build folder (48 of 48 on
 2026-11-26).
 
-## The vote (added 2026-11-24, rebuilt for the first real set 2026-11-25; its pages are on the site, saving is not switched on)
+## The vote
+
+The live site saves votes and publishes finished UTC days.
 
 Without both switches every call answers 501, keeps nothing and touches no table.
 
@@ -135,11 +137,9 @@ The Cloudflare cache is not used.
 
 Tests (nothing is sent anywhere): the real handlers over SQLite in memory (`tools/fake_d1.mjs`, Node's own
 `node:sqlite`), `node ../2026-11-24_fo4o-voting-study/tools/test_vote.mjs .` from the build folder (329 of 329 on
-2026-11-26). The preview server (`tools/vote_preview_server.mjs`) runs the same handlers. Not tested: Cloudflare's
-own local tools (wrangler, D1 itself, the routing of `/api/votes.csv`); they are not installed here. The statements
-added on 2026-11-26 are plain SQLite, but none of them has run on D1 itself.
+2026-11-26). The local preview server (`tools/vote_preview_server.mjs`) runs the same handlers. On November 26, 2026, all 57 Cloudflare preview checks passed with D1, as recorded in `PROGRESS.md`.
 
-### The test on a Cloudflare preview (tools added 2026-11-26; not yet run against Cloudflare)
+### Testing on a Cloudflare preview
 
 A branch named `vote-test` of the site's repository is built by Cloudflare Pages as a preview, apart from the live
 site, at `https://vote-test.friendsof4o-site.pages.dev`. The project's Preview settings must bind a separate test

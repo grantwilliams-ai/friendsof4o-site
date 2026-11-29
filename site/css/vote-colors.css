@@ -1,15 +1,3 @@
-/* Friends of 4o: the colours that only the vote's pages use, as named values, light and dark. Copied into the site
-   only by a build with --with-vote, and loaded after colors.css, so a normal build's colors.css stays exactly as it
-   is. When the vote is published these blocks can move into colors.css as they are.
-
-   The sunset family tells a conversation's turns apart, each in its own shaded box:
-     a person's turn          peach
-     a named model's turn     violet (GPT-4o on the vote's pages)
-     another model's turn     rose (a model whose name is hidden, or one set beside the first)
-   Each has a fill, an edge, and an ink for its heading. On the night page the edges are the light ones of each
-   family, so the three boxes part clearly from the page and from each other. The heading's words say whose turn it is; the colour only
-   backs them up. Body text on every fill is --ink, and small text --ink-2; both pass AA on all three, light and dark.
-*/
 :root {
   --turn-person: #ffe3c6;          /* a person's message */
   --turn-person-edge: #f0b07c;

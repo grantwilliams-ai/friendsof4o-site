@@ -51,14 +51,12 @@
     button.hidden = false;
   }
 
-  // site.js accepts one suggestion text plus email and honeypot fields.
-  // This form needs its own adapter because it has several answers and no email field.
   const form = document.getElementById('letter-feedback');
   const submit = form.querySelector('[type="submit"]');
   const status = form.querySelector('[data-form-note]');
   const fields = form.elements;
   const replies = {
-    'not-connected': 'This form is not connected yet, so nothing was sent or saved.',
+    'not-connected': 'This form is not connected, so nothing was sent or saved.',
     unconfirmed: 'We could not confirm this went through.',
     closed: 'This form has closed, so nothing was sent.',
     busy: 'Too many sends in the last hour, so this one was not sent. Please try again later.',

@@ -1,22 +1,3 @@
-/* Friends of 4o, Sunset Panels: package C, Compare. Loaded only on /compare/ and /sounds-like-4o/, after
-   site.css, shell-colors.css and shell.css. No colours here: every colour is a name from shell-colors.css.
-
-   Most of both pages is written in the browser by js/compare.js and js/game.js (not edited), so most of this file
-   dresses the classes and data-* hooks those scripts write. sitebuild/panels/compare.py regroups the built markup.
-
-   Colour by speaker, never by side. A turn's colours are the shell's six names (--t-bg, --t-head, --t-edge,
-   --t-ink, --t-av, --t-avink):
-     a person         the question: the shell's chat-turn-person
-     GPT-4o           violet: the compare page's left column always (js/compare.js lets it be nothing else); its
-                      right column when the menu there is on one of GPT-4o's own versions; in the game, the answer
-                      the reveal marks data-shown="gpt4o"
-     another model    rose: the compare page's right column otherwise
-     not named        the plain frame: the game's two answers before the reveal, and the other answer after it
-                      (it is sometimes one of GPT-4o's own API versions, and the page has no hook that says so)
-
-   What sticks: on a phone the compare page's two tabs under the band, and the game's question above the tabs.
-   The floor: nothing under 16 px, reading text 19 px, anything to press at least 48 px tall. */
-
 /* ---------- both pages: links, buttons, small notes, an answer's own text ---------- */
 .cmp a, .game-page a, .game a { color: var(--sp-link); text-decoration-color: currentColor; text-decoration-thickness: 2px; text-underline-offset: 4px; font-weight: 600; }
 .cmp a:hover, .game-page a:hover, .game a:hover { color: var(--sp-link); }
@@ -294,10 +275,7 @@ body.pg-sounds-like-4o .pick-bar { position: static; display: block; padding: 0;
   .game-page .answer-text { font-size: 20px; }
 }
 
-/* ----- the home page's one written round (block "game"), whole, under the page's own game -----
-   js/game.js plays the first game on a page, which is the one above. Where scripts run, that game is the page and
-   this round would be a second one that cannot be played, so it is not shown. Where scripts are off, the game
-   above cannot load and this round is the one that works: it is shown in its place. */
+
 body.pg-sounds-like-4o #one-round { display: none; }
 @media (scripting: none) {
   body.pg-sounds-like-4o #one-round { display: block; }

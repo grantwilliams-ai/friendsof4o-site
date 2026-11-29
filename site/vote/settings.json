@@ -1365,7 +1365,7 @@
    ]
   },
   "glm53-flash-api": {
-   "name": "GLM-5.3 Flash, hosted",
+   "name": "GLM-5.3-Flash, hosted",
    "maker": "Z.ai",
    "group": "hosted",
    "setup": "",
@@ -1753,12 +1753,12 @@
   },
   "grok47": {
    "name": "Grok 4.7",
-   "maker": "xAI",
+   "maker": "SpaceXSI",
    "group": "hosted",
    "setup": "",
    "setup_note": "",
    "what": "Hosted model. Asked through the API, not the maker's app.",
-   "tested": "An answer from the API, not from the maker's app. Asked through OpenRouter, served by xAI, as x-ai/grok-4.7. Asked on November 25, 2026.",
+   "tested": "An answer from the API, not from the maker's app. Asked through OpenRouter, served by SpaceXSI (recorded as xAI), as x-ai/grok-4.7. Asked on November 25, 2026.",
    "details": [
     [
      "Model asked",
@@ -1808,12 +1808,12 @@
      "label": "Grok app",
      "url": "https://grok.com/",
      "needs": "paid plan (SuperGrok)",
-     "note": "Grok 4.7 runs Expert mode, which shows as needing an upgrade; xAI says paid subscribers also get it in Fast mode.",
+     "note": "Grok 4.7 runs Expert mode, which shows as needing an upgrade; SpaceXSI says paid subscribers also get it in Fast mode.",
      "checked": "2026-11-25"
     },
     {
      "kind": "api",
-     "label": "xAI API",
+     "label": "SpaceXSI API",
      "url": "https://docs.x.ai/docs/models",
      "needs": "API key and credit",
      "note": "",

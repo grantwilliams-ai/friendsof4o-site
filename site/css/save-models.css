@@ -1,30 +1,10 @@
-/* Friends of 4o, Sunset Panels: package D, Save and Models. Loaded only on this package's pages
-   (/save/, /models/, /open-models/, /run-at-home/, /style/), after shell-colors.css and shell.css.
-   No colours here: every colour is a name from shell-colors.css. The markup is written by
-   sitebuild/panels/save_models.py, which renames today's classes, so nothing in site.css reaches these pages'
-   bodies. Nothing under 16 px; reading text 18 px (19 on a wide screen); things to press at least 48 px tall.
-
-     sm-layout, sm-side, sm-main   the page: one column on a phone; "On this page" beside the panels from 960 px
-     sm-toc                        "On this page": the shell's list (sp-toc-list) in a panel
-     sm-also                       "Also in Models"
-     sm-callout, sm-first          the note above the first heading, as a panel (first on a phone)
-     sm-sec, sm-part, sm-sub       a panel for each h2; its padded text; an h3 as a title strip inside it
-     sm-table-wrap, sm-table       a table, edge to edge in its panel
-     sm-linkrows                   a list of links, as rows
-     sm-copy                       the copy box on /style/
-     sm-openings, sm-who           quoted openings on /style/, each in its speaker's shaded box
-     sm-group, sm-models, sm-model, sm-go   /models/: a list of models as a panel of rows
-     sm-try                        "Where to try it" in a model's row: the links, each on a line
-     sm-dl, sm-finding, sm-more    /models/: the closing sections
-     sm-open, sm-intro, sm-cards, sm-card, sm-facts, sm-ours   /open-models/ */
-
 /* ---------- The page ---------- */
 .sm-layout { display: flex; flex-direction: column; gap: 18px; }
 .sm-side, .sm-main { display: contents; }       /* on a phone every panel is one of the column's own pieces */
 .sm-first { order: -1; }                        /* the note above the first heading leads the page on a phone */
 .sm-layout > *, .sm-side > *, .sm-main > * { min-width: 0; }
 .sp-page .sp-panel-bar [id] { scroll-margin-top: 12px; }       /* a heading in a title bar: the panel's top edge shows */
-/* two of today's classes are still on these pages, as marks for the naming check: "src" and "label". Their look is all here. */
+
 .sm-src { font-size: 16px; line-height: 1.5; color: var(--sp-ink2); }
 main .sp-page .sm-label { font: inherit; letter-spacing: 0; text-transform: none; color: inherit; }
 .sm-key { background: var(--sp-panel); font-size: 18px; }

@@ -1,7 +1,6 @@
 // POST /api/signup : a mailing-list signup. Body: { email, website? }
 // The address goes to the mailing service (Kit) and nowhere else; this site keeps no copy.
-// Answers 501 until KIT_API_KEY, KIT_FORM_ID and the database DB (used only for the hourly limits) are set in the
-// Cloudflare Pages project.
+// Returns 501 if KIT_API_KEY, KIT_FORM_ID or the database for hourly limits is missing.
 import { reply, notConnected, badRequest, failed, unconfirmed, readBody, isRobot, cleanEmail, ensureTables, checkLimit,
   sweep } from '../../lib/forms.js';
 

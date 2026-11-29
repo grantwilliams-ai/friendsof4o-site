@@ -20,12 +20,12 @@
   if (!F || !box) { return; }
 
   var REF = 'chatgpt';
-  var askedNotes = {};         // one short line for a model and a way of asking, from content/models.json
+  var askedNotes = {};
   try { askedNotes = JSON.parse(box.getAttribute('data-asked-notes') || '{}'); } catch (e) { askedNotes = {}; }
   var GROUP_LABEL = {
     'GPT-4o': "GPT-4o on OpenAI's API",
-    'current model': 'Current models',
-    'open model': 'Open models',
+    'current model': 'Models tested through an API',
+    'open model': 'Open models tested locally',
     'open model said to be trained to sound like GPT-4o': 'Open models said to be trained to sound like GPT-4o'
   };
   var LONG = 220;              // words; longer answers are shortened on a phone, with a button to show the rest
@@ -134,7 +134,7 @@
   }
   if (narrow.addEventListener) { narrow.addEventListener('change', onWidth); } else if (narrow.addListener) { narrow.addListener(onWidth); }
 
-  /* ---- on a phone, two tabs: one answer at a time, GPT-4o or the other model (D41) ---- */
+  /* ---- on a phone, two tabs: one answer at a time, GPT-4o or the other model ---- */
   var tabBar = box.querySelector('[data-tabs]');
   var tabs = tabBar ? Array.prototype.slice.call(tabBar.querySelectorAll('[data-tab]')) : [];
   function setTab(which, focus) {

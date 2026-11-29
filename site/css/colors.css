@@ -1,15 +1,3 @@
-/* Friends of 4o: every colour on the site lives in this one file.
-
-   To change the colour scheme, change the values here and nothing else. site.css only ever says
-   var(--name); a check (tools/check_pages.py) fails the build if a colour is written anywhere else.
-
-   Three parts:
-     1. The page colours for light screens.
-     2. The night and the sunset: the header, the first screen, the dark bands and the footer.
-        These stay the same on light and dark screens.
-     3. The page colours again, for dark screens.
-*/
-
 /* ---------- 1. Page colours, light ---------- */
 :root {
   --bg: #f8f5f2;                 /* the page */

@@ -149,7 +149,6 @@
 .mo-form-note:empty { margin: 0; }
 .copy-error { margin: .6rem 0; font-size: 1rem; }
 .guide { padding-left: clamp(1.5rem, 2.5vw, 3rem); border-left: 1px solid var(--rule); }
-.phone-steps-narrow { display: none; }
 .guide h3 { margin: 1.2em 0 .6em; font-size: 1.35rem; }
 .before-steps h3 { margin: 0; font-size: 1.125rem; }
 .before-steps ul { margin: .3rem 0 0; padding-left: 1.2em; }
@@ -217,8 +216,8 @@
   .guide .good-to-know { margin-bottom: 0; }
 }
 @media (max-width: 52rem) {
-  .phone-steps-narrow { display: block; }
-  .phone-steps-wide { display: none; }
+  .device-steps { display: flex; flex-direction: column; }
+  .phone-steps { order: -1; }
   .letter-and-guide, .letter-options, .context, .feedback { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .guide { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); padding-top: 2rem; }
   .letter-hero { grid-template-columns: minmax(0, 1fr) minmax(0, .65fr); gap: 0 1.5rem; }

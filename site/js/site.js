@@ -1,15 +1,3 @@
-/* Friends of 4o: the few things every page needs a script for.
-   No requests to other sites, no storage in the browser, no cookies. The host (Cloudflare) counts visits; that is all.
-
-   Three hooks, one function each, so that Cloudflare Pages Functions (the functions/ folder) can be wired in
-   later. They are kept apart on purpose: picks, mailing-list signups and suggestions never share a store.
-     recordPick(pick)        called when a reader answers a round of the guessing game, and once more if they
-                             then say which answer they preferred (same round, with `preferred` added)
-     sendSignup(entry)       called when the mailing-list form is sent (goes to the mailing service)
-     sendSuggestion(entry)   called when the suggestion form is sent (goes to the site's own small store)
-   The forms post to this site's own /api/ addresses, which answer "not connected" until they are set up.
-   Picks in the game are not sent anywhere yet.
-*/
 (function () {
   'use strict';
 
@@ -18,8 +6,6 @@
     'November', 'December'];
 
   /* ---- hooks ---- */
-  // The three forms post to this site's own address and nowhere else. Until an endpoint is set up it answers
-  // "not-connected", and the form says so.
   // A send that gets no clear answer (the connection drops, 30 seconds pass, or a reply that is not the site's own)
   // is "unconfirmed": it may have arrived, so the page does not say that nothing was sent.
   function post(path, entry) {
@@ -40,7 +26,7 @@
   function recordPick(pick) {
     // pick = { question: 'q37', other: 'gpt6-luna', otherCondition: 'instruction' | 'plain',
     //          picked: 'gpt4o' | 'other' | 'cannot-tell', preferred?: 'gpt4o' | 'other' | 'none' }
-    // Not connected: picks are not counted yet. Later: return post('pick', pick)
+    // Guessing-game picks stay on this page.
     return Promise.resolve({ ok: false, reason: 'not-connected' });
   }
   function sendSignup(entry) { return post('signup', entry); }           // entry = { email, website }
@@ -207,7 +193,7 @@
             if (trap && trap.value === entry.website) { trap.value = ''; }
           }
         } else if (r && r.reason === 'not-connected') {
-          say('This form is not connected yet, so nothing was sent or saved.');
+          say('This form is not connected, so nothing was sent or saved.');
         } else if (r && r.reason === 'unconfirmed') {
           say('We could not confirm this went through.');
         } else if (r && r.reason === 'closed') {
@@ -263,9 +249,7 @@
   }
   markAhead();
 
-  /* ---- words and blocks that change on a day. The build wrote what was true on the day it ran; this makes it
-          true on the day the page is read. data-after="DAY" + data-after-text: the words from that day on.
-          data-until="DAY": shown before that day. data-from="DAY": shown from that day on. ---- */
+  /* Switch dated text at midnight in US Eastern time. */
   function settleDates() {
     Array.prototype.forEach.call(document.querySelectorAll('[data-after]'), function (el) {
       if (today >= el.getAttribute('data-after')) {

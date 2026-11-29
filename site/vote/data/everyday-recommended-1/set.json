@@ -3950,12 +3950,12 @@
   },
   "grok47": {
    "name": "Grok 4.7",
-   "maker": "xAI",
+   "maker": "SpaceXSI",
    "group": "hosted",
    "condition": "plain",
    "setup": "",
    "in_rotation": true,
-   "tested": "An answer from the API, not from the maker's app. Asked through OpenRouter, served by xAI, as x-ai/grok-4.7. Asked on November 25, 2026.",
+   "tested": "An answer from the API, not from the maker's app. Asked through OpenRouter, served by SpaceXSI (recorded as xAI), as x-ai/grok-4.7. Asked on November 25, 2026.",
    "frozen": {
     "model_asked": "x-ai/grok-4.7",
     "model_reported": "x-ai/grok-4.7",
@@ -4116,7 +4116,7 @@
    }
   },
   "glm53-flash-api": {
-   "name": "GLM-5.3 Flash, hosted",
+   "name": "GLM-5.3-Flash, hosted",
    "maker": "Z.ai",
    "group": "hosted",
    "condition": "plain",

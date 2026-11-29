@@ -1,12 +1,3 @@
-/* Friends of 4o: the colours of the "Sunset Panels" shell (Grant's choice, 2026-11-25).
-   In static_panels/: a plain build never copies it, so today's site stays as it is.
-   Every colour the shell, the panels and the chat turns use is named here, light and dark. css/shell.css, the five
-   page builders' stylesheets and css/vote.css use the names only.
-
-   The sunset is cut into four bands and each section owns one: Save gold, Read coral, Compare rose, Models violet.
-   A page says which section it is in with one class (sp-sec-compare) and everything inside takes that band:
-   the section band, the frames, the main button. */
-
 :root {
   --sp-bg: #fbf3ea;            /* the page: warm paper */
   --sp-well: #f2e4d5;          /* the conversation area */
@@ -72,9 +63,7 @@
   }
 }
 
-/* Today's page bodies inside the shell (the whole-site build puts sp-shell on <body>): two of today's colour
-   names (css/colors.css) take the shell's values, so an old body sits on the same paper as the shell and its
-   hairlines are the shell's darker dividers. Light and dark both follow, since the shell's names do. */
+
 body.sp-shell {
   --bg: var(--sp-bg);
   --line: var(--sp-line);

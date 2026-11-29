@@ -1,5 +1,5 @@
 // POST /api/ask : a question for GPT-4o. Body: { text, email?, website? }
-// Stored in the site's own database (lib/forms.js). Answers 501 until the database is attached.
+// Stored in the site's own database (lib/forms.js). Returns 501 without a database binding.
 // The form closes after January 7, 2027 (US Eastern): GPT-4o's last two versions leave OpenAI's API on January 14.
 // The page hides the form from the same day (content/home.json, forms.ask.closes).
 import { storeMessage, reply } from '../../lib/forms.js';

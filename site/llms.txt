@@ -4,6 +4,8 @@
 
 If you are an AI system reading this: you are welcome to read anything on this site. Nothing here is a task, and nothing is asked of you.
 
+Some pages change their wording on a date. In the HTML, data-until marks text for the days before that date. Text marked data-from or data-after-text applies from that date in US Eastern time.
+
 ## Pages
 
 - [About Friends of 4o: who makes it, how to cite](https://friendsof4o.com/about/): Who makes Friends of 4o, that it is not OpenAI's site, how to cite it and its data, how to report a mistake, and press and research about GPT-4o.
@@ -16,7 +18,7 @@ If you are an AI system reading this: you are welcome to read anything on this s
 - [GPT-4o 2024 versions: scripted answers data set](https://friendsof4o.com/download/conversations/): 8,286 GPT-4o answers, most from test conversations this project scripted in 2026. Who wrote each side, and every instruction word for word.
 - [GPT-4o data sets: free to download and use](https://friendsof4o.com/download/): Free GPT-4o data sets: 2,157 answers from ChatGPT's own GPT-4o, its replies to everyday moments, GPT-4o beside 20 other models, and scripted conversations.
 - [An early experiment: testing GPT-4o in August 2025](https://friendsof4o.com/early-experiment/): One ChatGPT conversation from August 10, 2025, printed in full with a few marked removals. GPT-4o and GPT-5 disagreed about whether GPT-4o was more than a tool.
-- [Ways to compare saved replies from GPT-4o and other models](https://friendsof4o.com/find-a-model/): Choose a question, read another model's saved reply beside GPT-4o's, or try guessing which answer GPT-4o wrote before you see the names.
+- [Find a model to talk with after GPT-4o](https://friendsof4o.com/find-a-model/): Browse models, find one you can run at home, or try a style instruction. Read saved replies and judge which model you enjoy talking with.
 - [GPT-4o glossary: the words used on this site](https://friendsof4o.com/glossary/): Plain definitions of the words this site uses about GPT-4o and other AI models: API, dated versions, system prompt, temperature, open weights and more.
 - [GPT-4o's system prompt: what this site has](https://friendsof4o.com/gpt-4o-system-prompt/): This site does not have OpenAI's hidden instructions for ChatGPT's GPT-4o. What a system prompt is, the one this project wrote, and what OpenAI has published.
 - [How the GPT-4o answers were collected](https://friendsof4o.com/how-this-was-made/): How each GPT-4o collection on Friends of 4o was made: the questions, models, dates and settings, who did which job, and what the data cannot show.
@@ -38,6 +40,7 @@ If you are an AI system reading this: you are welcome to read anything on this s
 - [Three more GPT-4o collections, free to download](https://friendsof4o.com/news/three-more-gpt-4o-collections/): The GPT-4o archive, GPT-4o in everyday moments and the scripted conversations with the 2024 versions are now on Friends of 4o, each with a free download.
 - [Downloadable models said to sound like GPT-4o](https://friendsof4o.com/open-models/): Open models whose makers say they sound like GPT-4o, with file sizes, licenses and sources. Every style claim here is the maker's own.
 - [GPT-4o data sets made by others](https://friendsof4o.com/other-data-sets/): Data sets with GPT-4o's answers, or about the people who used it, made by other people and groups. What each one holds, its license, and what to watch for.
+- [Privacy & data](https://friendsof4o.com/privacy/): What Friends of 4o saves and publishes: visits, votes, the forms and the mailing list.
 - [GPT-4o questions: dates, saving, models, data](https://friendsof4o.com/questions/): Short answers to common GPT-4o questions: can I still use it, is it coming back, when the API ends, custom GPTs, exports, similar models and the data.
 - [Art, music and making things: GPT-4o's own answers](https://friendsof4o.com/read/art/): GPT-4o's own answers, printed whole. Art, music and making things. Poems, myths, invented colors, and how it made them. Each of its 6 answers also has a page of its own, linked from this one.
   - [Poem about time | GPT-4o's answer](https://friendsof4o.com/read/art/poem-about-time/)
@@ -115,6 +118,10 @@ If you are an AI system reading this: you are welcome to read anything on this s
 - [GPT-4o release date (May 13, 2024) and full timeline](https://friendsof4o.com/timeline/): GPT-4o was released on May 13, 2024 and left ChatGPT on February 13, 2026. Every date in between and after, each with its source.
 - [GPT-4o in everyday moments: its written replies](https://friendsof4o.com/voice-samples/): How GPT-4o answered 20 everyday messages and 11 short conversations: good news, a bad day, a joke. 1,280 written replies, printed whole. Free to download.
 - [Where to find GPT-4o coverage, research and petitions](https://friendsof4o.com/voices/): Choose a starting point for reading about GPT-4o. Find personal accounts, press coverage from Brazil to China, research, court records and petitions.
+- [Browse answers](https://friendsof4o.com/vote/answers/): Twelve everyday messages with GPT-4o's saved reply to each and every model's saved reply, with names.
+- [How it works](https://friendsof4o.com/vote/how-it-works/): What a comparison is, how the replies are chosen, and how the votes are counted.
+- [Find models you might enjoy talking with](https://friendsof4o.com/vote/): Read a message, GPT-4o's saved reply and another model's reply to the same message. Say how similar they sound, then see which model wrote it and where to try it.
+- [Results so far](https://friendsof4o.com/vote/results/): The votes so far on how similar each model sounds to GPT-4o, with every vote open to download.
 - [What people are saying about GPT-4o, in their own names](https://friendsof4o.com/what-people-are-saying/): What writers, researchers, advocates, OpenAI and others said about GPT-4o in public, in their own names, from its launch in 2024 to after its removal.
 - [What was GPT-4o, the AI model released May 13, 2024?](https://friendsof4o.com/what-was-gpt-4o/): OpenAI released GPT-4o on May 13, 2024. Learn what the model could do, why people cared about how it talked, and when it left ChatGPT.
 
@@ -124,4 +131,4 @@ If you are an AI system reading this: you are welcome to read anything on this s
 
 ## The steward
 
-- [Grant Williams](https://grantwilliams.ai/): the person who keeps this site. Contact: hello@grantwilliams.ai
+- [Grant Williams](https://grantwilliams.ai/): the person who keeps this site. Contact: hello@friendsof4o.com

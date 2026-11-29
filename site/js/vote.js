@@ -1,31 +1,3 @@
-/* Friends of 4o: comparing replies with GPT-4o (/vote/, /vote/results/ and /vote/answers/).
-   Copied into the site only by a build with --with-vote.
-
-   A comparison shows one everyday message, GPT-4o's saved reply to it (always labeled) and one other saved reply
-   with no name on it. One thing is asked at a time: how similar the second sounds; then whether the visitor would
-   like a reply like it (answered or skipped); only then can the name be shown, with where to try the model. The
-   second question is never open once the name is on the screen.
-
-   The pages wear the "Sunset Panels" shell (css/panels.css; markup in sitebuild/panels.py): the band on top names
-   the screen and the way back, a comparison is a chat thread (the person on the right, GPT-4o and the other model
-   on the left) with an answer panel, and everything else sits in panels with a title bar.
-
-   No cookie, no localStorage, no sessionStorage. The sitting's random code lives in a variable here, so loading the
-   page again starts a new sitting. Every link that leaves the page (a model's app, its API, a download, more of its
-   answers) opens in a new tab, so the comparison in hand stays as it is. The settings come from vote/settings.json
-   (the build writes it from content/vote.json and content/vote_models.json), the replies from
-   vote/data/<set>/<message>.json. The calls go to this site's own /api/ and nowhere else:
-     POST /api/vote          one vote. The page says "saved" only after this answers ok.
-     POST /api/vote-pref     the answer to "Would you like a reply like this?" for a saved vote. A skip sends nothing.
-     POST /api/vote-opened   "See which model wrote this" was pressed for a saved vote
-     POST /api/vote-recap    the list of the sitting's comparisons was shown, with every name
-     GET  /api/results       the public counts, of finished days (today's votes are counted tomorrow): read once
-                             when a sitting starts, to choose the comparison, and by the results page
-   For one vote the calls go out one after another, in that order, so the server never hears of a name before the
-   answers given without it. A vote that did not save can be sent again; the same comparison sent twice is kept once.
-   Until the owner switches recording on, the calls answer "not-connected". The page then says "Not recording yet."
-   and everything else works the same.
-*/
 (function () {
   'use strict';
 
@@ -52,7 +24,6 @@
   }
   function count(n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); }
 
-  /* ---- the shell's pieces, made here the same way sitebuild/panels.py writes them ---- */
   var SVG = 'http://www.w3.org/2000/svg';
   function icon(name, cls) {           // one of the shell's line icons (the sprite is in the page's header)
     var s = document.createElementNS(SVG, 'svg'), u = document.createElementNS(SVG, 'use');
@@ -121,9 +92,6 @@
   function getReplies(question) { return timed(F.root + 'vote/data/' + cfg.set + '/' + question + '.json', {}, 20000).then(whole); }
   // A send with no clear answer (the connection drops, ten seconds pass, a reply that is not the site's own) is
   // "unconfirmed": it may have arrived.
-  // While the build says votes are not being saved (vote/settings.json "saving": false, from content/vote.json), the
-  // page sends nothing and asks for no counts: each call is answered here as "not-connected". So the words the
-  // pages carry for that time ("Not recording yet") are true whatever the server's own switches are.
   function quiet() { return !!cfg && cfg.saving === false; }
   function post(path, entry) {
     if (quiet()) { return Promise.resolve({ ok: false, reason: 'not-connected' }); }
@@ -183,7 +151,7 @@
     }
   }
   function putAnswer(node, html, top) {
-    node.innerHTML = html;            // built by our own build, from the saved replies
+    node.innerHTML = html;
     fitAnswer(node, top);
   }
 
@@ -228,7 +196,7 @@
   }
   // The ways to try a model that a card shows: at most three. The others are under Details.
   function shownTry(m) { return ((m && m['try']) || []).filter(function (t) { return !t.in_details; }); }
-  // A chat link comes first when there is one (the build keeps it first). When there is none, one plain line says
+  // A chat link comes first when there is one. When there is none, one plain line says
   // what trying this model takes, before its links.
   function tryNeed(m) {
     var routes = (m && m['try']) || [];
@@ -679,6 +647,7 @@
   var backLabel = document.querySelector('[data-back-label]'), crumbEl = document.querySelector('[data-crumb]');
   var countEl = document.querySelector('[data-title]'), marksEl = document.querySelector('[data-prog]');
   var OPENING = { back: backLabel.textContent, to: backEl.getAttribute('href'), crumb: crumbEl.textContent, title: countEl.textContent };
+  var parentLink = null;
   var SECTION = el.getAttribute('data-section') || 'Compare', PAGE = el.hasAttribute('data-name') ? el.getAttribute('data-name') : 'Compare replies';   // "" keeps the place line empty
   var startBtn = one('[data-start]'), loadFail = one('[data-load-fail]');
   var qEl = one('[data-q]'), refEl = one('[data-ref]'), candEl = one('[data-cand]');
@@ -742,6 +711,17 @@
       if (!screens[i].hidden) { shown = screens[i]; }
     }
     el.setAttribute('data-state', name);
+    if (backEl.hasAttribute('data-keep-parent')) {
+      if (inside && !parentLink) {
+        parentLink = document.createElement('a');
+        parentLink.href = OPENING.to;
+        parentLink.textContent = OPENING.back;
+        backEl.parentNode.insertBefore(parentLink, backEl);
+      } else if (!inside && parentLink) {
+        parentLink.remove();
+        parentLink = null;
+      }
+    }
     backLabel.textContent = inside ? SECTION : OPENING.back;
     backEl.setAttribute('href', inside ? './' : OPENING.to);
     crumbEl.textContent = inside ? PAGE : OPENING.crumb;
@@ -966,12 +946,12 @@
   var SAID = {
     saving: 'Saving your vote.',
     saved: 'Your vote is saved.',
-    off: 'Not recording yet. This vote was not saved.',
+    off: 'Recording unavailable. This vote was not saved.',
     busy: 'The site is busy. This vote is not saved.',
     unconfirmed: 'No clear answer came back. This vote may not be saved.',
     failed: 'Something went wrong. This vote is not saved.'
   };
-  var SHORT = { saving: 'Saving', saved: 'Saved', off: 'Not recording yet', busy: 'Not saved', unconfirmed: 'May not be saved',
+  var SHORT = { saving: 'Saving', saved: 'Saved', off: 'Recording unavailable', busy: 'Not saved', unconfirmed: 'May not be saved',
     failed: 'Not saved' };
   function canRetry(r) { return r.state === 'busy' || r.state === 'unconfirmed' || r.state === 'failed'; }
 
@@ -979,7 +959,7 @@
   function prefSaid(r) {
     if (!r.pref) { return ''; }
     if (r.prefState === 'saved') { return 'Saved.'; }
-    if (r.state === 'off') { return 'Not recording yet.'; }
+    if (r.state === 'off') { return 'Recording unavailable.'; }
     if (r.prefState === 'lost' || canRetry(r)) { return 'This answer is not saved.'; }
     return 'Saving.';
   }

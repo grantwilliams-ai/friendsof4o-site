@@ -353,11 +353,9 @@ html:has(.rd-keep[data-on]) { scroll-padding-block-start: 5rem; }
 .pg-about .mo-sec:has(#who-makes-it) p { text-wrap: pretty; }
 .cassette-interior .answers [data-answer-label] { font-size: 1rem; color: var(--ink); }
 .cassette-interior .game-jump { display: none; }
-.pg-sounds-like-4o #one-round, .pg-timeline .mo-dates .more-link,
 .cassette-interior :is(.q:empty,.q-facts:empty,.cmp-col:empty,.vote-status:empty,.tally:empty,.sm-copy-said:empty),
 .cassette-interior .sm-copy-row:has(> button[hidden]), .sp-saved.is-unsaved > .sp-i { display: none; }
 @media (scripting: none) {
-  .pg-sounds-like-4o #one-round { display: block; }
   .pg-sounds-like-4o .game-page .round { display: none; }
 }
 @media (max-width: 859px) {
@@ -501,7 +499,7 @@ html:has(.rd-keep[data-on]) { scroll-padding-block-start: 5rem; }
 .cassette-catalogue .mo-news { list-style: none; padding: 0; max-width: 54rem; }
 .cassette-catalogue .mo-story { display: block; min-height: var(--tap); }
 .cassette-catalogue .mo-story > svg { display: none; }
-.cassette-catalogue .mo-story h2 { font-size: 1.25rem; }
+.cassette-catalogue .mo-story h3 { font-size: 1.25rem; }
 .cassette-catalogue .cass-fold { border: 0; margin-bottom: 0; }
 .cassette-interior .cass-fold > summary {
   min-height: var(--tap); padding-block: .55rem; align-content: center; color: var(--muted);
@@ -567,9 +565,14 @@ html:has(.rd-keep[data-on]) { scroll-padding-block-start: 5rem; }
   .cass-news-day > h2 { padding-top: 1rem; }
 }
 
+@media (max-width: 540px) {
+  .pg-open-models .cassette-catalogue { width: calc(100% - 1.5rem); }
+  .pg-open-models .sp-head h1 { font-size: 2rem; margin-bottom: .25em; }
+  .pg-open-models .sp-head { margin-bottom: .5rem; padding-bottom: .5rem; }
+}
 @media (max-width: 380px) {
-  :is(.pg-models,.pg-open-models) .cassette-catalogue { width: calc(100% - 1.5rem); }
-  :is(.pg-open-models,.pg-read-care) .sp-head h1 { font-size: 2rem; margin-bottom: .25em; }
+  .pg-models .cassette-catalogue { width: calc(100% - 1.5rem); }
+  .pg-read-care .sp-head h1 { font-size: 2rem; margin-bottom: .25em; }
   .pg-read-care .sp-head { padding-bottom: .5rem; margin-bottom: .5rem; }
   .pg-read-care .sp-head .label { margin: 0; }
   .pg-read-care .rd-care { margin-block: .5rem; }

@@ -1,25 +1,3 @@
-/* Friends of 4o, Sunset Panels: package E, More. Loaded only on this package's pages, after
-   shell-colors.css and shell.css. No colours here: every colour is a name from shell-colors.css.
-   sitebuild/panels/more.py writes the markup; its class names start with "mo-".
-
-     mo-page            the page's column under its title block (it is also the shell's sp-wrap and sp-page)
-     mo-grid, mo-toc    a guide's two columns on a wide screen; the "On this page" list as a panel of rows
-     mo-main, mo-art    the stack of panels; mo-key the one with a full-colour bar; mo-sec one for each heading
-     mo-body            a panel's words (it is also the shell's sp-article)
-     mo-rows, mo-entries, mo-go, mo-act    a list of links as rows; a list of named places as boxes; a line
-                        that is one link; a line that is one button
-     mo-table           a table: cards on a phone, and always cards when it has five columns or more
-     mo-year, mo-tl     the timeline: a year's marker, and its dates as panels on a rail
-     mo-news, mo-pager  the news list as rows; the two buttons under a news item
-     mo-sets, mo-set    the four data sets
-     mo-forms, mo-form  the two forms
-     mo-lines           the helplines on the support page
-     mo-insts, mo-inst  the scripted conversations' instructions: panels that open
-     mo-block           a block that came from the home page with its own markup: mo-dates, mo-canuse, mo-note
-                        (Grant's note on /about/, one column, a quiet bar like the page's other panels)
-
-   The floor: reading text 18 px, nothing under 16 px, a thing to press at least 48 px tall. */
-
 /* ---------- The column ---------- */
 .mo-page { display: grid; gap: 12px; align-content: start; }
 .mo-page > *, .mo-grid > *, .mo-main > *, .mo-art > *, .mo-foot > * { min-width: 0; }
@@ -189,10 +167,7 @@ main :where(.sp-page) .mo-set h2 { font-size: 22px; line-height: 1.25; }
 .pg-glossary .mo-sec > .mo-body > p:first-child { padding-top: 0; border-top: 0; }
 .pg-glossary .mo-sec > .mo-body > p > strong:first-child { display: block; font-size: 19px; }
 
-/* =====================================================================================================
-   Blocks from the home page. Their markup is today's, moved whole, so today's rules (css/site.css) still
-   reach them; these put them in the panel look and raise every size to the floor.
-   ===================================================================================================== */
+
 .mo-page .mo-block .panel { display: block; padding: 0; border: 2px solid var(--sp-edge); border-radius: 14px; background: var(--sp-panel); box-shadow: none; overflow: hidden; }
 .mo-page .mo-block .panel > h2 { display: block; margin: 0; padding: 12px 16px; border-bottom: 2px solid var(--sp-edge);
   font-size: 20px; font-weight: 700; line-height: 1.25; letter-spacing: 0; text-wrap: wrap; }

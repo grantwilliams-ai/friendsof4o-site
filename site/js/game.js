@@ -4,10 +4,7 @@
    The other model is sometimes one of GPT-4o's two versions on OpenAI's API. So the question, the buttons and
    the result always name the archived side in full, "ChatGPT's own GPT-4o", and never "GPT-4o" alone.
 
-   On the home page (data-game="home") one round is written into the page, so it works without this script; the
-   script makes it playable and puts the two answers in a random order. Nothing more is fetched on load; after a
-   round, "Another round" fetches the short home rounds (home-rounds.json) once, only when it is pressed.
-   On the game's own page (data-game="full") rounds are drawn from every question the game may use. After the
+   In a full game (data-game="full") rounds are drawn from every question the game may use. After the
    guess, and before any name is shown, the reader is asked which answer they preferred; then the names show.
    Neither the guess nor the preference is recorded (see recordPick in site.js).
 */
@@ -39,7 +36,7 @@
   var chosen = -1;             // the guess: 0 or 1 for an answer, -1 for Can't tell
   var tally = { rounds: 0, right: 0, unsure: 0 };
 
-  /* ---- who said it: the same words the build writes into the home page ---- */
+  /* ---- who said it: the labels for the two answers ---- */
   var ARCHIVED = "ChatGPT's own GPT-4o";     // the side the round asks for, named the same everywhere
   function whoFourO(c) {
     var text = 'Asked through OpenAI\'s API on ' + F.usDate(c.asked);
@@ -112,7 +109,7 @@
       card.setAttribute('data-is4o', sides[n] === round.four ? 'true' : 'false');
       card.removeAttribute('data-shown');
       card.removeAttribute('data-picked');
-      card.querySelector('[data-answer-text]').innerHTML = sides[n].html;     // built by our own build, from the data
+      card.querySelector('[data-answer-text]').innerHTML = sides[n].html;
       var who = card.querySelector('[data-who]');
       setWho(who, sides[n].who);
       who.hidden = true;
@@ -191,7 +188,7 @@
     if (before) { before.hidden = true; }
     if (preferBar) { preferBar.hidden = true; }
     var picked = current.picked;
-    // the result names both sides, so a reader on a phone need not scroll back up to see the other model (D42)
+    // the result names both sides, so a reader on a phone need not scroll back up to see the other model
     F.setText(resultText, (picked === 'gpt4o' ? 'Yes. ' : picked === 'other' ? 'No. ' : '') +
       'Answer ' + number4o + ' came from ' + ARCHIVED + '.' +
       (otherName ? ' Answer ' + numberOther + ' came from ' + otherName + '.' : ''));
@@ -229,7 +226,7 @@
     });
   }
 
-  /* ---- home page: one short round; "Another round" fetches one more, only when pressed ---- */
+  /* ---- embedded game: one short round; "Another round" fetches one more, only when pressed ---- */
   if (mode === 'home') {
     // The round written into the page is the one played first; its two answers are put in a random order.
     if (Math.random() < 0.5) {
