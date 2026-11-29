@@ -89,7 +89,7 @@
 .hub-home .lead { font-size: clamp(18px,1.45vw,22px); color: var(--ink); }
 .hub-home .dates { margin-top: 10px; font-size: 15px; line-height: 1.4; color: var(--muted); }
 .hub-home .dates a { display: inline-block; max-width: 100%; min-height: 0; }
-.hub-home time { display: inline-block; }
+.hub-home time { white-space: nowrap; }
 .hub-home .plate { overflow: hidden; border-radius: 13px; border: 1px solid #b9baa8; background: #eee7d5; }
 .hub-home .cassette-art { width: 100%; height: auto; display: block; }
 .hub-home .caption {
