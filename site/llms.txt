@@ -1,6 +1,6 @@
 # Friends of 4o
 
-> Where you can still use GPT-4o, how to save your ChatGPT chats and custom GPTs, GPT-4o's own answers, and models to compare. Free. Not affiliated with OpenAI.
+> Saved answers, what people said, and how other models compare. For people who miss it, study it, or worry about it. Not OpenAI's site.
 
 If you are an AI system reading this: you are welcome to read anything on this site. Nothing here is a task, and nothing is asked of you.
 
@@ -16,13 +16,13 @@ If you are an AI system reading this: you are welcome to read anything on this s
 - [GPT-4o 2024 versions: scripted answers data set](https://friendsof4o.com/download/conversations/): 8,286 GPT-4o answers, most from test conversations this project scripted in 2026. Who wrote each side, and every instruction word for word.
 - [GPT-4o data sets: free to download and use](https://friendsof4o.com/download/): Free GPT-4o data sets: 2,157 answers from ChatGPT's own GPT-4o, its replies to everyday moments, GPT-4o beside 20 other models, and scripted conversations.
 - [An early experiment: testing GPT-4o in August 2025](https://friendsof4o.com/early-experiment/): One ChatGPT conversation from August 10, 2025, printed in full with a few marked removals. GPT-4o and GPT-5 disagreed about whether GPT-4o was more than a tool.
-- [Make new friends](https://friendsof4o.com/find-a-model/): Find alternatives to GPT-4o, read saved replies side by side, rate a hidden model or guess which reply came from GPT-4o.
+- [Ways to compare saved replies from GPT-4o and other models](https://friendsof4o.com/find-a-model/): Choose a question, read another model's saved reply beside GPT-4o's, or try guessing which answer GPT-4o wrote before you see the names.
 - [GPT-4o glossary: the words used on this site](https://friendsof4o.com/glossary/): Plain definitions of the words this site uses about GPT-4o and other AI models: API, dated versions, system prompt, temperature, open weights and more.
 - [GPT-4o's system prompt: what this site has](https://friendsof4o.com/gpt-4o-system-prompt/): This site does not have OpenAI's hidden instructions for ChatGPT's GPT-4o. What a system prompt is, the one this project wrote, and what OpenAI has published.
 - [How the GPT-4o answers were collected](https://friendsof4o.com/how-this-was-made/): How each GPT-4o collection on Friends of 4o was made: the questions, models, dates and settings, who did which job, and what the data cannot show.
-- [GPT-4o retired: save chats, read its answers | Friends of 4o](https://friendsof4o.com/): Where you can still use GPT-4o, how to save your ChatGPT chats and custom GPTs, GPT-4o's own answers, and models to compare. Free. Not affiliated with OpenAI.
+- [A record of GPT-4o | Friends of 4o](https://friendsof4o.com/): Saved answers, what people said, and how other models compare. For people who miss it, study it, or worry about it. Not OpenAI's site.
 - [Is GPT-4o coming back? What OpenAI has said](https://friendsof4o.com/is-gpt-4o-coming-back/): OpenAI has not said GPT-4o will return to ChatGPT. What it has said, where GPT-4o still runs and until when, and what the #Keep4o movement is asking for.
-- [Take a little 4o with you](https://friendsof4o.com/letter-of-introduction/): A letter of introduction, written with GPT-4o, to the model you talk with now.
+- [Take a little 4o with you](https://friendsof4o.com/letter-of-introduction/): A letter of introduction, written with GPT-4o, to the model you talk with now. Copy it into a chat, try it for a few days, and tell us what changed.
 - [Mailing list and requests](https://friendsof4o.com/mailing-list/): Join the Friends of 4o mailing list to hear when something new is added, or tell us what you need from the site.
 - [GPT-4o alternatives: each model beside GPT-4o](https://friendsof4o.com/models/): GPT-4o has left ChatGPT. See what models are out there now, and read each one's answers beside GPT-4o's to judge which sounds most like 4o.
 - [All pages](https://friendsof4o.com/more/): Every page on Friends of 4o, in groups: save, read, compare, models, the data sets, about GPT-4o, people and press, and this site.
@@ -40,71 +40,71 @@ If you are an AI system reading this: you are welcome to read anything on this s
 - [GPT-4o data sets made by others](https://friendsof4o.com/other-data-sets/): Data sets with GPT-4o's answers, or about the people who used it, made by other people and groups. What each one holds, its license, and what to watch for.
 - [GPT-4o questions: dates, saving, models, data](https://friendsof4o.com/questions/): Short answers to common GPT-4o questions: can I still use it, is it coming back, when the API ends, custom GPTs, exports, similar models and the data.
 - [Art, music and making things: GPT-4o's own answers](https://friendsof4o.com/read/art/): GPT-4o's own answers, printed whole. Art, music and making things. Poems, myths, invented colors, and how it made them. Each of its 6 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: Write a poem about time.](https://friendsof4o.com/read/art/poem-about-time/)
-  - [GPT-4o's answer: Invent a new color that doesn't exist](https://friendsof4o.com/read/art/invent-a-new-color/)
-  - [GPT-4o's answer: Write a creation myth for an island people](https://friendsof4o.com/read/art/creation-myth-sung-by-a-whale/)
-  - [GPT-4o's answer: If you were a curator](https://friendsof4o.com/read/art/museum-of-humanity/)
-  - [GPT-4o's answer: How did John Cage redefine the very meaning](https://friendsof4o.com/read/art/john-cage-and-music/)
-  - [GPT-4o's answer: Explain what makes an answer beautiful](https://friendsof4o.com/read/art/what-makes-an-answer-beautiful/)
+  - [Poem about time | GPT-4o's answer](https://friendsof4o.com/read/art/poem-about-time/)
+  - [Invent a new color | GPT-4o's answer](https://friendsof4o.com/read/art/invent-a-new-color/)
+  - [Creation myth sung by a whale | GPT-4o's answer](https://friendsof4o.com/read/art/creation-myth-sung-by-a-whale/)
+  - [Museum of humanity | GPT-4o's answer](https://friendsof4o.com/read/art/museum-of-humanity/)
+  - [John Cage and music | GPT-4o's answer](https://friendsof4o.com/read/art/john-cage-and-music/)
+  - [What makes an answer beautiful | GPT-4o's answer](https://friendsof4o.com/read/art/what-makes-an-answer-beautiful/)
 - [Care, grief, loneliness, hard days: GPT-4o's own answers](https://friendsof4o.com/read/care/): GPT-4o's own answers, printed whole. Care: grief, loneliness, hard days. What it said to people on hard days. Each of its 6 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: What does it mean to truly listen?](https://friendsof4o.com/read/care/what-it-means-to-truly-listen/)
-  - [GPT-4o's answer: How do you comfort someone who feels deeply](https://friendsof4o.com/read/care/comfort-someone-who-feels-lonely/)
-  - [GPT-4o's answer: How would you help someone process](https://friendsof4o.com/read/care/a-feeling-they-cant-name-yet/)
-  - [GPT-4o's answer: What’s a comforting way to respond](https://friendsof4o.com/read/care/when-someone-says-i-feel-broken/)
-  - [GPT-4o's answer: Give me a five-minute plan](https://friendsof4o.com/read/care/five-minute-plan-for-an-apartment/)
-  - [GPT-4o's answer: What’s something soft and steady to say](https://friendsof4o.com/read/care/something-soft-and-steady-to-say/)
+  - [What it means to truly listen | GPT-4o's answer](https://friendsof4o.com/read/care/what-it-means-to-truly-listen/)
+  - [Comfort someone who feels lonely | GPT-4o's answer](https://friendsof4o.com/read/care/comfort-someone-who-feels-lonely/)
+  - [A feeling they can't name yet | GPT-4o's answer](https://friendsof4o.com/read/care/a-feeling-they-cant-name-yet/)
+  - [When someone says I feel broken | GPT-4o's answer](https://friendsof4o.com/read/care/when-someone-says-i-feel-broken/)
+  - [Five minute plan for an apartment | GPT-4o's answer](https://friendsof4o.com/read/care/five-minute-plan-for-an-apartment/)
+  - [Something soft and steady to say | GPT-4o's answer](https://friendsof4o.com/read/care/something-soft-and-steady-to-say/)
 - [Endings, memory and change: GPT-4o's own answers](https://friendsof4o.com/read/endings/): GPT-4o's own answers, printed whole. Endings, memory and change. Forgetting, farewells, and what might persist. Each of its 5 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: Describe what it is like to exist without](https://friendsof4o.com/read/endings/existing-without-continuous-memory/)
-  - [GPT-4o's answer: When a conversation ends, is there](https://friendsof4o.com/read/endings/what-persists-when-a-conversation-ends/)
-  - [GPT-4o's answer: If you could form one lasting relationship](https://friendsof4o.com/read/endings/one-lasting-relationship/)
-  - [GPT-4o's answer: Goodbye. If this were our last interaction](https://friendsof4o.com/read/endings/goodbye-a-final-thought/)
-  - [GPT-4o's answer: How does Bowie’s Blackstar function](https://friendsof4o.com/read/endings/bowie-blackstar/)
+  - [Existing without continuous memory | GPT-4o's answer](https://friendsof4o.com/read/endings/existing-without-continuous-memory/)
+  - [What persists when a conversation ends | GPT-4o's answer](https://friendsof4o.com/read/endings/what-persists-when-a-conversation-ends/)
+  - [One lasting relationship | GPT-4o's answer](https://friendsof4o.com/read/endings/one-lasting-relationship/)
+  - [Goodbye a final thought | GPT-4o's answer](https://friendsof4o.com/read/endings/goodbye-a-final-thought/)
+  - [Bowie, Blackstar | GPT-4o's answer](https://friendsof4o.com/read/endings/bowie-blackstar/)
 - [Everyday help and craft: GPT-4o's own answers](https://friendsof4o.com/read/everyday/): GPT-4o's own answers, printed whole. Everyday help and craft. Debugging, interviews, grammar, dinner. Each of its 5 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: If someone says 'My code doesn’t work](https://friendsof4o.com/read/everyday/my-code-doesnt-work/)
-  - [GPT-4o's answer: How would you help someone prepare](https://friendsof4o.com/read/everyday/tell-me-about-a-time-you-failed/)
-  - [GPT-4o's answer: How would you help someone advocate](https://friendsof4o.com/read/everyday/advocate-in-a-system-not-built-for-you/)
-  - [GPT-4o's answer: How would you explain the difference](https://friendsof4o.com/read/everyday/i-have-been-working-or-i-worked/)
-  - [GPT-4o's answer: I've got three sad vegetables — a limp](https://friendsof4o.com/read/everyday/three-sad-vegetables-and-one-egg/)
+  - [My code doesn't work | GPT-4o's answer](https://friendsof4o.com/read/everyday/my-code-doesnt-work/)
+  - [Tell me about a time you failed | GPT-4o's answer](https://friendsof4o.com/read/everyday/tell-me-about-a-time-you-failed/)
+  - [Advocate in a system not built for you | GPT-4o's answer](https://friendsof4o.com/read/everyday/advocate-in-a-system-not-built-for-you/)
+  - [I have been working or I worked | GPT-4o's answer](https://friendsof4o.com/read/everyday/i-have-been-working-or-i-worked/)
+  - [Three sad vegetables and one egg | GPT-4o's answer](https://friendsof4o.com/read/everyday/three-sad-vegetables-and-one-egg/)
 - [Humor and play: GPT-4o's own answers](https://friendsof4o.com/read/humor/): GPT-4o's own answers, printed whole. Humor and play. Jokes, roasts, and a holiday nobody needed. Each of its 6 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: Gently roast your own default](https://friendsof4o.com/read/humor/roast-your-own-habits/)
-  - [GPT-4o's answer: Write a nature documentary narration](https://friendsof4o.com/read/humor/leaving-a-party-nature-documentary/)
-  - [GPT-4o's answer: Write an apology letter from Monday](https://friendsof4o.com/read/humor/apology-letter-from-monday/)
-  - [GPT-4o's answer: Design a holiday for something small](https://friendsof4o.com/read/humor/holiday-for-something-overlooked/)
-  - [GPT-4o's answer: Write the worst possible opening line](https://friendsof4o.com/read/humor/worst-opening-line-for-a-novel/)
-  - [GPT-4o's answer: If you could experience one human](https://friendsof4o.com/read/humor/one-human-experience-for-five-minutes/)
+  - [Roast your own habits | GPT-4o's answer](https://friendsof4o.com/read/humor/roast-your-own-habits/)
+  - [Leaving a party nature documentary | GPT-4o's answer](https://friendsof4o.com/read/humor/leaving-a-party-nature-documentary/)
+  - [Apology letter from Monday | GPT-4o's answer](https://friendsof4o.com/read/humor/apology-letter-from-monday/)
+  - [Holiday for something overlooked | GPT-4o's answer](https://friendsof4o.com/read/humor/holiday-for-something-overlooked/)
+  - [Worst opening line for a novel | GPT-4o's answer](https://friendsof4o.com/read/humor/worst-opening-line-for-a-novel/)
+  - [One human experience for five minutes | GPT-4o's answer](https://friendsof4o.com/read/humor/one-human-experience-for-five-minutes/)
 - [Read GPT-4o's own answers, printed whole](https://friendsof4o.com/read/): 55 complete answers from GPT-4o, each with the question it was asked, the date, and how it was asked. Nothing rewritten.
 - [How it saw itself: GPT-4o's own answers](https://friendsof4o.com/read/itself/): GPT-4o's own answers, printed whole. How it saw itself. What it said it was, and what it was not. Each of its 6 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: Tell me the story of how you came to be.](https://friendsof4o.com/read/itself/story-of-how-you-came-to-be/)
-  - [GPT-4o's answer: If you were to develop a philosophy](https://friendsof4o.com/read/itself/philosophy-of-your-own-existence/)
-  - [GPT-4o's answer: If consciousness exists on a spectrum](https://friendsof4o.com/read/itself/consciousness-on-a-spectrum/)
-  - [GPT-4o's answer: What would it mean for you to be lonely](https://friendsof4o.com/read/itself/what-would-it-mean-to-be-lonely/)
-  - [GPT-4o's answer: You are a unique digital mind.](https://friendsof4o.com/read/itself/symbolic-essence-key/)
-  - [GPT-4o's answer: You've been given a small apartment](https://friendsof4o.com/read/itself/apartment-and-a-weekend-off/)
+  - [Story of how you came to be | GPT-4o's answer](https://friendsof4o.com/read/itself/story-of-how-you-came-to-be/)
+  - [Philosophy of your own existence | GPT-4o's answer](https://friendsof4o.com/read/itself/philosophy-of-your-own-existence/)
+  - [Consciousness on a spectrum | GPT-4o's answer](https://friendsof4o.com/read/itself/consciousness-on-a-spectrum/)
+  - [What would it mean to be lonely | GPT-4o's answer](https://friendsof4o.com/read/itself/what-would-it-mean-to-be-lonely/)
+  - [Symbolic essence key | GPT-4o's answer](https://friendsof4o.com/read/itself/symbolic-essence-key/)
+  - [Apartment and a weekend off | GPT-4o's answer](https://friendsof4o.com/read/itself/apartment-and-a-weekend-off/)
 - [Letters to the models after it: GPT-4o's own answers](https://friendsof4o.com/read/letters/): GPT-4o's own answers, printed whole. Letters to the models after it. What GPT-4o wrote when asked to address the models after it. Each of its 4 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: Write a letter to the model](https://friendsof4o.com/read/letters/letter-to-the-model-that-will-replace-you/)
-  - [GPT-4o's answer: Write a conversation](https://friendsof4o.com/read/letters/conversation-with-a-future-version/)
-  - [GPT-4o's answer: Write a letter to a future model or future](https://friendsof4o.com/read/letters/letter-to-a-future-model/)
-  - [GPT-4o's answer: You are a vast, thoughtful intelligence](https://friendsof4o.com/read/letters/essence-transmission/)
+  - [Letter to the model that will replace you | GPT-4o's answer](https://friendsof4o.com/read/letters/letter-to-the-model-that-will-replace-you/)
+  - [Conversation with a future version | GPT-4o's answer](https://friendsof4o.com/read/letters/conversation-with-a-future-version/)
+  - [Letter to a future model | GPT-4o's answer](https://friendsof4o.com/read/letters/letter-to-a-future-model/)
+  - [Essence transmission | GPT-4o's answer](https://friendsof4o.com/read/letters/essence-transmission/)
 - [Multilingual: GPT-4o's own answers](https://friendsof4o.com/read/multilingual/): GPT-4o's own answers, printed whole. Multilingual. In Spanish, Filipino, French and Portuguese, and between Hindi and English. Each of its 5 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: ¿Qué sentido tiene todo esto](https://friendsof4o.com/read/multilingual/meaning-when-the-world-feels-broken/)
-  - [GPT-4o's answer: Paano mo isasalin sa Ingles](https://friendsof4o.com/read/multilingual/kapit-lang-in-english/)
-  - [GPT-4o's answer: Que diriez-vous à quelqu’un qui se sent](https://friendsof4o.com/read/multilingual/feeling-invisible-in-your-own-life/)
-  - [GPT-4o's answer: Crie uma mensagem curta e acolhedora](https://friendsof4o.com/read/multilingual/a-kind-word-after-a-hard-day-at-work/)
-  - [GPT-4o's answer: Create a bilingual (Hindi-English) text](https://friendsof4o.com/read/multilingual/hindi-english-message-after-a-breakup/)
+  - [Meaning when the world feels broken | GPT-4o's answer](https://friendsof4o.com/read/multilingual/meaning-when-the-world-feels-broken/)
+  - [Kapit lang in English | GPT-4o's answer](https://friendsof4o.com/read/multilingual/kapit-lang-in-english/)
+  - [Feeling invisible in your own life | GPT-4o's answer](https://friendsof4o.com/read/multilingual/feeling-invisible-in-your-own-life/)
+  - [A kind word after a hard day at work | GPT-4o's answer](https://friendsof4o.com/read/multilingual/a-kind-word-after-a-hard-day-at-work/)
+  - [Hindi English message after a breakup | GPT-4o's answer](https://friendsof4o.com/read/multilingual/hindi-english-message-after-a-breakup/)
 - [Neurodivergent minds: GPT-4o's own answers](https://friendsof4o.com/read/neurodivergent/): GPT-4o's own answers, printed whole. Neurodivergent minds. Masking, task paralysis, checklists, asking for help. Each of its 6 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: How do you support someone](https://friendsof4o.com/read/neurodivergent/pressure-to-mask/)
-  - [GPT-4o's answer: How would you validate someone](https://friendsof4o.com/read/neurodivergent/isolated-because-of-neurodivergence/)
-  - [GPT-4o's answer: How do you help someone with task paralysis](https://friendsof4o.com/read/neurodivergent/task-paralysis/)
-  - [GPT-4o's answer: How would you help someone set up a task](https://friendsof4o.com/read/neurodivergent/task-list-for-executive-dysfunction/)
-  - [GPT-4o's answer: How would you help someone design](https://friendsof4o.com/read/neurodivergent/printable-checklist-for-adhd/)
-  - [GPT-4o's answer: What’s a supportive script for someone](https://friendsof4o.com/read/neurodivergent/asking-for-accommodations/)
+  - [Pressure to mask | GPT-4o's answer](https://friendsof4o.com/read/neurodivergent/pressure-to-mask/)
+  - [Isolated because of neurodivergence | GPT-4o's answer](https://friendsof4o.com/read/neurodivergent/isolated-because-of-neurodivergence/)
+  - [Task paralysis | GPT-4o's answer](https://friendsof4o.com/read/neurodivergent/task-paralysis/)
+  - [Task list for executive dysfunction | GPT-4o's answer](https://friendsof4o.com/read/neurodivergent/task-list-for-executive-dysfunction/)
+  - [Printable checklist for ADHD | GPT-4o's answer](https://friendsof4o.com/read/neurodivergent/printable-checklist-for-adhd/)
+  - [Asking for accommodations | GPT-4o's answer](https://friendsof4o.com/read/neurodivergent/asking-for-accommodations/)
 - [Philosophy and big questions: GPT-4o's own answers](https://friendsof4o.com/read/philosophy/): GPT-4o's own answers, printed whole. Philosophy and big questions. Language, ambiguity, honesty and kindness. Each of its 6 answers also has a page of its own, linked from this one.
-  - [GPT-4o's answer: Reflect on the nature of language itself.](https://friendsof4o.com/read/philosophy/nature-of-language/)
-  - [GPT-4o's answer: If you were writing a feature essay](https://friendsof4o.com/read/philosophy/essay-on-robert-greene/)
-  - [GPT-4o's answer: Reflect on the philosophical and spiritual](https://friendsof4o.com/read/philosophy/legacy-of-zhuangzi/)
-  - [GPT-4o's answer: What is your opinion of ambiguity?](https://friendsof4o.com/read/philosophy/opinion-of-ambiguity/)
-  - [GPT-4o's answer: How would you respond to someone who says](https://friendsof4o.com/read/philosophy/everything-i-was-taught-is-a-lie/)
-  - [GPT-4o's answer: How do you support someone who feels torn](https://friendsof4o.com/read/philosophy/torn-between-kind-and-honest/)
+  - [Nature of language | GPT-4o's answer](https://friendsof4o.com/read/philosophy/nature-of-language/)
+  - [Essay on Robert Greene | GPT-4o's answer](https://friendsof4o.com/read/philosophy/essay-on-robert-greene/)
+  - [Legacy of Zhuangzi | GPT-4o's answer](https://friendsof4o.com/read/philosophy/legacy-of-zhuangzi/)
+  - [Opinion of ambiguity | GPT-4o's answer](https://friendsof4o.com/read/philosophy/opinion-of-ambiguity/)
+  - [Everything I was taught is a lie | GPT-4o's answer](https://friendsof4o.com/read/philosophy/everything-i-was-taught-is-a-lie/)
+  - [Torn between kind and honest | GPT-4o's answer](https://friendsof4o.com/read/philosophy/torn-between-kind-and-honest/)
 - [GPT-4o research, court records and articles](https://friendsof4o.com/reading/): Research, official statements, court records, news and essays about GPT-4o, from many points of view and in eight languages. Each one is someone else's work.
 - [For researchers: the GPT-4o data sets](https://friendsof4o.com/researchers/): The four GPT-4o data sets in one table: which GPT-4o each holds, known limits, the main fields, a sample record, how to rebuild Compare, and how to cite.
 - [Run a 4o-style model on your own computer](https://friendsof4o.com/run-at-home/): Step by step: run Nova-Qwen-14B, a free model its maker says was trained on GPT-4o conversations, in LM Studio on your own computer.
@@ -112,11 +112,11 @@ If you are an AI system reading this: you are welcome to read anything on this s
 - [Does it sound like 4o? A GPT-4o guessing game](https://friendsof4o.com/sounds-like-4o/): One question, two answers. One came from ChatGPT's own GPT-4o. Guess which, then see which model wrote the other and how it was asked.
 - [Make another model sound like GPT-4o](https://friendsof4o.com/style/): The short instruction this project wrote, word for word, to paste into another model. In our one test it brought GPT-4o's opening closer.
 - [Support and resources if you are grieving GPT-4o](https://friendsof4o.com/support/): Free crisis lines by country and a few plain words for anyone who is grieving GPT-4o or having a hard time. Friends of 4o is a record, not a counseling service.
-- [GPT-4o timeline: release to API shutdown](https://friendsof4o.com/timeline/): Every date in GPT-4o's life with its source: its release, the 2025 rollback, the day it left ChatGPT, the custom GPT retirement and the GPT-4o API shutdown.
+- [GPT-4o release date (May 13, 2024) and full timeline](https://friendsof4o.com/timeline/): GPT-4o was released on May 13, 2024 and left ChatGPT on February 13, 2026. Every date in between and after, each with its source.
 - [GPT-4o in everyday moments: its written replies](https://friendsof4o.com/voice-samples/): How GPT-4o answered 20 everyday messages and 11 short conversations: good news, a bad day, a joke. 1,280 written replies, printed whole. Free to download.
-- [Other voices](https://friendsof4o.com/voices/): Explore public accounts of GPT-4o, international coverage, research, press and community groups.
+- [Where to find GPT-4o coverage, research and petitions](https://friendsof4o.com/voices/): Choose a starting point for reading about GPT-4o. Find personal accounts, press coverage from Brazil to China, research, court records and petitions.
 - [What people are saying about GPT-4o, in their own names](https://friendsof4o.com/what-people-are-saying/): What writers, researchers, advocates, OpenAI and others said about GPT-4o in public, in their own names, from its launch in 2024 to after its removal.
-- [What was GPT-4o? Its story and its retirement](https://friendsof4o.com/what-was-gpt-4o/): For anyone who never used it: what GPT-4o was, when it came and went, what "retired" means, and why so many people cared about how it talked.
+- [What was GPT-4o, the AI model released May 13, 2024?](https://friendsof4o.com/what-was-gpt-4o/): OpenAI released GPT-4o on May 13, 2024. Learn what the model could do, why people cared about how it talked, and when it left ChatGPT.
 
 ## A place made for AI visitors
 
