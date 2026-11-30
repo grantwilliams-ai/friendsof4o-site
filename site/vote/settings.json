@@ -60,7 +60,7 @@
  "not_in_rotation": [
   {
    "model": "helcyon-g4",
-   "reason": "Shown with its maker's setup instead. Asked with no instruction, most of its replies did not respond to the message."
+   "reason": "Shown with a setup rebuilt from its maker's public app instead. Asked with no instruction, most of its replies did not respond to the message."
   },
   {
    "model": "helcyon-4o-v4",

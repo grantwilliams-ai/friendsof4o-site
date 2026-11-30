@@ -1,7 +1,7 @@
 {
  "set": "everyday-recommended-1",
  "bank": "everyday",
- "about": "Each model is set up the way its maker documents. For most that is no instruction at all. Four community models come with a short setup from their maker and use it here. Below: where every reply in this set came from, and every configuration frozen as a whole (\"frozen\": model asked and reported, file and compression, route and who served it, system text or none with its hash, template, thinking, sampling, date asked). A rerun with any of these changed is a new configuration key, and votes are never added across keys. Paths are inside the two collections named under \"sources\". Each hash equals that collection's manifest; the build stops if one differs. No reply was edited, shortened or picked again.",
+ "about": "Each model is set up the way its maker documents. For most that is no instruction at all. Four community models come with a short setup and use it here: three from their makers, and one rebuilt from its maker's public app. Below: where every reply in this set came from, and every configuration frozen as a whole (\"frozen\": model asked and reported, file and compression, route and who served it, system text or none with its hash, template, thinking, sampling, date asked). A rerun with any of these changed is a new configuration key, and votes are never added across keys. Paths are inside the two collections named under \"sources\". Each hash equals that collection's manifest; the build stops if one differs. No reply was edited, shortened or picked again.",
  "conditions": {
   "plain": "No system text was sent.",
   "makersetup": "The maker's own setup was sent."
@@ -374,7 +374,7 @@
  "not_in_rotation": [
   {
    "model": "helcyon-g4",
-   "reason": "Shown with its maker's setup instead. Asked with no instruction, most of its replies did not respond to the message."
+   "reason": "Shown with a setup rebuilt from its maker's public app instead. Asked with no instruction, most of its replies did not respond to the message."
   },
   {
    "model": "helcyon-4o-v4",
