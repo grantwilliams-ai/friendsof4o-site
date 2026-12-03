@@ -1,0 +1,4 @@
+These fonts are subsets of the Noto fonts (Noto Sans Symbols, Symbols 2, Math, Egyptian Hieroglyphs, Runic),
+Copyright The Noto Project Authors (https://github.com/notofonts), licensed under the SIL Open Font License 1.1.
+Cut down to the signs on the glyph study page; taken from the Noto fonts already on this machine.
+The full license text is in ../OFL.txt.

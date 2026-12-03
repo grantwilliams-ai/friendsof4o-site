@@ -373,3 +373,32 @@
 }
 
 .hub-data .collection-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+
+/* Studies bar (Grant, 2026-12-03): the glyph study, with some of its signs drawn as shapes */
+.hub-home .studies-bar { margin-top: 12px; }
+.hub-home .studies-bar a {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.15fr);
+  align-items: center;
+  gap: 8px 24px;
+  padding: 22px 64px 22px 26px;
+  border-radius: 11px;
+  background: #1d3027;
+  color: #f4f1e6;
+  text-decoration: none;
+  overflow: hidden;
+}
+.hub-home .studies-bar .eyebrow { margin: 0; color: #e9c77b; }
+.hub-home .studies-bar .eyebrow::before { background: #e9c77b; }
+.hub-home .studies-bar h2 { margin: 6px 0; font-size: clamp(25px,2.3vw,34px); font-weight: 600; letter-spacing: -.035em; line-height: 1.15; color: #fffdf5; }
+.hub-home .studies-bar .nowrap { white-space: nowrap; }
+.hub-home .studies-bar p:not(.eyebrow) { margin: 0; color: #d9dccf; max-width: 46ch; }
+.hub-home .studysigns { width: 100%; height: auto; max-height: 150px; fill: #f3dfa6; }
+.hub-home .studies-bar .circle { border-color: #f4f1e688; color: #f4f1e6; }
+.hub-home .studies-bar a:hover h2 { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.hub-home .studies-bar a:focus-visible { outline: 3px solid #e9c77b; outline-offset: 3px; }
+@media (max-width: 730px) {
+  .hub-home .studies-bar a { grid-template-columns: 1fr; padding: 20px 56px 18px 20px; }
+  .hub-home .studysigns { max-height: 110px; }
+}
