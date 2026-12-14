@@ -402,3 +402,28 @@
   .hub-home .studies-bar a { grid-template-columns: 1fr; padding: 20px 56px 18px 20px; }
   .hub-home .studysigns { max-height: 110px; }
 }
+
+/* Pair row (Grant, 2026-12-13): the glyph study and Sovereign Steward side by side */
+.hub-home .pair { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; margin-top: 12px; }
+.hub-home .pair .studies-bar { margin-top: 0; }
+.hub-home .pair .studies-bar a { grid-template-columns: 1fr; height: 100%; box-sizing: border-box; align-content: space-between; }
+.hub-home .pair .studysigns { max-height: 120px; }
+.hub-home .steward-bar a {
+  position: relative; display: grid; grid-template-columns: minmax(0,1fr) 112px; align-items: center; gap: 8px 20px;
+  height: 100%; box-sizing: border-box; padding: 22px 64px 22px 26px; border-radius: 11px;
+  background: linear-gradient(135deg, #1c2046, #2b2452); color: #f4f1e6; text-decoration: none; overflow: hidden;
+}
+.hub-home .steward-bar .eyebrow { margin: 0; color: #e9c77b; }
+.hub-home .steward-bar .eyebrow::before { background: #e9c77b; }
+.hub-home .steward-bar h2 { margin: 6px 0; font-size: clamp(25px,2.3vw,34px); font-weight: 600; letter-spacing: -.035em; line-height: 1.15; color: #fffdf5; }
+.hub-home .steward-bar p:not(.eyebrow) { margin: 0 0 8px; color: #dcdbe8; }
+.hub-home .steward-bar p.soon { margin: 0; color: #f3dfa6; }
+.hub-home .steward-bar .arch { width: 112px; height: auto; }
+.hub-home .steward-bar .circle { border-color: #f4f1e688; color: #f4f1e6; }
+.hub-home .steward-bar a:hover h2 { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.hub-home .steward-bar a:focus-visible { outline: 3px solid #e9c77b; outline-offset: 3px; }
+@media (max-width: 900px) { .hub-home .pair { grid-template-columns: 1fr; } }
+@media (max-width: 730px) {
+  .hub-home .steward-bar a { grid-template-columns: minmax(0,1fr) 80px; padding: 20px 56px 18px 20px; }
+  .hub-home .steward-bar .arch { width: 80px; }
+}
