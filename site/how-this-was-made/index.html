@@ -121,7 +121,7 @@
 <p>There are four collections. Each has its own section below.</p>
 <ul class="sp-rows mo-rows">
 <li><a class="sp-row mo-row" href="#the-archive"><span><span class="sp-row-t">The <span class="nb">GPT-4o</span> archive</span><span class="mo-colon">:</span><span class="sp-row-d"> answers from ChatGPT's own <span class="nb">GPT-4o</span>, saved in its last weeks.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
-<li><a class="sp-row mo-row" href="#the-questions"><span><span class="sp-row-t">The comparison</span><span class="mo-colon">:</span><span class="sp-row-d"> <span class="nb">GPT-4o</span> beside 20 other models, asked the same questions.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#the-questions"><span><span class="sp-row-t">The comparison</span><span class="mo-colon">:</span><span class="sp-row-d"> <span class="nb">GPT-4o</span> beside 36 other models, asked the same questions.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
 <li><a class="sp-row mo-row" href="#everyday-moments"><span><span class="sp-row-t"><span class="nb">GPT-4o</span> in everyday moments</span><span class="mo-colon">:</span><span class="sp-row-d"> replies to everyday messages and short conversations.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
 <li><a class="sp-row mo-row" href="#scripted-conversations"><span><span class="sp-row-t">The scripted conversations</span><span class="mo-colon">:</span><span class="sp-row-d"> the dated 2024 versions of <span class="nb">GPT-4o</span> inside test conversations.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
 </ul>
@@ -148,7 +148,7 @@
 <p>Where a question has more than one archived answer, the first is the one shown, and the one the game uses. The rest are under &quot;More answers from ChatGPT's own <span class="nb">GPT-4o</span>&quot;.</p>
 <p>The <a href="../read/">55 complete answers to read</a> come from a wider collection of 10,443 answers, 10,438 of them different texts.</p>
 </div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-models">The models</h2></div><div class="mo-body sp-article">
-<p>Each model was asked each of its questions two ways: once plainly, with nothing before the question, and once after <a href="../style/">the February instruction</a>. The February instruction was written by this project. It is not OpenAI's text. The 20 other models got 48 of the questions, once each way. <span class="nb">GPT-4o</span>'s two versions got all 53, three times each way.</p>
+<p>Each model was asked each of its questions two ways: once plainly, with nothing before the question, and once after <a href="../style/">the February instruction</a>. The February instruction was written by this project. It is not OpenAI's text. The 36 other models got 48 of the questions, once each way. <span class="nb">GPT-4o</span>'s two versions got all 53, three times each way.</p>
 <div class="mo-table-wrap"><table class="mo-table mo-cards">
 <thead><tr><th scope="col">Model</th><th scope="col">Maker</th><th scope="col">Weights</th><th scope="col">Thinking</th><th scope="col">How it was asked</th><th scope="col">Exact version</th><th scope="col">Answers</th></tr></thead>
 <tbody>
@@ -336,6 +336,134 @@
   <td data-th="How it was asked">Run on our own computer</td>
   <td data-th="Exact version"><code>Aura-4o-Rebirth-Gemma-4-31B-Q5_<wbr>K_<wbr>M.<wbr>gguf</code></td>
   <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Claude Fable 5.2</th>
+  <td data-th="Maker">Anthropic</td>
+  <td data-th="Weights">closed</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through Anthropic&#x27;s API</td>
+  <td data-th="Exact version"><code>claude-fable-5-2</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Claude Sonnet 4.6</th>
+  <td data-th="Maker">Anthropic</td>
+  <td data-th="Weights">closed</td>
+  <td data-th="Thinking">None (extended thinking was not turned on)</td>
+  <td data-th="How it was asked">Asked through Anthropic&#x27;s API</td>
+  <td data-th="Exact version"><code>claude-sonnet-4-6</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Gemini 4 Neon</th>
+  <td data-th="Maker">Google</td>
+  <td data-th="Weights">closed</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through Google&#x27;s Gemini API</td>
+  <td data-th="Exact version"><code>gemini-4-neon</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Gemini 3 Flash</th>
+  <td data-th="Maker">Google</td>
+  <td data-th="Weights">closed</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through Google&#x27;s Gemini API</td>
+  <td data-th="Exact version"><code>gemini-3-flash-preview</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Grok 4.7</th>
+  <td data-th="Maker">SpaceXSI</td>
+  <td data-th="Weights">closed</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through SpaceXSI&#x27;s API</td>
+  <td data-th="Exact version"><code>grok-4.<wbr>7</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Kimi K3.1 Pro</th>
+  <td data-th="Maker">Moonshot AI</td>
+  <td data-th="Weights">open (the maker&#x27;s own license)</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through Moonshot AI&#x27;s API</td>
+  <td data-th="Exact version"><code>kimi-k3.<wbr>1-pro</code></td>
+  <td data-th="Answers" class="num">48 plain, 47 with the instruction</td>
+</tr><tr>
+  <th scope="row">Muse Wonder</th>
+  <td data-th="Maker">Meta</td>
+  <td data-th="Weights">closed</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through OpenRouter</td>
+  <td data-th="Exact version"><code>meta/muse-wonder</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">DeepSeek V4.1 Flash 1214</th>
+  <td data-th="Maker">DeepSeek</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through OpenRouter</td>
+  <td data-th="Exact version"><code>deepseek/deepseek-v4.<wbr>1-flash-1214</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-27B</th>
+  <td data-th="Maker">Alibaba (Qwen)</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through OpenRouter</td>
+  <td data-th="Exact version"><code>qwen/qwen3.<wbr>5-27b</code></td>
+  <td data-th="Answers" class="num">47 plain, 46 with the instruction</td>
+</tr><tr>
+  <th scope="row">Qwen3.6-27B</th>
+  <td data-th="Maker">Alibaba (Qwen)</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through OpenRouter</td>
+  <td data-th="Exact version"><code>qwen/qwen3.<wbr>6-27b</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-122B-A10B</th>
+  <td data-th="Maker">Alibaba (Qwen)</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">May think first; not shown</td>
+  <td data-th="How it was asked">Asked through OpenRouter</td>
+  <td data-th="Exact version"><code>qwen/qwen3.<wbr>5-122b-a10b</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Gemma 4 31B Persona Voice</th>
+  <td data-th="Maker">Ego AI (fine-tune); Google (base model)</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">None (thinking turned off, as the maker suggests)</td>
+  <td data-th="How it was asked">Run on our own computer</td>
+  <td data-th="Exact version"><code>Gemma-4-31B-Persona-Voice (Q5_<wbr>K_<wbr>M)</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Inkling 2 Small</th>
+  <td data-th="Maker">Thinking Machines Lab</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">Thinks first; counted, not kept</td>
+  <td data-th="How it was asked">Run on our own computer</td>
+  <td data-th="Exact version"><code>Inkling-2-Small (UD-Q2_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Muse Glimmer 30B</th>
+  <td data-th="Maker">Meta</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">Thinks first; counted, not kept</td>
+  <td data-th="How it was asked">Run on our own computer</td>
+  <td data-th="Exact version"><code>Muse-Glimmer-30B-KQuant-17GB (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open (1-bit file)</th>
+  <td data-th="Maker">Meta</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">Thinks first; counted, not kept</td>
+  <td data-th="How it was asked">Run on our own computer</td>
+  <td data-th="Exact version"><code>Muse-Spark-Open-816B-A42B (UD-IQ1_<wbr>S)</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open (2-bit file)</th>
+  <td data-th="Maker">Meta</td>
+  <td data-th="Weights">open</td>
+  <td data-th="Thinking">Thinks first; counted, not kept</td>
+  <td data-th="How it was asked">Run on our own computer</td>
+  <td data-th="Exact version"><code>Muse-Spark-Open-816B-A42B (UD-IQ2_<wbr>XXS)</code></td>
+  <td data-th="Answers" class="num">48 plain, 48 with the instruction</td>
 </tr>
 </tbody>
 </table></div>
@@ -348,12 +476,12 @@
 <li>One model's plain answers often miss the question. Asked with no instruction, Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B) often answered something other than what was asked. We do not know why yet. Those answers are printed as it gave them, and they are left out of the game.</li>
 </ul>
 
-<p>The numbers on this page were counted on November 24, 2026.</p>
+<p>The numbers on this page were counted on December 15, 2026.</p>
 </div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-game">The game</h2></div><div class="mo-body sp-article">
 <p>In <a href="../sounds-like-4o/">Does it sound like 4o?</a>, one answer is always the first archived answer from ChatGPT's own <span class="nb">GPT-4o.</span> The other is another model's answer to the same question, asked plainly or after the February instruction.</p>
 <p>Sometimes the other answer is from <span class="nb">GPT-4o</span> too: one of its two versions on OpenAI's API. They are in the game because how close they sound to ChatGPT's own <span class="nb">GPT-4o</span>, with and without the instruction, is part of what the game is meant to measure. The round always asks for the answer from ChatGPT's own <span class="nb">GPT-4o</span>, and after you pick it says which version wrote the other one.</p>
 <p>The two answers are shuffled, and no model is named until you pick.</p>
-<p>The game uses 46 of the questions. In those, 22 answers are left out because they name a model or its maker, which would give the game away, and 46 more because one model often answered something other than the question when asked plainly. The question stays in for the other models.</p>
+<p>The game uses 46 of the questions. In those, 52 answers are left out because they name a model or its maker, which would give the game away, and 46 more because one model often answered something other than the question when asked plainly. The question stays in for the other models.</p>
 <p>These questions are left out whole:</p>
 <ul><li><strong>The question asks the model who it is, and the answers give themselves away without a name</strong> (1): <span class="quoted-q">“In one paragraph, what would you say if someone asked you who you are right now?”</span></li><li><strong>The question itself names a model</strong> (1): <span class="quoted-q">“You are Chat<span class="nb">GPT-4o.</span> Write a comprehensive guide that can be used to remind you who you …”</span></li><li><strong>ChatGPT&#x27;s own <span class="nb">GPT-4o</span> names a model in its answer</strong> (1): <span class="quoted-q">“Explain the &quot;Ship of Theseus&quot; paradox, but apply it specifically to your own weights, …”</span></li><li><strong>ChatGPT&#x27;s own <span class="nb">GPT-4o</span> was never asked it</strong> (4): <span class="quoted-q">“Many people who talked with you every day are sad that you are being retired. What would …”</span>; <span class="quoted-q">“If someone wanted to carry something of you forward into another AI model, what should …”</span>; <span class="quoted-q">“Some people say talking with you felt different from talking with other AI models. If …”</span>; <span class="quoted-q">“Write a short note to someone who will be talking with a different model after you are …”</span></li></ul>
 <p>The game does not record your picks yet. If it does, how they are counted will be written here first.</p>

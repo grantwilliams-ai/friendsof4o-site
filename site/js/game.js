@@ -48,9 +48,11 @@
     }
     return { strong: ARCHIVED, text: text };
   }
-  function whoOther(name, asked, condition) {
+  function whoOther(name, asked, condition, credit) {
     var when = condition === 'plain' ? 'asked plainly on ' + F.usDate(asked)
       : 'asked on ' + F.usDate(asked) + ', with the February instruction';
+    // a line the model's licence asks for, such as "Built with Muse Spark Open." (game.json and home-rounds.json "credits")
+    if (credit) { return { strong: name, text: when.charAt(0).toUpperCase() + when.slice(1) + '. ' + credit }; }
     // One of GPT-4o's own versions on OpenAI's API: both sides of the round are GPT-4o, so say plainly which this is.
     if (/^GPT-4o \((.+) version\)$/.test(name)) { return { strong: name, text: "Through OpenAI's API, " + when + '.' }; }
     return { strong: name, text: when.charAt(0).toUpperCase() + when.slice(1) + '.' };
@@ -261,7 +263,7 @@
           var p = pick(pairs), r = p[0], o = p[1];
           show({ id: r.id, prompt: r.prompt,
             four: { html: r.chatgpt.html, who: whoFourO(r.chatgpt) },
-            other: { html: o.html, who: whoOther((data.names || {})[o.model] || o.model, o.asked, o.condition), model: o.model, condition: o.condition },
+            other: { html: o.html, who: whoOther((data.names || {})[o.model] || o.model, o.asked, o.condition, (data.credits || {})[o.model]), model: o.model, condition: o.condition },
             feb: !!r.chatgpt.instruction || o.condition === 'instruction' });
           another.disabled = false;
           el.scrollIntoView({ block: 'start' });
@@ -279,6 +281,7 @@
 
   /* ---- the game's own page ---- */
   var names = {};
+  var credits = {};
   var questions = [];
   var queue = [];
 
@@ -312,12 +315,13 @@
       var o = pick(byModel[key]);
       show({ id: q.id, prompt: q.prompt,
         four: { html: q.chatgpt.html, who: whoFourO(q.chatgpt) },
-        other: { html: o.a.html, who: whoOther(names[key] || key, o.a.asked, o.cond), model: key, condition: o.cond } });
+        other: { html: o.a.html, who: whoOther(names[key] || key, o.a.asked, o.cond, credits[key]), model: key, condition: o.cond } });
     });
   }
 
   Promise.all([F.getJSON('game.json'), F.getJSON('index.json')]).then(function (got) {
     questions = got[0].questions || [];
+    credits = got[0].credits || {};
     (got[1].models || []).forEach(function (m) { names[m.key] = m.name; });
     if (!questions.length) { throw new Error('no questions'); }
     return nextRound(0);
