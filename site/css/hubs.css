@@ -427,3 +427,27 @@
   .hub-home .steward-bar a { grid-template-columns: minmax(0,1fr) 80px; padding: 20px 56px 18px 20px; }
   .hub-home .steward-bar .arch { width: 80px; }
 }
+
+/* Studies block (Grant, 2026-12-20): "Studies" links to /studies/; below it one band per study */
+.hub-home .studies-group { margin-top: 12px; padding: 18px 20px 14px; border-radius: 11px; background: #1d3027; color: #f4f1e6; display: grid; gap: 10px; align-content: start; }
+.hub-home .pair .studies-group { margin-top: 0; }
+.hub-home .studies-group .studies-head { margin: 0 0 2px; font-size: clamp(25px,2.3vw,34px); font-weight: 600; letter-spacing: -.035em; line-height: 1.15; }
+.hub-home .studies-group .studies-head a { position: relative; display: block; padding: 2px 48px 2px 6px; color: #fffdf5; text-decoration: none; border-radius: 8px; }
+.hub-home .studies-group .study-band {
+  position: relative; display: grid; grid-template-columns: 1fr; gap: 6px; padding: 14px 52px 14px 16px;
+  border-radius: 9px; background: #25392f; color: #f4f1e6; text-decoration: none; border: 1px solid #ffffff1a;
+}
+.hub-home .studies-group .words { display: grid; gap: 4px; }
+.hub-home .studies-group .band-title { font-size: clamp(20px,1.7vw,25px); font-weight: 600; letter-spacing: -.03em; line-height: 1.2; color: #fffdf5; }
+.hub-home .studies-group .band-text { color: #d9dccf; max-width: 52ch; }
+.hub-home .studies-group .nowrap { white-space: nowrap; }
+.hub-home .studies-group .studysigns { max-height: 92px; }
+.hub-home .studies-group .circle { border-color: #f4f1e688; color: #f4f1e6; top: 12px; right: 12px; }
+.hub-home .studies-group .studies-head .circle { top: 4px; right: 4px; }
+.hub-home .studies-group a:hover .band-title, .hub-home .studies-group .studies-head a:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.hub-home .studies-group a:focus-visible { outline: 3px solid #e9c77b; outline-offset: 3px; }
+@media (max-width: 730px) {
+  .hub-home .studies-group { padding: 16px 14px 12px; }
+  .hub-home .studies-group .study-band { padding: 12px 48px 12px 14px; }
+  .hub-home .studies-group .studysigns { max-height: 80px; }
+}

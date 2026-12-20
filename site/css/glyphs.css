@@ -149,3 +149,13 @@
 .glyph-study .tall .axis span::before { display: none; }
 .glyph-study.is-tall .dir-wide { display: none; }
 .glyph-study.is-tall .dir-tall { display: inline; }
+
+/* /studies/personality-test/ (Grant, 2026-12-20): four example replies, opened one at a time */
+.ptest .ptest-question { font-style: normal; }
+.ptest .ptest-reply { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; margin: 10px 0; }
+.ptest .ptest-reply summary { cursor: pointer; padding: 12px 18px; font-weight: 600; }
+.ptest .ptest-reply summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 10px; }
+.ptest .ptest-words { font-weight: 400; color: var(--muted); }
+.ptest .ptest-text { padding: 0 18px 14px; overflow-wrap: anywhere; }
+.ptest .ptest-text ol, .ptest .ptest-text ul { padding-left: 1.4em; }
+.ptest code { font-size: .9em; }
