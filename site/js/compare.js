@@ -22,6 +22,8 @@
   var REF = 'chatgpt';
   var askedNotes = {};
   try { askedNotes = JSON.parse(box.getAttribute('data-asked-notes') || '{}'); } catch (e) { askedNotes = {}; }
+  var answerNotes = {};      // a note beside one answer, with the support link
+  try { answerNotes = JSON.parse(box.getAttribute('data-answer-notes') || '{}'); } catch (e) { answerNotes = {}; }
   var GROUP_LABEL = {
     'GPT-4o': "GPT-4o on OpenAI's API",
     'current model': 'Models tested through an API',
@@ -222,9 +224,11 @@
     }
     return how + (cond === 'instruction' ? ', with the February instruction.' : ', asked plainly.');
   }
-  function noteLine(key, cond) {
+  function noteLine(key, cond, id) {
     var line = (askedNotes[key] || {})[cond];
-    return line ? '<li data-asked-note>' + names(line) + '</li>' : '';
+    var one = (answerNotes[key] || {})[id + '/' + cond];
+    return (line ? '<li data-asked-note>' + names(line) + '</li>' : '') +
+      (one ? '<li data-asked-note>' + names(one) + ' <a href="../support/">Find support</a></li>' : '');
   }
   function modelLine(info) {
     return (info.maker ? 'By ' + info.maker + '. ' : '') + 'Weights: ' + info.weights + '. Thinking: ' +
@@ -331,7 +335,7 @@
     out.innerHTML =
       '<div><h2 class="cmp-name" id="' + side + '-name">' + names(info.name) + '</h2>' +
       '<ul class="cmp-facts"><li>' + names(modelLine(info)) + '</li><li>' + names(askedLine(key, a, cond)) + '</li>' +
-      noteLine(key, cond) + '</ul></div>' +
+      noteLine(key, cond, q.id) + '</ul></div>' +
       measures(a) + answerBlock(a, true) + more;
     var main = out.querySelector('[data-text]');
     fitAnswer(main, 3);
@@ -360,7 +364,7 @@
         var number = n + 2;
         html += '<article class="extra" id="' + side + '-answer-' + number + '"' + (number === mark ? ' data-marked' : '') + '>' +
           '<h3>Answer ' + number + ' of ' + total + '</h3>' +
-          '<ul class="cmp-facts"><li>' + names(askedLine(key, a, cond)) + '</li>' + noteLine(key, cond) + '</ul>' +
+          '<ul class="cmp-facts"><li>' + names(askedLine(key, a, cond)) + '</li>' + noteLine(key, cond, q.id) + '</ul>' +
           measures(a) + answerBlock(a, false) + '</article>';
       });
       body.innerHTML = html || '<p class="none-yet">No more answers here.</p>';
