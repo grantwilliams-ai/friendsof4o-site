@@ -6,12 +6,12 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f8f7f0">
 <title>For researchers: the GPT-4o data sets | Friends of 4o</title>
-<meta name="description" content="The five GPT-4o data sets in one table: which GPT-4o each holds, known limits, the main fields, a sample record, how to rebuild Compare, and how to cite.">
+<meta name="description" content="Compare seven collections of GPT-4o writing, from chat answers to tarot readings. Find the models, prompts, fields, limits and citation for each.">
 <link rel="canonical" href="https://friendsof4o.com/researchers/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Friends of 4o">
 <meta property="og:title" content="For researchers: the GPT-4o data sets | Friends of 4o">
-<meta property="og:description" content="The five GPT-4o data sets in one table: which GPT-4o each holds, known limits, the main fields, a sample record, how to rebuild Compare, and how to cite.">
+<meta property="og:description" content="Compare seven collections of GPT-4o writing, from chat answers to tarot readings. Find the models, prompts, fields, limits and citation for each.">
 <meta property="og:url" content="https://friendsof4o.com/researchers/">
 <meta property="og:image" content="https://friendsof4o.com/og.png">
 <meta property="og:image:width" content="1200">
@@ -50,7 +50,7 @@
    "@id": "https://friendsof4o.com/researchers/#webpage",
    "url": "https://friendsof4o.com/researchers/",
    "name": "For researchers: the GPT-4o data sets",
-   "description": "The five GPT-4o data sets in one table: which GPT-4o each holds, known limits, the main fields, a sample record, how to rebuild Compare, and how to cite.",
+   "description": "Compare seven collections of GPT-4o writing, from chat answers to tarot readings. Find the models, prompts, fields, limits and citation for each.",
    "isPartOf": {
     "@id": "https://friendsof4o.com/#website"
    },
@@ -109,7 +109,7 @@
   <div class="wrap">
     
     <h1>For researchers: the <span class="nb">GPT-4o</span> data sets</h1>
-    <p class="page-lede">The five data sets in one place: what each holds, which <span class="nb">GPT-4o</span> it is, what to know before you use it, and how to cite it.</p>
+    <p class="page-lede">Seven <span class="nb">GPT-4o</span> data sets in one place. Find out what each holds, which model wrote it, how to use it and how to cite it.</p>
   </div>
 </section>
 <div class="sp-page sp-wrap mo-page">
@@ -118,11 +118,11 @@
     <article class="mo-main sp-stack">
 <div class="sp-panel mo-key">
 <div class="sp-panel-bar"><p class="mo-bar-t">In short</p></div><div class="mo-body sp-article">
-<p><strong>Five free downloads.</strong> The first four are version 1.3. Each of those ZIPs holds the answers as JSONL and CSV, a README.txt, a guide to every field (FIELDS.txt), a checksum for each file (SHA256SUMS.txt) and a line to cite it (CITATION.txt). Not one answer has been edited. Read the README in each ZIP before you use it. The fifth, the <span class="nb">GPT-4o</span> personality test (version 1.0, December 20, 2026), is described <a href="#personality-test">below</a>.</p>
-<p><strong>Also on Hugging Face.</strong> The same five data sets are in one collection that loads straight into code: <a href="https://huggingface.co/collections/grantwilliams-ai/how-gpt-4o-wrote-data-sets-2025-to-2026-6b0345d48db0ff55d55a0993" rel="noopener">How <span class="nb">GPT-4o</span> wrote: data sets, 2025 to 2026</a>.</p>
+<p><strong>Seven data sets in six downloads.</strong> The first four ZIPs (version 1.3) include the answers as JSONL and CSV. The fifth holds the <a href="#personality-test">personality test</a>. The sixth brings together <a href="#tarot">The <span class="nb">GPT-4o</span> Tarot</a> card entries and readings, with ten replacement readings for anyone building a deck.</p>
+<p><strong>On Hugging Face.</strong> Find the first five sets in <a href="https://huggingface.co/collections/grantwilliams-ai/how-gpt-4o-wrote-data-sets-2025-to-2026-6b0345d48db0ff55d55a0993" rel="noopener">How <span class="nb">GPT-4o</span> wrote</a>. The <a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">Tarot collection</a> includes both data sets and a two-card demonstration.</p>
 
-</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="sp-src mo-src">Sources: the four downloads' README.txt and FIELDS.txt, version 1.3, read November 26, 2026</p></details></div>
-<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-four-sets">The five sets</h2></div><div class="mo-body sp-article">
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="sp-src mo-src">Sources: the original four README files, the personality test and both Tarot data sets on Hugging Face, December 2026</p></details></div>
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-four-sets">The seven sets</h2></div><div class="mo-body sp-article">
 <div class="mo-table-wrap"><table class="mo-table mo-cards">
 <thead>
 <tr>
@@ -175,16 +175,32 @@
 <td data-th="How it was asked">The 36-question Digital Mind Inventory, 11 passes (one at temperature 0, ten at 0.7), once with no instruction and once after the February instruction. Four conversations have two to four turns.</td>
 <td data-th="Main files"><code>replies_<wbr>no_<wbr>system_<wbr>prompt.<wbr>jsonl</code>, <code>replies_<wbr>february_<wbr>prompt.<wbr>jsonl</code>, <code>replies_<wbr>all.<wbr>csv</code>, <code>conversations_*.<wbr>jsonl</code>, <code>attempts.<wbr>csv</code>; OpenAI's original responses with token probabilities on <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a></td>
 </tr>
+<tr>
+<td data-th="Set"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener">The <span class="nb">GPT-4o</span> Tarot · cards</a></td>
+<td data-th="Which GPT-4o">November 2024</td>
+<td data-th="Answers">156 entries for 78 cards</td>
+<td data-th="Collected">December 2026</td>
+<td data-th="How it was asked">For each card, the same request with and without a system message asking for warmth.</td>
+<td data-th="Main files"><code>cards.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
+<tr>
+<td data-th="Set"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener">The <span class="nb">GPT-4o</span> Tarot · readings</a></td>
+<td data-th="Which GPT-4o">November 2024</td>
+<td data-th="Answers">48,048 two-card readings</td>
+<td data-th="Collected">December 2026</td>
+<td data-th="How it was asked">Each edition uses its own card descriptions. Both orders and all four combinations of upright and reversed cards.</td>
+<td data-th="Main files"><code>readings.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
 </tbody>
 </table></div>
-<p>Every <span class="nb">GPT-4o</span> answer in the five sets was asked through OpenAI's API. Every ZIP is on <a href="../download/">the Data page</a>. <a href="../how-this-was-made/">How this was made</a> describes each collection in full. Data sets made by other people and groups are on <a href="../other-data-sets/"><span class="nb">GPT-4o</span> data sets made by others</a>.</p>
+<p>Every <span class="nb">GPT-4o</span> answer in the seven sets was asked through OpenAI's API. Every ZIP is on <a href="../download/">the Data page</a>. <a href="../how-this-was-made/">How this was made</a> describes each collection in full. Data sets made by other people and groups are on <a href="../other-data-sets/"><span class="nb">GPT-4o</span> data sets made by others</a>.</p>
 
-</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="sp-src mo-src">Sources: the four downloads' README.txt, version 1.3, read November 26, 2026; the personality test's README, version 1.0, read December 20, 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="which-gpt-4o">Which <span class="nb">GPT-4o</span> is which</h2></div><div class="mo-body sp-article">
-<p>ChatGPT's own <span class="nb">GPT-4o</span> is the version that ran inside the ChatGPT app. On OpenAI's API its name was <code>chatgpt-4o-latest</code>, which pointed at whatever version ChatGPT used at the time, and only the archive holds it. The dated versions are fixed copies for developers, named for the month they came out: May, August and November 2024. The comparison, the everyday moments and the personality test hold the August and November 2024 versions; the scripted conversations hold all three. Every date is under <a href="../timeline/#key-h">Which <span class="nb">GPT-4o</span>?</a> on the timeline.</p>
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="sp-src mo-src">Sources: the four downloads’ README files, version 1.3, the personality test, version 1.0, and the two Tarot data sets published December 22, 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="which-gpt-4o">Which <span class="nb">GPT-4o</span> is which</h2></div><div class="mo-body sp-article">
+<p>ChatGPT's own <span class="nb">GPT-4o</span> is the version that ran inside the ChatGPT app. On OpenAI's API its name was <code>chatgpt-4o-latest</code>, which pointed at whatever version ChatGPT used at the time, and only the archive holds it. The dated versions are fixed copies for developers, named for the month they came out: May, August and November 2024. The comparison, the everyday moments and the personality test hold the August and November 2024 versions; the scripted conversations hold all three. Both Tarot sets use the November 2024 version. Every date is under <a href="../timeline/#key-h">Which <span class="nb">GPT-4o</span>?</a> on the timeline.</p>
 <p>None of these sets is the ChatGPT app itself. ChatGPT's system prompt, memory and conversation history were not there.</p>
 </div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">What to know before you use it</h2></div><div class="mo-body sp-article">
 <ul>
-<li><strong>One question at a time.</strong> In the archive and the comparison, every question was sent on its own, with nothing else in the conversation. Only the everyday moments (11 short conversations) and the scripted set have conversations, and in both the person's lines were written in advance and sent whatever <span class="nb">GPT-4o</span> replied.</li>
+<li><strong>One question at a time.</strong> Each request in the archive, comparison and Tarot sets stands alone. Everyday moments and the scripted set include conversations with prewritten lines. The personality test also includes <a href="#personality-test">short exchanges</a>.</li>
 <li><strong>Cut-off answers.</strong> The archive has 40 answers marked <code>cut_off</code>, all from the December 2025 run. Each record reports exactly 1,200 output tokens. That run did not save its token limit, so <code>max_tokens</code> is empty and <code>cut_off_at_tokens</code> gives the 1,200. The scripted set has 26 marked <code>cut_off</code>: 25 single answers and 1 reply in a conversation.</li>
 <li><strong>The comparison holds no cut-off answers, on purpose.</strong> An answer that stopped at a limit was asked again, so every kept answer ended on its own. This set cannot show how often a model runs out of room. Three Claude Opus 5.5 answers had 16,000 tokens of room and two Qwen3.8-27B answers 32,768; read <code>settings.max_tokens</code>.</li>
 </ul><details class="cass-fold"><summary data-fold-label>More collection and measurement notes</summary><ul><li><strong>Retries.</strong> The comparison lists 501 attempts that are not in the answer files in <code>attempts_not_kept.csv</code>: 445 answers set aside and 56 failed requests. Among them, the plain answers of both <span class="nb">GPT-4o</span> versions, <span class="nb">GPT-6 Luna</span> and Claude Sonnet 5.5 were first asked through OpenRouter and asked again straight from the makers' APIs. The everyday moments' log records 620 runs, none failed and none asked again. The saved files of the archive and the scripted set hold only the answers that were kept, so those two cannot list retries.</li>
@@ -212,8 +228,13 @@
 <li><strong>The smaller download.</strong> The ZIP holds both rounds' tables, a spreadsheet copy, the questions, the plan and the README (4 MB). OpenAI's original responses with the token probabilities (about 1.3 GB), the code and a recount script are on <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a>.</li>
 </ul>
 
-</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="sp-src mo-src">Sources: the personality test's README and PLAN.md, version 1.0, read December 20, 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="fields">The fields to start with</h2></div><div class="mo-body sp-article">
-<p>Each ZIP's FIELDS.txt has every field, its type and what an empty value means. These are the ones to read first.</p>
+</div><details class="cass-fold"><summary data-fold-label>Sources</summary><p class="sp-src mo-src">Sources: the personality test's README and PLAN.md, version 1.0, read December 20, 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="tarot">The <span class="nb">GPT-4o</span> Tarot</h2></div><div class="mo-body sp-article">
+<p>How does <span class="nb">GPT-4o</span> write about memory when you ask for warmth? Look up the Six of Cups in the <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener">card entries</a>. Compare the two reversed meanings. The user request is identical. One version adds a system message asking for emotional depth and imagination.</p>
+<p>In the <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener">two-card readings</a>, you can follow an image through many stories or see what changes when two cards trade places. The November 2024 model (<code>gpt-4o-2024-11-20</code>) drew on its own meanings and descriptions from each edition. Both the instruction and those source passages can affect the writing.</p>
+<p><strong>For research</strong>, the original files preserve every answer, including the ten <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/OBSERVATIONS.md" rel="noopener">documented problems</a>. The ten later answers came from the same requests, selected after we saw the problems. Keep them separate when counting the original 48,048.</p>
+<p><strong>For a deck</strong>, <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/downloads/gpt-4o-tarot-complete-v1.zip?download=true" rel="noopener">download the complete ZIP with both editions</a>. All 78 cards are present in each. Each folder under <code>deck</code> has 24,024 readings with five replacements already in place. If you have the originals, <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/supplement/alternate-readings.jsonl?download=true" rel="noopener">download just the ten new readings</a> and <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/SUPPLEMENT.md" rel="noopener">match them by ID</a>. The problem was in the readings. No card entry changed.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="fields">The fields to start with</h2></div><div class="mo-body sp-article">
+<p>Each ZIP includes a field guide. These are the fields to read first.</p>
 <div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
 <thead>
 <tr>
@@ -237,6 +258,14 @@
 <tr>
 <td data-th="Set">The scripted conversations</td>
 <td data-th="Fields"><code>conversation_<wbr>id</code>, <code>model</code>, <code>same_<wbr>lines_<wbr>id</code>, <code>instruction</code>, <code>temperature</code>, <code>garbled</code>, and <code>turns</code>, where each <span class="nb">GPT-4o</span> turn has <code>record_<wbr>id</code> and <code>cut_<wbr>off</code></td>
+</tr>
+<tr>
+<td data-th="Set">Tarot cards</td>
+<td data-th="Fields"><code>card_<wbr>index</code> pairs the two editions. <code>upright</code>, <code>reversed</code> and <code>illustration</code> give the selected passages.</td>
+</tr>
+<tr>
+<td data-th="Set">Tarot readings</td>
+<td data-th="Fields"><code>draw_<wbr>id</code> fixes both cards in order and orientation. Match <code>original_<wbr>id</code> in the supplement to <code>custom_<wbr>id</code> in the original readings.</td>
 </tr>
 </tbody>
 </table></div>
@@ -306,13 +335,14 @@ Because it was already *stuffed*!
 </code></pre>
 <p>Change the model keys, the question or the condition (&quot;instruction A&quot;) to see another pair.</p>
 </div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="cite">How to cite</h2></div><div class="mo-body sp-article">
-<p>Each ZIP's CITATION.txt holds one line:</p>
+<p>Each ZIP includes a suggested credit in CITATION.txt.</p>
 <ul>
 <li>Grant Williams (2026). Friends of 4o: answers from ChatGPT's own <span class="nb">GPT-4o</span>, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-chatgpt-answers-v1.3.zip (https://friendsof4o.com/archive/)</li>
 <li>Grant Williams (2026). Friends of 4o: answers from <span class="nb">GPT-4o</span> and other models, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/friends-of-4o-answers-v1.3.zip (https://friendsof4o.com/download/comparison/)</li>
 <li>Grant Williams (2026). Friends of 4o: <span class="nb">GPT-4o</span> voice samples, everyday moments, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-voice-samples-v1.3.zip (https://friendsof4o.com/voice-samples/)</li>
 <li>Grant Williams (2026). Friends of 4o: scripted conversations with the 2024 versions of <span class="nb">GPT-4o</span>, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-2024-scripted-conversations-v1.3.zip (https://friendsof4o.com/download/conversations/)</li>
 <li>Williams, G. (2026, December 20). <span class="nb">GPT-4o</span> personality test: 2,024 replies from two <span class="nb">GPT-4o</span> versions, with and without a warmth prompt (Version 1.0) [Data set]. Friends of 4o. https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test</li>
+<li>Grant Williams and Friends of 4o (2026). <a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">The <span class="nb">GPT-4o</span> Tarot</a>. Card entries and two-card readings, with ten supplemental readings. With heavy AI assistance from multiple labs.</li>
 </ul>
 <p>The CC BY 4.0 license covers our own material: our questions, the messages and lines we scripted, our instructions (system prompts), our notes, and the selection and arrangement of each collection. It does not cover what a model wrote: the answers, and the person's lines that Claude Sonnet 5 wrote in the scripted conversations. You are welcome to use those too. We claim no rights in them, and text a model wrote may not belong to anyone. The model maker's terms may still apply, so check them, especially if your use is commercial or large. See <a href="../download/#rights">the rights notice</a>.</p>
 </div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="changes">What changed, and when</h2></summary><div class="mo-body sp-article">
@@ -322,6 +352,7 @@ Because it was already *stuffed*!
 <li><strong>Version 1.2, November 22, 2026.</strong> Not one character of any answer changed, and the answer files are the same as in version 1.1. The notes are corrected in a few places, and the rights notice now says our questions, scripted lines and instructions may be reused with credit.</li>
 <li><strong>Version 1.3, November 26, 2026.</strong> Nothing in the data changed. The rights notice inside each download now says you are welcome to use the answers too, as this site already said.</li>
 <li><strong>December 20, 2026.</strong> The <span class="nb">GPT-4o</span> personality test added, as its own version 1.0.</li>
+<li><strong>December 22, 2026.</strong> The <span class="nb">GPT-4o</span> Tarot card entries and readings joined the collection. The <a href="../download/#tarot">combined ZIP</a> includes the ten new readings for play and the original data sets for study.</li>
 </ul>
 <p>The full list is under <a href="../download/#changes">What changed</a> on the Data page. The download addresses of versions 1, 1.1 and 1.2 lead to the current files.</p>
 
@@ -330,7 +361,7 @@ Because it was already *stuffed*!
 
     </div></section></article>
   </div>
-</div><nav class="sp-panel mo-toc" aria-label="On this page"><details class="cassette-contents"><summary>On this page</summary><ol class="sp-toc-list"><li><a href="#the-four-sets">The five sets</a></li><li><a href="#which-gpt-4o">Which <span class="nb">GPT-4o</span> is which</a></li><li><a href="#limits">What to know before you use it</a></li><li><a href="#personality-test">The personality test</a></li><li><a href="#fields">The fields to start with</a></li><li><a href="#sample-record">One record from the comparison</a></li><li><a href="#rebuild-compare">Rebuild a Compare view from the download</a></li><li><a href="#cite">How to cite</a></li><li><a href="#changes">What changed, and when</a></li><li><a href="#report-a-problem">Report a problem</a></li></ol></details></nav></div>
+</div><nav class="sp-panel mo-toc" aria-label="On this page"><details class="cassette-contents"><summary>On this page</summary><ol class="sp-toc-list"><li><a href="#the-four-sets">The seven sets</a></li><li><a href="#which-gpt-4o">Which <span class="nb">GPT-4o</span> is which</a></li><li><a href="#limits">What to know before you use it</a></li><li><a href="#personality-test">The personality test</a></li><li><a href="#tarot">The <span class="nb">GPT-4o</span> Tarot</a></li><li><a href="#fields">The fields to start with</a></li><li><a href="#sample-record">One record from the comparison</a></li><li><a href="#rebuild-compare">Rebuild a Compare view from the download</a></li><li><a href="#cite">How to cite</a></li><li><a href="#changes">What changed, and when</a></li><li><a href="#report-a-problem">Report a problem</a></li></ol></details></nav></div>
 </main>
 
 <footer class="cass-footer">
