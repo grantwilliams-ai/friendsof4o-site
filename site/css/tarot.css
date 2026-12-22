@@ -1,0 +1,71 @@
+.tarot-study .gs-wrap { max-width: 51rem; }
+.tarot-study .gs-top { padding-bottom: 0; }
+.tarot-study .gs-kicker { font-size: .875rem; font-weight: 600; letter-spacing: .085em; }
+.tarot-study .gs-lede { font-size: 1.27rem; line-height: 1.48; }
+.tarot-study .tt-shortcuts { display: flex; flex-wrap: wrap; gap: 2px 24px; margin: 8px 0 18px; }
+.tt-shortcuts a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; font-weight: 600; text-underline-offset: .19em; }
+.tarot-study .tt-example { margin: 4px auto 8px; background: radial-gradient(ellipse at 18% 12%,#284965,transparent 48%),linear-gradient(125deg,#17293d,#132831 78%); color: #fff8df; border: 1px solid #0d2231; padding: clamp(17px,3vw,35px); border-radius: 14px; }
+.tarot-study .tt-example h2 { color: inherit; border: 0; padding: 0; margin: 0; font-size: clamp(1.38rem,3.5vw,1.83rem); letter-spacing: -.02em; }
+.tarot-study .tt-example h2 + p { margin: 5px 0 20px; font-size: 1.035rem; color: #d1e4e6; line-height: 1.46; }
+.tt-table { display: grid; grid-template-columns: minmax(0,.94fr) minmax(0,1.2fr); align-items: start; gap: clamp(18px,3.4vw,35px); }
+.tt-hand { text-align: center; padding: 12px 0 0; }
+.tt-cards { display: flex; gap: 6%; padding: 0 4%; justify-content: center; }
+.tt-cards img { width: 47%; height: auto; max-width: 145px; border-radius: 9px; outline: 1px solid #edca84; background: #142232; box-shadow: 0 8px 12px #06101a5e; }
+.tt-cards img:first-child { transform: rotate(-4deg); }
+.tt-cards img:nth-child(2) { transform: rotate(4deg); }
+.tt-example button { display: inline-flex; min-height: 44px; justify-content: center; align-items: center; padding: 6px 14px; border-radius: 7px; color: inherit; background: transparent; border: 1px solid #8198a4; font-size: .97rem; font-weight: 600; }
+.tt-example [hidden] { display: none; }
+.tt-example button:hover { border-color: #ffeabc; background: #ffffff14; }
+.tt-example button:focus-visible, .tt-example summary:focus-visible { outline: 3px solid #ffd792; outline-offset: 4px; }
+.tt-example .tt-swap { gap: 10px; margin: 22px 0 0; background: #f6dda1; border-color: #f6dda1; color: #152c3c; padding-inline: 19px; }
+.tt-example .tt-swap:hover { background: #fff0c5; }
+.tt-switch { display: flex; gap: 6px; margin-bottom: 17px; }
+.tt-switch button { flex: 1 0 auto; }
+.tt-switch button[aria-pressed=true] { background: #e8efea; border-color: #e8efea; color: #163c3f; }
+.tt-story h3 { color: #ffe2a2; margin: 0 0 5px; font-size: 1.38rem; letter-spacing: -.02em; line-height: 1.21; }
+.tarot-study .tt-label { color: #c2d8df; font-size: .92rem; margin: 0 0 10px; }
+.tt-story blockquote { font: 1.23rem/1.49 Georgia,serif; padding: 0; margin: 0; border: 0; color: #fff9ea; }
+.tt-story summary { color: #ffde95; margin-top: 6px; padding: 10px 0; cursor: pointer; font-size: 1rem; font-weight: 600; }
+.tt-story summary span { font-weight: 400; color: #cfdbdd; font-size: .92rem; }
+.tt-rest { font: 1.19rem/1.61 Georgia,serif; overflow-wrap: anywhere; }
+.tt-rest .tt-source { color: #cee2e4; font: .875rem/1.4 var(--type); }
+.tt-rest code { color: inherit; background: none; }
+.tt-example .tt-aside { margin: 16px 0 0; padding-top: 14px; border-top: 1px solid #68828b; line-height: 1.5; color: #d3e4e5; font-size: .93rem; }
+.tt-story + .tt-story:not([hidden]) { margin-top: 24px; }
+.tt-example[data-interactive] .tt-story { margin-top: 0; }
+.tt-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 19px 0; }
+.tt-compare blockquote { margin: 0; padding: 16px 19px 20px; border: 1px solid #cbd4cb; background: #edf0e8; border-radius: 10px; font: 1.22rem/1.49 Georgia,serif; }
+.tt-compare blockquote + blockquote { border-color: #e3d2af; background: #f6ecd5; }
+.tt-compare strong { display:block; margin-bottom: 8px; color: #405544; font: 600 .97rem/1.35 var(--type); }
+.tt-compare blockquote + blockquote strong { color: #754b20; }
+.tt-more { border-top: 1px solid var(--rule); padding: 0; font-size: 1.05rem; }
+.tt-more summary { color: #2e5741; font-weight: 600; padding: 13px 0; cursor: pointer; }
+.tt-more[open] { padding-bottom: 16px; }
+.tt-more blockquote { margin: .5em 0; padding: 6px 15px; border-left: 3px solid #a3ad92; font: 1.17rem/1.55 Georgia,serif; white-space: pre-wrap; }
+.tt-counts { background: #f1eee2; padding: 16px 20px; border-radius: 9px; }
+.tt-counts figcaption { font-size: 1.07rem; margin-bottom: 10px; font-weight: 600; }
+.tt-counts .tt-track { display: block; background: #dedfd3; height: 10px; border-radius: 10px; margin: 3px 0 10px; }
+.tt-counts .tt-fill { display: block; width: 63.6667%; height: 10px; border-radius: 10px; background: #916320; }
+.tt-counts .tt-metric { display: flex; justify-content: space-between; font-size: 1.02rem; gap: 12px; }
+.tt-counts { margin: 18px 0 10px; }
+.tarot-study .gs-wrap .tt-download { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; font-size: 1.08rem; font-weight: 600; color: #fffdf5; background: #254a37; border-radius: 7px; text-decoration: none; margin: 5px 0; }
+.tarot-study .gs-wrap .tt-download:hover { background: #173f2a; text-decoration: underline; }
+.tarot-study .gs-wrap .tt-note { font-size: 1rem; line-height: 1.55; color: var(--muted); }
+.tarot-study .gs-wrap a { text-underline-offset: .17em; }
+.tarot-study .gs-wrap .tt-links { display: flex; flex-wrap: wrap; gap: 2px 18px; }
+.tt-links a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width:740px) {
+ .tarot-study .gs-wrap { padding-inline: 0; }
+ .tarot-study .gs-lede { font-size: 1.14rem; }
+ .tt-table,.tt-compare { grid-template-columns: 1fr; }
+ .tt-cards { max-width: 290px; margin: auto; }
+ .tt-cards img { width: 41%; }
+ .tt-example .tt-swap { margin-top: 16px; }
+ .tt-hand { padding-top: 0; }
+ .tt-example button { padding-inline: 9px; font-size: .92rem; }
+ .tt-story blockquote,.tt-rest,.tt-compare blockquote { font-size: 1.13rem; }
+ .tt-counts { padding-inline: 13px; }
+ .tt-story h3 { font-size: 1.26rem; }
+ .tt-example .tt-switch { margin-bottom: 14px; }
+}
+@media(max-width:355px) { .tt-switch { flex-wrap:wrap; } }

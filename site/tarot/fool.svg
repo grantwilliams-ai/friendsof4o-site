@@ -1,0 +1,47 @@
+<svg viewBox="0 0 200 304" role="img" aria-label="The Fool" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+    <linearGradient id="sky-fool" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ed9b69"/><stop offset="1" stop-color="#ffeab0"/></linearGradient>
+    <clipPath id="field-fool"><rect x="10" y="10" width="180" height="244" rx="3"/></clipPath>
+    </defs>
+    <rect width="200" height="304" fill="#152c39" rx="11"/>
+    <rect x="5" y="5" width="190" height="294" fill="none" stroke="#cbab70" rx="7"/>
+    <g clip-path="url(#field-fool)">
+    <rect width="200" height="255" fill="url(#sky-fool)"/><g stroke="#fff1b5" stroke-width=".85"><path d="M172.00 98.00L316.00 98.00"/><path d="M171.80 101.58L314.89 117.71"/><path d="M171.20 105.12L311.59 137.16"/><path d="M170.20 108.57L306.12 156.13"/><path d="M168.83 111.88L298.57 174.36"/><path d="M167.10 115.03L289.02 191.64"/><path d="M165.02 117.95L277.60 207.73"/><path d="M162.63 120.63L264.45 222.45"/><path d="M159.95 123.02L249.73 235.60"/><path d="M157.03 125.10L233.64 247.02"/><path d="M153.88 126.83L216.36 256.57"/><path d="M150.57 128.20L198.13 264.12"/><path d="M147.12 129.20L179.16 269.59"/><path d="M143.58 129.80L159.71 272.89"/><path d="M140.00 130.00L140.00 274.00"/><path d="M136.42 129.80L120.29 272.89"/><path d="M132.88 129.20L100.84 269.59"/><path d="M129.43 128.20L81.87 264.12"/><path d="M126.12 126.83L63.64 256.57"/><path d="M122.97 125.10L46.36 247.02"/><path d="M120.05 123.02L30.27 235.60"/><path d="M117.37 120.63L15.55 222.45"/><path d="M114.98 117.95L2.40 207.73"/><path d="M112.90 115.03L-9.02 191.64"/><path d="M111.17 111.88L-18.57 174.36"/><path d="M109.80 108.57L-26.12 156.13"/><path d="M108.80 105.12L-31.59 137.16"/><path d="M108.20 101.58L-34.89 117.71"/><path d="M108.00 98.00L-36.00 98.00"/><path d="M108.20 94.42L-34.89 78.29"/><path d="M108.80 90.88L-31.59 58.84"/><path d="M109.80 87.43L-26.12 39.87"/><path d="M111.17 84.12L-18.57 21.64"/><path d="M112.90 80.97L-9.02 4.36"/><path d="M114.98 78.05L2.40 -11.73"/><path d="M117.37 75.37L15.55 -26.45"/><path d="M120.05 72.98L30.27 -39.60"/><path d="M122.97 70.90L46.36 -51.02"/><path d="M126.12 69.17L63.64 -60.57"/><path d="M129.43 67.80L81.87 -68.12"/><path d="M132.88 66.80L100.84 -73.59"/><path d="M136.42 66.20L120.29 -76.89"/><path d="M140.00 66.00L140.00 -78.00"/><path d="M143.58 66.20L159.71 -76.89"/><path d="M147.12 66.80L179.16 -73.59"/><path d="M150.57 67.80L198.13 -68.12"/><path d="M153.88 69.17L216.36 -60.57"/><path d="M157.03 70.90L233.64 -51.02"/><path d="M159.95 72.98L249.73 -39.60"/><path d="M162.63 75.37L264.45 -26.45"/><path d="M165.02 78.05L277.60 -11.73"/><path d="M167.10 80.97L289.02 4.36"/><path d="M168.83 84.12L298.57 21.64"/><path d="M170.20 87.43L306.12 39.87"/><path d="M171.20 90.88L311.59 58.84"/><path d="M171.80 94.42L314.89 78.29"/></g>
+        <circle cx="140" cy="98" r="29" fill="#fff3ba" stroke="#ffdf97" stroke-width="2"/>
+        <circle cx="140" cy="98" r="34" fill="none" stroke="#ffedac"/>
+        <path fill="#fff0b6" d="M5 82Q14 69 24 74Q41 50 56 80L76 84H0M117 137Q133 121 145 129Q159 113 172 124Q180 111 196 116V137Z"/>
+        <path fill="#ab8582" d="M0 135L21 119L53 155L78 135L90 142L117 156L156 137L172 140L200 128V233H0"/>
+        <path fill="#546e7b" d="M0 156L32 141L65 168L85 157L127 185L165 150L199 166V255H0"/>
+        <path fill="#345361" d="M0 151L43 176L81 170L124 193L162 183L201 166V255H0"/>
+        <path fill="#ffd294" d="M177 185L152 191L179 198L168 209L210 213V206L177 206L188 198L160 191Z"/>
+        <path fill="#152e39" d="M1 184L38 181L52 190L82 193L105 201L140 201L151 207L128 216L132 226L120 243L101 246L93 270H0Z"/>
+        <path fill="#ae6646" d="M19 191L58 192L91 203L139 203L108 211L106 225L92 240L96 211L35 196Z"/>
+        <path fill="#bc8052" d="M124 215L112 219L105 238L117 230Z"/>
+        <g fill="#192f3c" stroke="#192f3c" stroke-linejoin="round">
+        <path d="M87 146L96 147L78 190L81 194L73 194L69 191Z"/>
+        <path d="M94 146L109 146L116 184L126 192L113 191L103 169Z"/>
+        <path d="M75 90Q61 90 62 112L66 121L78 112Z" fill="#a45b3c"/>
+        <path d="M43 76L115 105" fill="none" stroke-width="3"/>
+        <path d="M91 87L90 98L99 102L100 91L107 87L106 81L110 80L104 75L102 67L89 66L82 74Z" fill="#643c32"/>
+        <path d="M100 68Q101 58 90 62Q77 58 79 70Q64 75 77 79Q73 88 85 85L91 91L92 79Q88 73 94 73Z"/>
+        <path d="M79 69Q70 60 58 65Q69 73 79 73" fill="#9e412e"/>
+        <path d="M88 94Q83 93 78 108L81 124L63 149L75 153L84 149L102 158L120 147L105 120L105 101L99 98Z" fill="#ba5037" stroke-width="1.4"/>
+        <path d="M84 99L91 97L88 116L78 112Z M76 136L88 139L83 150L70 146Z M99 132L111 127L116 141L105 145Z" fill="#e6ab52" stroke-width=".8"/>
+        <path d="M91 115L103 115L105 130L89 126Z M90 138L100 142L99 151L89 148Z" fill="#466976" stroke-width=".8"/>
+        <path d="M96 100L114 103L132 94L137 101L114 115L96 111" fill="#c95836"/>
+        <path d="M132 94L149 87L151 81L153 88L163 83L160 89L150 92L136 99Z" fill="#643c32" stroke-width=".8"/>
+        <path d="M91 97Q97 119 77 139" fill="none" stroke="#ffdc82" stroke-width="1.4"/>
+        <path d="M89 123l1 4 4 1-4 2-1 4-1-4-4-2 4-1Z" fill="#ffdf79" stroke="none"/>
+        <path d="M86 94Q74 105 53 96L19 103L42 91L17 87Q37 79 63 90L87 89Z" fill="#a63f31" stroke-width=".6"/>
+        </g>
+        <path fill="#c15c37" stroke="#1b3340" stroke-width="1.4" d="M38 179Q11 182 24 155Q25 169 41 168L48 159L50 149L55 157L61 151L61 158L69 157L62 164L54 169L61 173L58 178L56 174L52 174L50 186L46 185L46 177L40 178L36 185L32 184Z"/>
+        <path fill="#ffe5ae" d="M24 158Q23 168 28 170L30 165Z M52 164L64 159L53 170Z"/>
+        <circle cx="57" cy="160" r="1.3" fill="#132938"/>
+        <path stroke="#f4c86c" stroke-width="1" d="M17 203l8-13M30 204l-3-8M61 201l-3-10M60 202l7-7"/>
+        <g fill="#ffda91"><circle cx="25" cy="190" r="2"/><circle cx="58" cy="191" r="2"/><circle cx="66" cy="195" r="2"/></g></g>
+    <rect x="10" y="10" width="180" height="244" rx="3" fill="none" stroke="#eecf91"/>
+    <circle r="15" cx="100" cy="26" stroke="#efcf8c" fill="#162e3c"/>
+    <text x="100" y="30" text-anchor="middle" fill="#ffda90" font-size="11" font-family="serif">0</text>
+    <text x="100" y="281" text-anchor="middle" fill="#fff0c8" font-family="serif" font-size="16" letter-spacing="1.6">THE FOOL</text>
+    <path fill="#a8844e" d="M21 271l3 5-3 5-3-5Z M179 271l3 5-3 5-3-5Z"/>
+    </svg>
