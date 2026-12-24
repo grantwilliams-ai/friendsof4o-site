@@ -115,12 +115,13 @@ button, summary { cursor: pointer; }
 @media (max-width: 900px) {
   :root { --tap: 48px; }
   .cassette-width { width: calc(100% - 36px); }
-  .cass-bar { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 0 .4rem; min-height: 0; padding-block: 4px 0; }
+  .cass-bar { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0 .4rem; min-height: 0; padding-block: 4px 0; }
   .cass-brand { font-size: 20px; }
   .cass-mark { width: 31px; height: 31px; }
   .cass-bar > .cass-brand { grid-column: 1 / -1; max-width: 48%; white-space: normal; }
-  .cass-primary, .cass-utility { gap: .4rem; }
-  .cass-primary { grid-column: 1; }
+  .cass-primary { grid-column: 1; gap: .25rem; max-width: 17rem; }
+  .cass-primary > a { flex: 1 0 auto; }        /* the room left on the row is shared between the words */
+  .cass-utility { gap: .7rem; }
   .cass-utility { grid-column: 2; justify-content: end; }
   .cass-future { position: absolute; top: 4px; right: 0; max-width: 52%; padding: 0; border: 0; }
   .cass-future .cass-pop { top: calc(100% + var(--tap)); left: auto; right: 0; }
@@ -130,7 +131,8 @@ button, summary { cursor: pointer; }
   .cass-foot nav { justify-content: flex-start; }
 }
 @media (max-width: 380px) {
-  .cass-bar, .cass-primary, .cass-utility { column-gap: .25rem; }
+  .cass-bar, .cass-primary { column-gap: .25rem; }
+  .cass-utility { column-gap: .45rem; }
   .cass-crumb { column-gap: .35rem; }
   .cass-crumb > * { letter-spacing: .04em; }
   .cass-primary > a, .cass-utility > a, .cass-header summary { font-size: .9375rem; }
