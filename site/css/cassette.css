@@ -156,4 +156,6 @@ button, summary { cursor: pointer; }
   .cass-languages > div { justify-content: flex-start; }
   .cass-languages a { min-height: 40px; }
 }
-@media (max-width: 480px) { .cass-languages .cass-note-link { flex-basis: 100%; } .cass-languages > div { gap: 0 10px; } .cass-where { display: none; } }      /* the languages stay together on their own line */
+@media (max-width: 860px) { .cass-languages .cass-note-link { flex-basis: 100%; } }
+@media (max-width: 480px) { .cass-languages > div { gap: 0 10px; } .cass-where { display: none; } }      /* the languages stay together on their own line */
+@media (max-width: 385px) { .cass-languages > div { gap: 0 7px; } .cass-languages { font-size: 14.5px; } }

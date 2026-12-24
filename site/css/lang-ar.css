@@ -1,0 +1,23 @@
+/* Arabic pages only. The fonts are the reader's own; nothing is loaded from outside. The turned stylesheets are made by sitebuild/rtl.py. */
+:root:lang(ar) { --type: "IBM Plex Sans", "SF Arabic", "Segoe UI", "Noto Sans Arabic", "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif; }
+:root:lang(ar) body { line-height: 1.8; }
+:root:lang(ar) :lang(ar):not(.cass-brand, .cass-brand *) { letter-spacing: 0; font-style: normal; text-transform: none; }
+:root:lang(ar) :is(h1, h2, h3, h4):lang(ar) { line-height: 1.45; text-wrap: balance; }
+:root:lang(ar) h1:lang(ar) { line-height: 1.35; }
+:root:lang(ar) :is(p, li, dd, figcaption):lang(ar) { text-wrap: pretty; }
+/* words in other languages, and code, run from left to right wherever they stand */
+:root:lang(ar) [lang]:not(:lang(ar)), :root:lang(ar) :is(code, pre, kbd, .nb) { direction: ltr; unicode-bidi: isolate; }
+:root:lang(ar) :is(input[type="email"], input[type="url"]) { direction: ltr; text-align: right; }
+/* the sky of signs is a chart: time runs in it from left to right, as its captions say */
+:root:lang(ar) .glyph-study .sky-inner { direction: ltr; }
+:root:lang(ar) .glyph-study .card { direction: rtl; }
+/* drawings keep their own left and right, with the words on them where the artist put them */
+:root:lang(ar) svg :is(text, tspan) { direction: ltr; }
+/* under a question in Arabic, the words that were really sent: from left to right, set under the question */
+:root:lang(ar) .rd-q-original[lang]:not(:lang(ar)), :root:lang(ar) .q-row-original[lang]:not(:lang(ar)) { text-align: right; }
+:root:lang(ar) select:is(select, #x) { padding-block: 5px; }
+/* the opening words of the front page stay on two lines on a computer */
+@media (min-width: 861px) { :root:lang(ar) .cass-home h1#title:lang(ar), :root:lang(ar) main h1#title:has(> br):lang(ar) { font-size: clamp(3rem, 5.6vw, 4.9rem); } }
+/* two short quotations side by side: GPT-4o's own words, then the Arabic under them */
+:root:lang(ar) .tt-compare blockquote > bdi { display: block; }
+:root:lang(ar) .sp-saved { column-gap: .4em; }

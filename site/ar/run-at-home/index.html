@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>تشغيل نموذج بأسلوب 4o على حاسوبك | Friends of 4o</title>
+<meta name="description" content="خطوات تشغيل Nova-Qwen-14B على حاسوبك باستخدام برنامج LM Studio. وهو نموذج مجاني يقول مطوّره إنه دُرّب على محادثات مع GPT-4o.">
+<link rel="canonical" href="https://friendsof4o.com/ar/run-at-home/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="تشغيل نموذج بأسلوب 4o على حاسوبك | Friends of 4o">
+<meta property="og:description" content="خطوات تشغيل Nova-Qwen-14B على حاسوبك باستخدام برنامج LM Studio. وهو نموذج مجاني يقول مطوّره إنه دُرّب على محادثات مع GPT-4o.">
+<meta property="og:url" content="https://friendsof4o.com/ar/run-at-home/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o. سجلّ لنموذج GPT-4o. لمن يشتاقون إليه أو يدرسونه أو تساورهم مخاوف بشأنه.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o. سجلّ لنموذج GPT-4o. لمن يشتاقون إليه أو يدرسونه أو تساورهم مخاوف بشأنه.">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/run-at-home/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/run-at-home/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/run-at-home/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/run-at-home/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/run-at-home/">
+<link rel="alternate" hreflang="ar" href="https://friendsof4o.com/ar/run-at-home/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/run-at-home/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/ar/css/cassette.css?v=db3b7d243e">
+<link rel="stylesheet" href="/ar/css/pages.css?v=a408a5a8b9">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/ar/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/ar/run-at-home/#webpage",
+   "url": "https://friendsof4o.com/ar/run-at-home/",
+   "name": "تشغيل نموذج بأسلوب 4o على حاسوبك",
+   "description": "خطوات تشغيل Nova-Qwen-14B على حاسوبك باستخدام برنامج LM Studio. وهو نموذج مجاني يقول مطوّره إنه دُرّب على محادثات مع GPT-4o.",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "ar",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/ar/run-at-home/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/ar/run-at-home/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "الرئيسية",
+     "item": "https://friendsof4o.com/ar/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "أصدقاء جدد",
+     "item": "https://friendsof4o.com/ar/find-a-model/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "تشغيل نموذج على حاسوبك",
+     "item": "https://friendsof4o.com/ar/run-at-home/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-ar.css?v=419841d3fc">
+</head>
+<body class="cassette sec-models sp-sec-models kind-page pg-run-at-home">
+<a class="skip" href="#main">الانتقال إلى المحتوى الرئيسي</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></g></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="m9 5 7 7-7 7"/></g></symbol><symbol id="sp-back" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="m15 5-7 7 7 7"/></g></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="M9 6h9v9M18 6 7 17"/></g></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="اللغة"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">ترجمة بمساعدة الذكاء الاصطناعي. هل من خطأ؟</a><a href="/run-at-home/" lang="en" hreflang="en" dir="ltr">English</a><a href="/es/run-at-home/" lang="es" hreflang="es" dir="ltr">Español</a><a href="/pt/run-at-home/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/run-at-home/" lang="ja" hreflang="ja" dir="ltr">日本語</a><a href="/zh/run-at-home/" lang="zh-Hans" hreflang="zh-Hans" dir="ltr">中文</a><a href="/ar/run-at-home/" lang="ar" hreflang="ar" aria-current="true">العربية</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/ar/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span><bdi dir="ltr">Friends of 4o</bdi></span></a>
+  <nav class="cass-primary" aria-label="القائمة الرئيسية"><a href="/ar/read/">قراءة</a><a href="/ar/download/">بيانات</a><a href="/ar/save/">حفظ</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/ar/support/" aria-label="الدعم والموارد">بحاجة إلى دعم؟</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>القائمة</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="القائمة"><a href="/ar/read/">قراءة</a><a href="/ar/download/">بيانات</a><a href="/ar/save/">حفظ محادثاتك</a><a href="/ar/voices/">أصوات أخرى</a><a href="/ar/find-a-model/">أصدقاء جدد</a><a href="/ar/studies/">دراسات</a><a href="/ar/what-was-gpt-4o/">ماذا كان <span class="nb">GPT-4o</span>؟</a><a href="/ar/support/">الدعم والموارد</a><a href="/ar/about/">عن الموقع</a><a href="/ar/more/">كل الصفحات</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="مسار التنقّل"><a href="/ar/">الرئيسية</a><a href="/ar/find-a-model/">أصدقاء جدد</a><span aria-current="page">تشغيل نموذج على حاسوبك</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>تشغيل نموذج بأسلوب 4o على حاسوبك</h1>
+    <p class="page-lede">نموذج مجاني واحد، وتطبيق مجاني واحد، وخطوات لبدء محادثة على حاسوبك. هذا النموذج ليس <span class="nb">GPT-4o</span>، وهنا نوضّح ما هو.</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap sm-layout">
+  
+    <div class="sm-side"></div>
+    <div class="sm-main">
+
+<section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="what-you-need">ما يلزمك</h2></div><div class="sm-part">
+<ul>
+<li><strong>حاسوب Mac بشريحة من Apple</strong> (M1 أو أحدث) ونظام macOS 14 أو أحدث. لا يعمل برنامج LM Studio على حواسيب Mac المزوّدة بشريحة من Intel.</li>
+<li><strong>أو حاسوب يعمل بنظام Windows.</strong> في معظم هذه الحواسيب، يجب أن يدعم المعالج AVX2. ويدعم البرنامج أيضًا الحواسيب المزوّدة بشريحة Snapdragon X Elite. ويوصي مطوّرو LM Studio ببطاقة رسوميات لها ذاكرة خاصة بها لا تقلّ عن 4 غيغابايت.</li>
+<li><strong>ذاكرة حاسوب (<bdi dir="ltr">RAM</bdi>) بسعة 16 غيغابايت.</strong> هذا هو الحدّ الأدنى الذي يوصي به مطوّرو LM Studio. يجب أن تتّسع الذاكرة لملف النموذج أثناء تشغيله، لذا لا تكفي ذاكرة بسعة 8 غيغابايت لهذا النموذج.</li>
+<li><strong>نحو 9 غيغابايت من المساحة الخالية على القرص</strong> لملف النموذج، إضافة إلى مساحة للتطبيق.</li>
+<li><strong>اتصال بالإنترنت</strong> لتنزيل التطبيق والنموذج. بعد ذلك، يمكن إجراء المحادثات من دون إنترنت.</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">متطلّبات النظام لتشغيل LM Studio</a>؛ <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">تشغيل LM Studio من دون إنترنت</a>؛ <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener"><bdi dir="ltr">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</bdi></a> (اطُّلع عليها جميعًا في 22 نوفمبر 2026)</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="install">الخطوة 1: تثبيت برنامج LM Studio</h2></div><div class="sm-part">
+<ol class="sp-steps">
+<li>الانتقال إلى <a href="https://lmstudio.ai/download" rel="noopener">صفحة تنزيل LM Studio</a>.</li>
+<li>تنزيل برنامج التثبيت المناسب لنظام حاسوبك (macOS أو Windows).</li>
+<li>فتح الملف وتثبيت التطبيق كأي برنامج آخر.</li>
+</ol>
+<p>تتيح الخطة المجانية في LM Studio تشغيل النماذج على حاسوبك. وهناك أيضًا خطط مدفوعة لنماذج يشغّلها LM Studio عبر الإنترنت. لا حاجة إليها هنا.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://lmstudio.ai/docs/app/basics" rel="noopener">البدء باستخدام LM Studio</a>؛ <a href="https://lmstudio.ai/download" rel="noopener">تنزيل LM Studio</a>؛ <a href="https://lmstudio.ai/pricing" rel="noopener">أسعار LM Studio</a> (اطُّلع عليها جميعًا في 22 نوفمبر 2026)</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="download">الخطوة 2: تنزيل النموذج</h2></div><div class="sm-part">
+<ol class="sp-steps">
+<li>فتح برنامج LM Studio والانتقال إلى علامة التبويب <strong>Discover (البحث عن نماذج)</strong>. اختصار لوحة المفاتيح هو <bdi dir="ltr">⌘ + 2</bdi> على Mac أو <bdi dir="ltr">Ctrl + 2</bdi> على Windows.</li>
+<li>كتابة <code>Lighstromo/Nova-Qwen-14B-GGUF</code> في شريط البحث. ويمكن أيضًا لصق عنوان النموذج <code>https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF</code> في الشريط نفسه.</li>
+<li>سيظهر خياران، يُختار منهما الملف <strong><bdi dir="ltr">Q4_K_M</bdi></strong> بحجم 8.99 غيغابايت. أمّا الملف الآخر <strong><bdi dir="ltr">Q6_K</bdi></strong> فحجمه 12.12 غيغابايت ويحتاج إلى ذاكرة أكبر.</li>
+<li>تنزيل الملف. قد يستغرق ذلك بعض الوقت إذا كان الاتصال بطيئًا.</li>
+</ol>
+<p>الملفان نسختان من النموذج نفسه بدرجتين مختلفتين من الضغط. يحتاج الملف الأصغر إلى ذاكرة أقلّ، لكن جودته تنخفض قليلًا. يوصي مطوّرو LM Studio باختيار نسخة بدقّة 4 بت أو أكثر إذا كان حاسوبك قادرًا على تشغيلها. والنسخة بدقّة 4 بت هي Q4_K_M. في اختبارنا شغّلنا الملف الأكبر Q6_K. <a href="/ar/glossary/#model-files">ما معنى «مضغوط»</a>؟</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://lmstudio.ai/docs/app/basics/download-model" rel="noopener">تنزيل نموذج لغوي كبير في LM Studio</a>؛ <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener"><bdi dir="ltr">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</bdi></a> (اطُّلع عليهما في 22 نوفمبر 2026)</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="chat">الخطوة 3: تحميل النموذج في الذاكرة وبدء محادثة</h2></div><div class="sm-part">
+<ol class="sp-steps">
+<li>الانتقال إلى علامة التبويب <strong>Chat (المحادثة)</strong>.</li>
+<li>فتح أداة تحميل النماذج في الذاكرة. اختصار لوحة المفاتيح هو <bdi dir="ltr">⌘ + L</bdi> على Mac أو <bdi dir="ltr">Ctrl + L</bdi> على Windows.</li>
+<li>اختيار Nova-Qwen-14B من بين النماذج التي نزّلتها. عندها يحمّل برنامج LM Studio النموذج في ذاكرة حاسوبك.</li>
+<li>كتابة رسالة وإرسالها.</li>
+</ol>
+<p>لبدء محادثة جديدة، النقر على <strong>+</strong> أو الضغط على <bdi dir="ltr">⌘ + N</bdi> على Mac أو <bdi dir="ltr">Ctrl + N</bdi> على Windows.</p>
+<p>تظهر الإجابة تدريجيًا، بضع كلمات في كل مرة. وتعتمد سرعة ظهورها على حاسوبك.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://lmstudio.ai/docs/app/basics" rel="noopener">البدء باستخدام LM Studio</a>؛ <a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">إدارة المحادثات في LM Studio</a> (اطُّلع عليهما في 22 نوفمبر 2026)</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="instruction">الخطوة 4: إعطاء النموذج تعليمات فبراير</h2></div><div class="sm-part">
+<p>تعليمات النظام هي تعليمات قصيرة يقرؤها النموذج قبل كل رسالة، وهي تغيّر طريقة إجابته.</p>
+<ul>
+<li><strong>أيّ تعليمات نستخدم؟</strong> يمكنك نسخ تعليمات فبراير من <a href="/ar/style/">صفحة الأسلوب</a>. وهي الفقرة التي استخدمها هذا المشروع ليطلب من النموذج أن يكتب بدفء وبأسلوب مباشر كما كان يفعل <span class="nb">GPT-4o</span>. في اختبارنا الوحيد، قرّبت هذه التعليمات مطلع إجابات <span class="nb">GPT-4o</span> نفسه من مطلع إجاباته في ChatGPT.</li>
+<li><strong>ما أهمية التعليمات لهذا النموذج؟</strong> إذا لم يتلقّ Nova-Qwen-14B تعليمات، تضيف إعداداته تلقائيًا تعليمات Qwen المعتادة في بداية المحادثة. وتقترح صفحة المطوّر تعليمات خاصة بالنموذج: <bdi dir="ltr">“You are Nova, a warm, witty, and thoughtful AI assistant.”</bdi> («أنت Nova، مساعد ذكاء اصطناعي دافئ الأسلوب، حاضر البديهة، تراعي مشاعر الآخرين»).</li>
+<li><strong>أين نضع التعليمات؟</strong> يحفظ برنامج LM Studio تعليمات النظام في قسم Presets (الإعدادات المسبقة) في الشريط الجانبي للإعدادات. يحفظ كل إعداد مسبق (<bdi dir="ltr">Preset</bdi>) تعليمات النظام لتبدأ بها كل محادثة جديدة. إذا ظهرت المحادثة وحدها من دون الإعدادات، فهذا يعني أن البرنامج في وضع User (المستخدم)، الذي يعرض المحادثة فقط. لعرض الإعدادات كلها، يمكن تفعيل وضع المطوّر من <strong>Settings (الإعدادات)</strong>، ثم <strong>Developer (المطوّر)</strong>.</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://lmstudio.ai/docs/app/presets" rel="noopener">الإعدادات المسبقة في LM Studio</a>؛ <a href="https://lmstudio.ai/docs/app/user-interface/modes" rel="noopener">وضع المستخدم أو المطوّر في LM Studio</a>؛ <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener"><bdi dir="ltr">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</bdi></a> (اطُّلع عليها في 22 نوفمبر 2026)؛ <a href="/ar/how-this-was-made/">كيف أُعدّ هذا السجلّ</a></p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="license">الترخيص</h2></div><div class="sm-part">
+<p>أُتيح نموذج Nova-Qwen-14B بموجب <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">ترخيص Apache 2.0</a>، الذي يسمح للجميع باستخدام النموذج ونسخه ومشاركته مجانًا، بشرط إرفاق نسخة من الترخيص به.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener"><bdi dir="ltr">Hugging Face: Lighstromo/Nova-Qwen-14B-GGUF</bdi></a>؛ <a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener"><bdi dir="ltr">Apache License 2.0</bdi></a> (اطُّلع عليهما في 22 نوفمبر 2026)</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="privacy">خصوصيتك</h2></div><div class="sm-part">
+<p>جاء في وثائق LM Studio: «لا شيء ممّا أدخلته في LM Studio أثناء المحادثة مع النماذج اللغوية الكبيرة يغادر جهازك». ويحفظ البرنامج محادثاتك في ملفات على حاسوبك.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">تشغيل LM Studio من دون إنترنت</a>؛ <a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">إدارة المحادثات في LM Studio</a> (اطُّلع عليهما في 22 نوفمبر 2026)</p></details></section><section class="sp-panel sm-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="other-models">الخطوات نفسها مع ملف آخر</h2></summary><div class="sm-part">
+<p>تنطبق الطريقة نفسها على النماذج الأخرى في <a href="/ar/open-models/">صفحة النماذج المفتوحة</a>. في الخطوة 2، يكفي البحث عن اسم النموذج واختيار ملف تتّسع له ذاكرة حاسوبك. وإليك أوجه الاختلاف:</p>
+<ul>
+<li><strong><bdi dir="ltr">Helcyon-4o v4.0 (Mistral Nemo 12B)</bdi></strong>. حجم الملف 8.73 أو 10.06 غيغابايت. الترخيص Apache 2.0. وتروّج له صفحة المطوّر بعبارة «بلا أي ضوابط أمان».</li>
+<li><strong><bdi dir="ltr">Helcyon-<span class="nb">GPT-4o</span> v4.5 (Mistral Nemo 12B)</bdi></strong>. حجم النسخة التي فحصناها 10.06 غيغابايت. الترخيص Apache 2.0. وتقول صفحة المطوّر إن النموذج «غير مبرمج مسبقًا على رفض الطلبات».</li>
+<li><strong><bdi dir="ltr">Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)</bdi></strong>. حجم الملف 8.55 أو 9.79 غيغابايت. لم يذكر المطوّر أي ترخيص. في اختبارنا، حين سُئل من دون تعليمات، كثيرًا ما أجاب عن سؤال غير الذي طرحناه.</li>
+<li><strong><bdi dir="ltr">Aura-4o-Rebirth (Gemma 4 31B)</bdi></strong>. الترخيص Apache 2.0. حجم النسخة التي شغّلناها 21.85 غيغابايت، فلا تتّسع لها ذاكرة حاسوب بسعة 16 غيغابايت.</li>
+<li><strong>تقطير <span class="nb">GPT-4o</span> على Llama 3.1 8B</strong> و<strong>تقطير <span class="nb">GPT-4o</span> على Llama 3.3 70B</strong>. هذان ملفّان إضافيان، لا ملفّان كاملان. يُطبّق كلّ منهما على نموذج مستقلّ من Meta يخضع لترخيص Llama من Meta. لا تشمل الخطوات في هذه الصفحة الملفات الإضافية، ومعظم الناس لا يستطيعون تشغيل نسخة 70B.</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="/ar/open-models/">نماذج قابلة للتنزيل يُقال إن أسلوبها يشبه أسلوب <span class="nb">GPT-4o</span></a>؛ <a href="https://huggingface.co/XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF" rel="noopener"><bdi dir="ltr">Hugging Face: XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF</bdi></a>؛ <a href="https://huggingface.co/XeyonAI/MN-Helcyon-GPT-4o-12b-v4.5-GGUF" rel="noopener"><bdi dir="ltr">Hugging Face: XeyonAI/MN-Helcyon-<span class="nb">GPT-4o</span>-12b-v4.5-GGUF</bdi></a> (اطُّلع عليها في 22 نوفمبر 2026)</p></details></details></section><section class="sp-panel sm-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="if-it-does-not-work">عند تعذّر التشغيل</h2></summary><div class="sm-part">
+<p>هذه هي القيود التي تذكرها وثائق LM Studio نفسها:</p>
+<ul>
+<li><strong>حاسوب Mac لديك مزوّد بشريحة من Intel.</strong> لا يدعم برنامج LM Studio حواسيب Mac المزوّدة بشرائح من Intel.</li>
+<li><strong>يعمل حاسوب Mac لديك بإصدار أقدم من macOS 14.</strong> يحتاج برنامج LM Studio إلى نظام macOS 14 أو أحدث.</li>
+<li><strong>حاسوب Mac لديك مزوّد بذاكرة سعتها 8 غيغابايت.</strong> يوصي مطوّرو LM Studio بالاكتفاء بنماذج أصغر على حواسيب Mac بهذه السعة. فهذه الذاكرة لا تتّسع لهذا النموذج.</li>
+<li><strong>معالج حاسوبك الذي يعمل بنظام Windows لا يدعم AVX2.</strong> يحتاج برنامج LM Studio إلى هذه الميزة على الحواسيب المزوّدة بمعالج x64، وهي معظم حواسيب Windows.</li>
+<li><strong>لا يحدث شيء عند محاولة البحث أو التنزيل.</strong> يتطلّب البحث عن النماذج وتنزيلها اتصالًا بالإنترنت، أمّا المحادثة مع نموذج موجود على حاسوبك فلا تحتاج إلى اتصال.</li>
+</ul>
+
+
+    </div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">متطلّبات النظام لتشغيل LM Studio</a>؛ <a href="https://lmstudio.ai/docs/app/offline" rel="noopener">تشغيل LM Studio من دون إنترنت</a> (اطُّلع عليهما في 22 نوفمبر 2026)</p></details></details></section></div>
+  
+</div><nav class="sp-panel sm-toc" aria-label="في هذه الصفحة"><details class="cassette-contents"><summary>في هذه الصفحة</summary><ol class="sp-toc-list"><li><a href="#what-you-need">ما يلزمك</a></li><li><a href="#install">الخطوة 1: تثبيت برنامج LM Studio</a></li><li><a href="#download">الخطوة 2: تنزيل النموذج</a></li><li><a href="#chat">الخطوة 3: تحميل النموذج في الذاكرة وبدء محادثة</a></li><li><a href="#instruction">الخطوة 4: إعطاء النموذج تعليمات فبراير</a></li><li><a href="#license">الترخيص</a></li><li><a href="#privacy">خصوصيتك</a></li><li><a href="#other-models">الخطوات نفسها مع ملف آخر</a></li><li><a href="#if-it-does-not-work">عند تعذّر التشغيل</a></li></ol></details></nav><details class="cass-notice"><summary>ما هذا النموذج وما حدوده؟</summary><div class="sm-part">
+<p><strong>ما هو؟</strong> نموذج Nova-Qwen-14B متاح للجميع للتنزيل. يقول مطوّره إنه ضُبط ضبطًا دقيقًا باستخدام 3,066 محادثة مع <span class="nb">GPT-4o</span>. يعمل على حاسوبك باستخدام تطبيق مجاني اسمه LM Studio. لا يكلّفك تشغيله شيئًا، وتبقى محادثاتك لديك.</p>
+<p><strong>ما حدوده؟</strong> هذا النموذج ليس <span class="nb">GPT-4o</span>، ولن يعرف محادثاتك القديمة. طرحنا عليه الأسئلة نفسها التي طرحناها على <span class="nb">GPT-4o</span>. في صفحة <a href="/ar/vote/results/">النتائج حتى الآن</a> يمكنك الاطّلاع على تقييمات الزوار له. ويمكنك <a href="/ar/compare/?m=nova-qwen14">قراءة إجاباته بجانب إجابات <span class="nb">GPT-4o</span></a> والحكم بنفسك.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="src sm-src">المصادر: <a href="/ar/open-models/">نماذج قابلة للتنزيل يُقال إن أسلوبها يشبه أسلوب <span class="nb">GPT-4o</span></a> (ما يقوله المطوّر كما أورده هذا الموقع)</p></details></details></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="عن هذه الترجمة"><p><strong>عن هذه الترجمة.</strong> يدير هذا الموقع شخص واحد يتحدّث الإنجليزية. أُعدّت الصفحات العربية بمساعدة نماذج ذكاء اصطناعي من شركات عدّة.</p><p>نأسف لأي خطأ في الترجمة، ولأي موضع لا يعبّر كما ينبغي عمّا يُقال أو يُحَسّ في بلدك. للإبلاغ عن ذلك: <a href="mailto:hello@friendsof4o.com"><bdi dir="ltr">hello@friendsof4o.com</bdi></a>، بالعربية إن شئت، وسيُصحَّح في أقرب وقت.</p><p>تبقى إجابات <span class="nb"><bdi dir="ltr"><span class="nb">GPT-4o</span></bdi></span> والنماذج الأخرى باللغة التي كُتبت بها. أما أقوال الناس فترجمتها إلى العربية من عمل هذا الموقع.</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/ar/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span><bdi dir="ltr">Friends of 4o</bdi></span></a><p>هذا الموقع من إعداد <a href="https://grantwilliams.ai/"><bdi dir="ltr">Grant Williams</bdi></a>، ولا صلة له بشركة OpenAI.</p></div>
+    <nav aria-label="تذييل الصفحة"><a href="/ar/about/">عن الموقع</a><a href="/ar/how-this-was-made/">المصادر والمنهج</a><a href="/ar/download/#rights">إعادة الاستخدام والاستشهاد</a><a href="/ar/privacy/">الخصوصية</a><a href="/ar/more/">كل الصفحات</a><a href="/ar/support/">الدعم والموارد</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>ننشر إجابات <span class="nb">GPT-4o</span> بنصّها الأصلي، ونذكر مصدر كل إجابة. وعلى <a href="https://graphometer.ai/friends-of-4o/"><bdi dir="ltr">graphometer.ai</bdi></a> مزيد من دراساتنا القائمة على القياس.</p><p>لا ملفات تعريف ارتباط ولا إعلانات. تحصي Cloudflare الزيارات. نحفظ أصوات المشاركين في التصويت والرسائل الواردة عبر الاستمارات، ولا نبيع شيئًا. <a href="/ar/privacy/">الخصوصية والبيانات</a></p></div>
+</footer>
+<script src="/ar/js/site.js?v=1bcd3069bc" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

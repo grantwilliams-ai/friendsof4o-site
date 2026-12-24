@@ -94,3 +94,15 @@ https://:version.friendsof4o-site.pages.dev/*
 
 /zh/vote/settings.json
   X-Robots-Tag: noindex
+
+/ar/archive-data/*
+  X-Robots-Tag: noindex
+
+/ar/data/*
+  X-Robots-Tag: noindex
+
+/ar/voice-data/*
+  X-Robots-Tag: noindex
+
+/ar/vote/settings.json
+  X-Robots-Tag: noindex

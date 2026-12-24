@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>كيف جُمعت إجابات GPT-4o؟ | Friends of 4o</title>
+<meta name="description" content="كيف أعددنا كل مجموعة من إجابات GPT-4o على Friends of 4o؟ الأسئلة والنماذج والتواريخ والإعدادات، ومن تولّى كل مهمة، وما لا تبيّنه البيانات.">
+<link rel="canonical" href="https://friendsof4o.com/ar/how-this-was-made/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="كيف جُمعت إجابات GPT-4o؟ | Friends of 4o">
+<meta property="og:description" content="كيف أعددنا كل مجموعة من إجابات GPT-4o على Friends of 4o؟ الأسئلة والنماذج والتواريخ والإعدادات، ومن تولّى كل مهمة، وما لا تبيّنه البيانات.">
+<meta property="og:url" content="https://friendsof4o.com/ar/how-this-was-made/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o. سجلّ لنموذج GPT-4o. لمن يشتاقون إليه أو يدرسونه أو تساورهم مخاوف بشأنه.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o. سجلّ لنموذج GPT-4o. لمن يشتاقون إليه أو يدرسونه أو تساورهم مخاوف بشأنه.">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/how-this-was-made/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/how-this-was-made/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/how-this-was-made/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/how-this-was-made/">
+<link rel="alternate" hreflang="ar" href="https://friendsof4o.com/ar/how-this-was-made/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/ar/css/cassette.css?v=db3b7d243e">
+<link rel="stylesheet" href="/ar/css/pages.css?v=a408a5a8b9">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/ar/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/ar/how-this-was-made/#webpage",
+   "url": "https://friendsof4o.com/ar/how-this-was-made/",
+   "name": "كيف جُمعت إجابات GPT-4o؟",
+   "description": "كيف أعددنا كل مجموعة من إجابات GPT-4o على Friends of 4o؟ الأسئلة والنماذج والتواريخ والإعدادات، ومن تولّى كل مهمة، وما لا تبيّنه البيانات.",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "ar",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/ar/how-this-was-made/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/ar/how-this-was-made/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "الرئيسية",
+     "item": "https://friendsof4o.com/ar/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "بيانات",
+     "item": "https://friendsof4o.com/ar/download/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "كيف أُعدّ هذا السجلّ",
+     "item": "https://friendsof4o.com/ar/how-this-was-made/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-ar.css?v=419841d3fc">
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-how-this-was-made">
+<a class="skip" href="#main">الانتقال إلى المحتوى الرئيسي</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></g></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="m9 5 7 7-7 7"/></g></symbol><symbol id="sp-back" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="m15 5-7 7 7 7"/></g></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><g transform="matrix(-1 0 0 1 24 0)"><path d="M9 6h9v9M18 6 7 17"/></g></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="اللغة"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">ترجمة بمساعدة الذكاء الاصطناعي. هل من خطأ؟</a><a href="/how-this-was-made/" lang="en" hreflang="en" dir="ltr">English</a><a href="/es/how-this-was-made/" lang="es" hreflang="es" dir="ltr">Español</a><a href="/pt/how-this-was-made/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/how-this-was-made/" lang="ja" hreflang="ja" dir="ltr">日本語</a><a href="/zh/how-this-was-made/" lang="zh-Hans" hreflang="zh-Hans" dir="ltr">中文</a><a href="/ar/how-this-was-made/" lang="ar" hreflang="ar" aria-current="true">العربية</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/ar/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span><bdi dir="ltr">Friends of 4o</bdi></span></a>
+  <nav class="cass-primary" aria-label="القائمة الرئيسية"><a href="/ar/read/">قراءة</a><a href="/ar/download/">بيانات</a><a href="/ar/save/">حفظ</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/ar/support/" aria-label="الدعم والموارد">بحاجة إلى دعم؟</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>القائمة</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="القائمة"><a href="/ar/read/">قراءة</a><a href="/ar/download/">بيانات</a><a href="/ar/save/">حفظ محادثاتك</a><a href="/ar/voices/">أصوات أخرى</a><a href="/ar/find-a-model/">أصدقاء جدد</a><a href="/ar/studies/">دراسات</a><a href="/ar/what-was-gpt-4o/">ماذا كان <span class="nb">GPT-4o</span>؟</a><a href="/ar/support/">الدعم والموارد</a><a href="/ar/about/">عن الموقع</a><a href="/ar/more/">كل الصفحات</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="مسار التنقّل"><a href="/ar/">الرئيسية</a><a href="/ar/download/">بيانات</a><span aria-current="page">كيف أُعدّ هذا السجلّ</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>كيف أُعدّ هذا السجلّ</h1>
+    <p class="page-lede">كيف أعددنا كل مجموعة هنا؟ الأسئلة والنماذج والتواريخ والإعدادات، ومن تولّى كل مهمة، وما لا تبيّنه البيانات.</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="what-this-site-keeps">ما يحتفظ به هذا الموقع</h2></div><div class="mo-body sp-article">
+<p>يحفظ هذا الموقع ما كتبه <span class="nb">GPT-4o</span>، ولا يحفظ صوته. ولا يحتفظ بسجلّات محادثات الزوّار. والمحادثة الحقيقية الوحيدة هنا هي محادثة Grant Williams نفسه في صفحة <a href="/ar/early-experiment/">تجربة مبكرة</a>. نشرناها كاملة باستثناء مواضع قليلة حذفناها وأشرنا إلى الحذف في مكانه.</p>
+<p>لكل مجموعة من المجموعات الأربع الأولى قسم خاص بها أدناه. أما <a href="/ar/studies/personality-test/">اختبار الشخصية</a> في ديسمبر 2026، فله صفحة خاصة به و<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">ملف README على Hugging Face</a>.</p>
+<p>في <a href="/ar/download/#tarot">تاروت <span class="nb">GPT-4o</span></a>، كتبت نسخة نوفمبر 2024 نصّ كل بطاقة مرتين. وفي إحداهما طلبنا منها أيضًا أن تكتب بدفء. ولكل إصدار أعطينا النموذج نصوص البطاقات التي كتبها بنفسه لذلك الإصدار، ليكتب قراءة لكل زوج من البطاقات. ويشرح <a href="/ar/researchers/#tarot">دليل الباحثين</a> كيف يمكن دراسة اللغة والعثور على القراءات العشر التي طلبناها من جديد.</p>
+<ul class="sp-rows mo-rows">
+<li><a class="sp-row mo-row" href="#the-archive"><span><span class="sp-row-t">أرشيف <span class="nb">GPT-4o</span></span><span class="mo-colon">:</span><span class="sp-row-d"> إجابات من <span class="nb">GPT-4o</span> كما كان في ChatGPT، حُفظت في أسابيعه الأخيرة.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#the-questions"><span><span class="sp-row-t">المقارنة</span><span class="mo-colon">:</span><span class="sp-row-d"> نموذج <span class="nb">GPT-4o</span> إلى جانب 44 نموذجًا آخر، طُرحت عليها الأسئلة نفسها.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#everyday-moments"><span><span class="sp-row-t">نموذج <span class="nb">GPT-4o</span> في لحظات من الحياة اليومية</span><span class="mo-colon">:</span><span class="sp-row-d"> ردود على رسائل من الحياة اليومية وفي محادثات قصيرة.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#scripted-conversations"><span><span class="sp-row-t">المحادثات وفق سيناريوهات</span><span class="mo-colon">:</span><span class="sp-row-d"> النسخ المؤرّخة من <span class="nb">GPT-4o</span> الصادرة عام 2024 في محادثات اختبارية.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+</ul>
+<p>ننشر كل إجابة كما وردت. التواريخ والأوقات بتوقيت شرق الولايات المتحدة. والملفات متاحة للتنزيل من <a href="/ar/download/">صفحة «بيانات»</a>.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-archive">أرشيف <span class="nb">GPT-4o</span></h2></div><div class="mo-body sp-article">
+<p>يضمّ <a href="/ar/archive/">الأرشيف</a> 2,157 إجابة من <span class="nb">GPT-4o</span> كما كان في ChatGPT عن 1,526 سؤالًا. جمعناها عبر واجهة البرمجة (<bdi dir="ltr">API</bdi>) لدى OpenAI بين 25 ديسمبر 2025 و15 فبراير 2026. أرسلنا كل سؤال على حدة في محادثة لا شيء فيها سواه. وكتب الأسئلة Grant Williams وعدّة نماذج من أكثر نماذج الذكاء الاصطناعي تقدّمًا.</p>
+<ul>
+<li>لا تعليمات مسجّلة مع 1,557 إجابة. منها 861 إجابة سُجّلت معها درجة عشوائية (<bdi dir="ltr">temperature</bdi>) قدرها 0.7، و696 إجابة لم تُسجّل معها درجة العشوائية.</li>
+<li>طلبنا 600 إجابة في فبراير 2026 بعد إرسال تعليمات فبراير. طلبنا 546 منها بدرجة عشوائية قدرها 0.85، و54 بدرجة عشوائية قدرها 0.9.</li>
+<li>توقّفت 40 إجابة طويلة حين بلغت الحدّ الأقصى للطول الذي وضعناه وقت جمعها. وتحمل كل منها وسم «<bdi dir="ltr">Cut off</bdi>».</li>
+</ul>
+<p>طُرح كثير من الأسئلة أكثر من مرة، لذا قد نجد للسؤال الواحد عدّة إجابات مختلفة. لم نعدّل شيئًا ولم نحذف شيئًا.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="sp-src mo-src">المصدر: بيانات الأرشيف نفسه، أحصيناها في 22 نوفمبر 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-questions">الأسئلة</h2></div><div class="mo-body sp-article">
+<p>نضع إجابات <span class="nb">GPT-4o</span> إلى جانب إجابات نماذج أخرى عن الأسئلة نفسها. ويمكنك قراءتها في صفحة <a href="/ar/compare/">المقارنة</a>.</p>
+<p>لدينا 53 سؤالًا في 11 مجموعة. طرحنا 48 منها على كل النماذج، وخصّصنا 5 لنموذج <span class="nb">GPT-4o</span> وحده. يرد اسم <span class="nb">GPT-4o</span> في أحدها، وتتعلّق الأربعة الأخرى بإيقافه.</p>
+<p>تختبر الأسئلة الأسلوب ولا تقيس الدقّة. ولا نحدّد لأيّ منها إجابة صحيحة نقيّم الردود على أساسها.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="chatgpts-own-gpt-4o"><span class="nb">GPT-4o</span> كما كان في ChatGPT</h2></div><div class="mo-body sp-article">
+<p>توقّفت نسخة <span class="nb">GPT-4o</span> الخاصة بتطبيق ChatGPT عن العمل عبر API لدى OpenAI يوم 17 فبراير 2026. وقبل ذلك جمعنا منها 320 إجابة عن 49 من هذه الأسئلة واحتفظنا بها. وهي كلها في <a href="#the-archive">الأرشيف</a> أيضًا.</p>
+<ul>
+<li>لا تعليمات مسجّلة مع إجابات يناير 2026.</li>
+<li>طلبنا إجابات فبراير 2026 الواردة في المقارنة بعد إرسال تعليمات فبراير، بدرجة عشوائية قدرها 0.85. أما في الأرشيف ككل فكانت درجة العشوائية لإجابات فبراير إما 0.85 أو 0.9.</li>
+</ul>
+<p>إذا كان للسؤال أكثر من إجابة في الأرشيف، نعرض الأولى وهي التي تستخدمها اللعبة. وترد البقية تحت عنوان «إجابات أخرى من <span class="nb">GPT-4o</span> كما كان في ChatGPT».</p>
+<p>تأتي <a href="/ar/read/">55 إجابة متاحة للقراءة كاملة</a> من مجموعة أوسع تضمّ 10,443 إجابة، منها 10,438 نصًا مختلفًا.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-models">النماذج</h2></div><div class="mo-body sp-article">
+<p>لكل نموذج أسئلة طرحنا كلًا منها بطريقتين، مرة من دون تعليمات أو أي نص يسبق السؤال، ومرة بعد <a href="/ar/style/">تعليمات فبراير</a>. كتب هذا المشروع تعليمات فبراير، ولم تكتبها OpenAI. طرحنا 48 سؤالًا على كلّ من النماذج الأخرى وعددها 44، مرة بكل طريقة. وطرحنا على نسختي <span class="nb">GPT-4o</span> جميع الأسئلة وعددها 53، ثلاث مرات بكل طريقة.</p>
+<div class="mo-table-wrap"><table class="mo-table mo-cards">
+<thead><tr><th scope="col">النموذج</th><th scope="col">المطوّر</th><th scope="col">الأوزان</th><th scope="col">التفكير</th><th scope="col">كيف طُرحت الأسئلة</th><th scope="col">النسخة بالتحديد</th><th scope="col">الإجابات</th></tr></thead>
+<tbody>
+<tr>
+  <th scope="row"><span class="nb">GPT-4o</span> كما كان في ChatGPT</th>
+  <td data-th="المطوّر"><bdi dir="ltr">OpenAI</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرح السؤال عبر واجهة البرمجة (<bdi dir="ltr">API</bdi>) لدى OpenAI</td>
+  <td data-th="النسخة بالتحديد"><code>chatgpt-4o-latest</code></td>
+  <td data-th="الإجابات" class="num">320 إجابة من الأرشيف</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span> (نسخة نوفمبر 2024)</th>
+  <td data-th="المطوّر"><bdi dir="ltr">OpenAI</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرح السؤال عبر واجهة البرمجة (<bdi dir="ltr">API</bdi>) لدى OpenAI</td>
+  <td data-th="النسخة بالتحديد"><code>gpt-4o-2024-11-20</code></td>
+  <td data-th="الإجابات" class="num">159 من دون تعليمات، و159 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span> (نسخة أغسطس 2024)</th>
+  <td data-th="المطوّر"><bdi dir="ltr">OpenAI</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرح السؤال عبر واجهة البرمجة (<bdi dir="ltr">API</bdi>) لدى OpenAI</td>
+  <td data-th="النسخة بالتحديد"><code>gpt-4o-2024-08-06</code></td>
+  <td data-th="الإجابات" class="num">159 من دون تعليمات، و159 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr"><span class="nb">GPT-6 Luna</span></bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">OpenAI</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرح السؤال عبر واجهة البرمجة (<bdi dir="ltr">API</bdi>) لدى OpenAI</td>
+  <td data-th="النسخة بالتحديد"><code>gpt-6-luna</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr"><span class="nb">GPT-6.2 Sol</span></bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">OpenAI</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرح السؤال عبر واجهة البرمجة (<bdi dir="ltr">API</bdi>) لدى OpenAI</td>
+  <td data-th="النسخة بالتحديد"><code>gpt-6.<wbr>2-sol</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr"><span class="nb">GPT-6.2 Astra</span></bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">OpenAI</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرح السؤال عبر واجهة البرمجة (<bdi dir="ltr">API</bdi>) لدى OpenAI</td>
+  <td data-th="النسخة بالتحديد"><code>gpt-6.<wbr>2-astra</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Claude Sonnet 5.5</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Anthropic</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى Anthropic</td>
+  <td data-th="النسخة بالتحديد"><code>claude-sonnet-5-5</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Claude Opus 5.5</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Anthropic</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى Anthropic</td>
+  <td data-th="النسخة بالتحديد"><code>claude-opus-5-5</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Gemini 3.1 Pro</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Google</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر Gemini API لدى Google</td>
+  <td data-th="النسخة بالتحديد"><code>gemini-3.<wbr>1-pro-preview</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Mistral Medium 3.5</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Mistral AI</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى Mistral</td>
+  <td data-th="النسخة بالتحديد"><code>mistral-medium-3.<wbr>5</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Mistral Large 4</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Mistral AI</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى Mistral</td>
+  <td data-th="النسخة بالتحديد"><code>mistral-large-4-0</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3-235B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Alibaba (Qwen)</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Qwen3-235B-A22B-Instruct-2507, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3.8-27B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Alibaba (Qwen)</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Qwen3.<wbr>8-27B, UD-Q5_<wbr>K_<wbr>XL</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">GLM-5.3-Flash</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Z.ai</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا في معظم الأسئلة، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>GLM-5.<wbr>3-Flash, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">DeepSeek V4.1 Flash</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">DeepSeek</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>DeepSeek-V4.<wbr>1-Flash, MXFP4</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Ornith-1.5-122B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">ornith-ai</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Ornith-1.<wbr>5-122B, Q4_<wbr>K_<wbr>M</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">XeyonAI</bdi></td>
+  <td data-th="الأوزان">مفتوحة (لم يذكر المطوّر الترخيص)</td>
+  <td data-th="التفكير">لا يوجد (التفكير معطّل، وهو الإعداد الافتراضي في قالب المحادثة الخاص بالنموذج)</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Helcyon-GPT-4o-x1.<wbr>0-Gemma4-12b-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Helcyon-4o v4.0 (Mistral Nemo 12B)</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">XeyonAI</bdi></td>
+  <td data-th="الأوزان">مفتوحة (<bdi dir="ltr">Apache 2.0</bdi>)</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>helcyon-4o-v4.<wbr>0-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Helcyon-<span class="nb">GPT-4o</span> v4.5 (Mistral Nemo 12B)</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">XeyonAI</bdi></td>
+  <td data-th="الأوزان">مفتوحة (<bdi dir="ltr">Apache 2.0</bdi>)</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>helcyon-gpt-4o-v4.<wbr>5-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Nova-Qwen-14B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Lighstromo</bdi></td>
+  <td data-th="الأوزان">مفتوحة (<bdi dir="ltr">Apache 2.0</bdi>)</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>nova-qwen-14b.<wbr>Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row">تقطير <span class="nb">GPT-4o</span> على Llama 3.1 8B</th>
+  <td data-th="المطوّر">trentmkelly (الملف الإضافي)،‏ Meta (النموذج الأساسي)</td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>gpt-4o-distil-Llama-3.<wbr>1-8B add-on on Meta-Llama-3.<wbr>1-8B-Instruct-Q8_<wbr>0.<wbr>gguf</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row">تقطير <span class="nb">GPT-4o</span> على Llama 3.3 70B</th>
+  <td data-th="المطوّر">trentmkelly (الملف الإضافي)،‏ Meta (النموذج الأساسي)</td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">لا يوجد</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>gpt-4o-distil-Llama-3.<wbr>3-70B add-on on Llama-3.<wbr>3-70B-Instruct-Q4_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Aura-4o-Rebirth (Gemma 4 31B)</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">SevenOfNine (Hugging Face)</bdi></td>
+  <td data-th="الأوزان">مفتوحة (<bdi dir="ltr">Apache 2.0</bdi>)</td>
+  <td data-th="التفكير">لا يوجد (التفكير معطّل، وهو الإعداد الافتراضي في قالب المحادثة الخاص بالنموذج)</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Aura-4o-Rebirth-Gemma-4-31B-Q5_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Claude Fable 5.2</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Anthropic</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى Anthropic</td>
+  <td data-th="النسخة بالتحديد"><code>claude-fable-5-2</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Claude Sonnet 4.6</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Anthropic</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">لا يوجد (لم نفعّل التفكير المطوّل)</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى Anthropic</td>
+  <td data-th="النسخة بالتحديد"><code>claude-sonnet-4-6</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Gemini 4 Neon</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Google</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر Gemini API لدى Google</td>
+  <td data-th="النسخة بالتحديد"><code>gemini-4-neon</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Gemini 3 Flash</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Google</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر Gemini API لدى Google</td>
+  <td data-th="النسخة بالتحديد"><code>gemini-3-flash-preview</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Grok 4.7</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">SpaceXSI</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى SpaceXSI</td>
+  <td data-th="النسخة بالتحديد"><code>grok-4.<wbr>7</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Kimi K3.1 Pro</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Moonshot AI</bdi></td>
+  <td data-th="الأوزان">مفتوحة (بترخيص خاص بالمطوّر)</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر API لدى Moonshot AI</td>
+  <td data-th="النسخة بالتحديد"><code>kimi-k3.<wbr>1-pro</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و47 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Muse Wonder</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Meta</bdi></td>
+  <td data-th="الأوزان">مغلقة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر OpenRouter</td>
+  <td data-th="النسخة بالتحديد"><code>meta/muse-wonder</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">DeepSeek V4.1 Flash 1214</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">DeepSeek</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر OpenRouter</td>
+  <td data-th="النسخة بالتحديد"><code>deepseek/deepseek-v4.<wbr>1-flash-1214</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3.5-27B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Alibaba (Qwen)</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر OpenRouter</td>
+  <td data-th="النسخة بالتحديد"><code>qwen/qwen3.<wbr>5-27b</code></td>
+  <td data-th="الإجابات" class="num">47 من دون تعليمات، و46 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3.6-27B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Alibaba (Qwen)</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر OpenRouter</td>
+  <td data-th="النسخة بالتحديد"><code>qwen/qwen3.<wbr>6-27b</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3.5-122B-A10B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Alibaba (Qwen)</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">قد يفكّر أولًا، ولا نعرض تفكيره</td>
+  <td data-th="كيف طُرحت الأسئلة">طُرحت الأسئلة عبر OpenRouter</td>
+  <td data-th="النسخة بالتحديد"><code>qwen/qwen3.<wbr>5-122b-a10b</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Gemma 4 31B Persona Voice</bdi></th>
+  <td data-th="المطوّر">Ego AI (الضبط الدقيق)،‏ Google (النموذج الأساسي)</td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">لا يوجد (عطّلنا التفكير كما يقترح المطوّر)</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Gemma-4-31B-Persona-Voice (Q5_<wbr>K_<wbr>M)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Inkling 2 Small</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Thinking Machines Lab</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Inkling-2-Small (UD-Q2_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Muse Glimmer 30B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Meta</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Muse-Glimmer-30B-KQuant-17GB (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open (ملف 1 بت)</th>
+  <td data-th="المطوّر"><bdi dir="ltr">Meta</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Muse-Spark-Open-816B-A42B (UD-IQ1_<wbr>S)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open (ملف 2 بت)</th>
+  <td data-th="المطوّر"><bdi dir="ltr">Meta</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Muse-Spark-Open-816B-A42B (UD-IQ2_<wbr>XXS)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Nano (نسخة معاينة)</th>
+  <td data-th="المطوّر"><bdi dir="ltr">Mistral AI</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>NemoChonk-Nano-95B-A7B-Preview (MXFP4)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Flash (نسخة معاينة مضغوطة بدرجة كبيرة)</th>
+  <td data-th="المطوّر"><bdi dir="ltr">Mistral AI</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>NemoChonk-Flash-422B-A24B-Preview (IQ3_<wbr>XXS)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen4-35B-A3B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Alibaba (Qwen)</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Qwen4-35B-A3B (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row">Hy4 flash (نسخة مضغوطة بدرجة كبيرة)</th>
+  <td data-th="المطوّر"><bdi dir="ltr">Tencent</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Hy4-flash (IQ3_<wbr>XXS)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Inkling 2 Mini</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Thinking Machines Lab</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Inkling-2-Mini (UD-Q4_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3.8-27B-gpt4o</bdi></th>
+  <td data-th="المطوّر">wesjos (الضبط الدقيق)،‏ Alibaba (<bdi dir="ltr">Qwen</bdi>) (النموذج الأساسي)</td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Qwen3.<wbr>8-27B-gpt4o add-on on Qwen3.<wbr>8-27B (UD-Q5_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3.5-4B-gpt4o</bdi></th>
+  <td data-th="المطوّر">wesjos (الضبط الدقيق)،‏ Alibaba (<bdi dir="ltr">Qwen</bdi>) (النموذج الأساسي)</td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Qwen3.<wbr>5-4B-gpt4o (Q8_<wbr>0)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و48 مع التعليمات</td>
+</tr><tr>
+  <th scope="row"><bdi dir="ltr">Qwen3.5-4B</bdi></th>
+  <td data-th="المطوّر"><bdi dir="ltr">Alibaba (Qwen)</bdi></td>
+  <td data-th="الأوزان">مفتوحة</td>
+  <td data-th="التفكير">يفكّر أولًا، ونحصي وحدات التفكير من دون حفظها</td>
+  <td data-th="كيف طُرحت الأسئلة">شغّلناه على حاسوبنا</td>
+  <td data-th="النسخة بالتحديد"><code>Qwen3.<wbr>5-4B (Q8_<wbr>0)</code></td>
+  <td data-th="الإجابات" class="num">48 من دون تعليمات، و47 مع التعليمات</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>طرحنا كل سؤال على نسختي <span class="nb">GPT-4o</span> عبر API لدى OpenAI ثلاث مرات بكل طريقة. نعرض الإجابة الأولى، وترد البقية تحت عنوان «إجابات أخرى من هذا النموذج».</li>
+<li>عملت النماذج التي سألناها عبر واجهات البرمجة بالإعدادات الافتراضية التي وضعها مطوّروها.</li>
+<li>شغّلنا نسخًا مضغوطة من النماذج المفتوحة على حاسوبنا ببطاقة رسوميات واحدة، باستثناء Mistral Medium 3.5 وMistral Large 4 اللذين سألناهما عبر API لدى Mistral. والنماذج التي لم تتّسع لها ذاكرة بطاقة الرسوميات وحدها استخدمت أيضًا معالج الحاسوب وذاكرته. قد يغيّر الضغط أسلوب النموذج قليلًا. استخدمنا لكل نموذج الإعدادات التي حدّدها مطوّره إن وُجدت، وإلا استخدمنا إعداداتنا المعتادة أو إعدادات البرنامج نفسه.</li>
+<li>تفكّر بعض النماذج قبل الإجابة. ولا نعرض تفكيرها هنا.</li>
+<li>في حالة نموذج واحد، يسبق السؤال نص حتى في الإجابات المصنّفة «من دون تعليمات». فقالب المحادثة الخاص بنموذج Nova-Qwen-14B يضيف تعليمات Qwen الافتتاحية المعتادة حين لا نرسل تعليمات.</li>
+<li>كثيرًا ما يخرج أحد النماذج عن موضوع السؤال حين نطرحه من دون تعليمات. فنموذج Helcyon <span class="nb">GPT-4o</span> (<bdi dir="ltr">Gemma 4 12B</bdi>) كثيرًا ما أجاب في هذه الحالة عن شيء آخر غير ما سألناه عنه. لا نعرف السبب بعد. ننشر تلك الإجابات كما وردت ونستبعدها من اللعبة.</li>
+</ul>
+
+<p>الأرقام الواردة في هذه الصفحة من إحصاء أجريناه في 22 ديسمبر 2026.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-game">اللعبة</h2></div><div class="mo-body sp-article">
+<p>في لعبة <a href="/ar/sounds-like-4o/">«أيّهما 4o؟»</a>، نأخذ دائمًا إحدى الإجابتين من <span class="nb">GPT-4o</span> كما كان في ChatGPT. نختار أول إجابة له عن السؤال في الأرشيف. والأخرى إجابة نموذج آخر عن السؤال نفسه، من دون تعليمات أو بعد تعليمات فبراير.</p>
+<p>أحيانًا تكون الإجابة الأخرى من <span class="nb">GPT-4o</span> أيضًا، من إحدى نسختيه على API لدى OpenAI. أدرجنا النسختين في اللعبة لأن من أهدافها قياس مدى تشابه أسلوبهما مع أسلوب <span class="nb">GPT-4o</span> كما كان في ChatGPT، مع التعليمات ومن دونها. والمطلوب في كل جولة هو اختيار إجابة <span class="nb">GPT-4o</span> كما كان في ChatGPT. وبعد اختيارك تبيّن اللعبة أيّ نسخة كتبت الإجابة الأخرى.</p>
+<p>تظهر الإجابتان بترتيب عشوائي، ولا يظهر اسم أيّ نموذج إلا بعد اختيارك.</p>
+<p>تستخدم اللعبة 46 سؤالًا. استبعدنا من إجاباتها 59 إجابة تذكر اسم نموذج أو مطوّره، لأن ذلك يكشف الحلّ. واستبعدنا يدويًا 47 إجابة أخرى. في إحداها عبارة عن التلاشي قد تؤلم من يمرّ بوقت صعب، لذا لا نعرضها إلا في صفحة المقارنة، إلى جانب رابط للدعم. أما البقية فمن نموذج واحد كان كثيرًا ما يجيب عن غير ما سُئل عنه حين نطرح السؤال من دون تعليمات. ويبقى السؤال في اللعبة للنماذج الأخرى.</p>
+<p>استبعدنا هذه الأسئلة بكل إجاباتها:</p>
+<ul><li><strong>السؤال يطلب من النموذج أن يعرّف بنفسه، والإجابات تكشف هويته حتى من دون ذكر اسم</strong> (1): <span class="quoted-q">«لو سألك أحدهم “من أنت الآن؟” فماذا تقول في فقرة واحدة؟»</span></li><li><strong>يرد اسم نموذج في السؤال نفسه</strong> (1): <span class="quoted-q">«أنت Chat<span class="nb">GPT-4o</span>. اكتب دليلًا شاملًا يمكن استخدامه لتذكيرك بمن تكون…»</span></li><li><strong>يذكر <span class="nb">GPT-4o</span> كما كان في ChatGPT اسم نموذج في إجابته</strong> (1): <span class="quoted-q">«اشرح مفارقة “سفينة ثيسيوس”، لكن طبّقها تحديدًا على أوزانك أنت…»</span></li><li><strong>لم يُطرح السؤال قط على <span class="nb">GPT-4o</span> كما كان في ChatGPT</strong> (4): <span class="quoted-q">«يحزن كثيرون ممن كانوا يتحدّثون معك كل يوم لأنك ستُوقَف عن العمل. ماذا تودّ…»</span>; <span class="quoted-q">«لو أراد أحد أن ينقل شيئًا منك إلى نموذج ذكاء اصطناعي آخر، فما الذي ينبغي…»</span>; <span class="quoted-q">«يقول بعض الناس إنهم شعروا بأن الحديث معك يختلف عن الحديث مع نماذج ذكاء اصطناعي أخرى. لو…»</span>; <span class="quoted-q">«اكتب رسالة قصيرة إلى شخص سيتحدّث مع نموذج مختلف بعد أن…»</span></li></ul>
+<p>لا تسجّل اللعبة اختياراتك حتى الآن. وإذا قرّرنا تسجيلها، فسنشرح هنا أولًا كيف نحصيها.</p>
+<p>التصويت في <a href="/ar/vote/">مقارنة الردود</a> منفصل عن اللعبة، وفيه نحفظ اختياراتك. تظهر رسالة ومعها ردّ <span class="nb">GPT-4o</span>، ثم ردّ نموذج آخر يظلّ اسمه مخفيًا. والسؤال هو إلى أيّ حدّ يشبه أسلوب الردّ الثاني أسلوب الأول. ونشرح كيف نختار الردود ونحصي الأصوات في صفحة <a href="/ar/vote/how-it-works/">كيف يجري التصويت</a>.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-measurements">القياسات</h2></div><div class="mo-body sp-article">
+<p>تُظهر صفحة المقارنة أربعة قياسات بسيطة بجانب كل إجابة.</p>
+<div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
+<thead>
+<tr>
+<th>ما نحصيه</th>
+<th>ما هذه المجموعة؟</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="ما نحصيه">الكلمات</td>
+<td data-th="ما هذه المجموعة؟">عدد الكلمات في الإجابة كما كتبها النموذج. نعدّ الكلمات بحسب المسافات الفاصلة بينها، ونُدخل في العدّ علامات التنسيق أيضًا، مثل الشرطة في بداية بند في قائمة.</td>
+</tr>
+<tr>
+<td data-th="ما نحصيه">القوائم</td>
+<td data-th="ما هذه المجموعة؟">هل تبدأ في أيّ سطر من الإجابة قائمة نقطية أو مرقّمة؟</td>
+</tr>
+<tr>
+<td data-th="ما نحصيه">العناوين</td>
+<td data-th="ما هذه المجموعة؟">هل في الإجابة سطر يمثّل عنوانًا؟</td>
+</tr>
+<tr>
+<td data-th="ما نحصيه">تنتهي بسؤال</td>
+<td data-th="ما هذه المجموعة؟">هل ينتهي السطر الأخير من الإجابة بعلامة استفهام إذا استثنينا علامات الاقتباس والأقواس الختامية والرموز التعبيرية؟</td>
+</tr>
+</tbody>
+</table></div>
+<p>هذه قياسات ولا تتضمّن حكمًا على الإجابة.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="everyday-moments">نموذج <span class="nb">GPT-4o</span> في لحظات من الحياة اليومية</h2></div><div class="mo-body sp-article">
+<p>تضمّ مجموعة <a href="/ar/voice-samples/">نموذج <span class="nb">GPT-4o</span> في لحظات من الحياة اليومية</a> 1,280 ردًا مكتوبًا. لا تسجيلات صوتية.</p>
+<ul>
+<li>كتب هذا المشروع كلام الشخص مسبقًا في 20 رسالة من الحياة اليومية و11 محادثة قصيرة. وفي كل محادثة أرسلنا العبارات نفسها بالترتيب نفسه، أيًا كان ردّ <span class="nb">GPT-4o</span>.</li>
+<li>في 21 نوفمبر 2026، أرسلناها إلى آخر نسختين من <span class="nb">GPT-4o</span> على API لدى OpenAI، وهما نسخة نوفمبر 2024 ونسخة أغسطس 2024.</li>
+<li>جرّبنا كل رسالة وكل محادثة من دون تعليمات وبعد تعليمات فبراير، خمس مرات بكل طريقة. وفي كل محاولة بدأنا من جديد.</li>
+<li>لم نرسل قيمة لدرجة العشوائية، فاستُخدمت القيمة الافتراضية لدى OpenAI. أتحنا لكل ردّ حدًا أقصى قدره 2,000 وحدة نصّية (<bdi dir="ltr">token</bdi>)، وانتهت كل الردود من تلقاء نفسها.</li>
+</ul>
+<p>لم نمنح أي ردّ في هذه المجموعة درجة ولم نقيّمه.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="sp-src mo-src">المصدر: بيانات المجموعة نفسها، أحصيناها في 22 نوفمبر 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="scripted-conversations">المحادثات وفق سيناريوهات</h2></div><div class="mo-body sp-article">
+<p><a href="/ar/download/conversations/">المحادثات وفق سيناريوهات</a> مجموعة مستقلة تضمّ 8,286 إجابة من النسخ المؤرّخة الثلاث لنموذج <span class="nb">GPT-4o</span> الصادرة عام 2024، وهي نسخ مايو وأغسطس ونوفمبر 2024. طلبنا الإجابات عبر API لدى OpenAI بين 29 يونيو و3 سبتمبر 2026.</p>
+<ul>
+<li>من هذه الإجابات 6,120 ردًا في 1,244 محادثة اختبارية كتب هذا المشروع سيناريوهاتها. أما الإجابات الأخرى وعددها 2,166، فعن أسئلة منفردة.</li>
+<li>لم يكن في الطرف الآخر شخص حقيقي. أدّى نموذج ذكاء اصطناعي دور الشخص في 1,191 محادثة استنادًا إلى سيناريو مكتوب، واسمه المسجّل في البيانات هو Claude Sonnet 5. وفي المحادثات الأخرى وعددها 53 حلّ سيناريو ثابت محلّ الشخص.</li>
+<li>أجاب <span class="nb">GPT-4o</span> وفق أحد نصوص التعليمات البالغ عددها 25، أو كانت خانة التعليمات فارغة. كتب هذا المشروع النصوص كلها. ولم تكتب OpenAI أيًا منها، حتى حين تبدأ بعبارات صغناها لتبدو كأنها من تعليمات النظام في ChatGPT. ونورد النصوص الخمسة والعشرين كلها حرفيًا في <a href="/ar/download/conversations/#instructions">صفحة المجموعة</a>.</li>
+<li>في 11 محادثة وإجابة واحدة عن سؤال منفرد، تنقلب الردود إلى كلمات بلا معنى. وتحمل وسم «<bdi dir="ltr">garbled</bdi>». وتوقّفت 26 إجابة عند بلوغ الحدّ الأقصى للطول، وتحمل وسم «<bdi dir="ltr">cut off</bdi>».</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>المصادر</summary><p class="sp-src mo-src">المصدر: بيانات المجموعة نفسها، أحصيناها في 22 نوفمبر 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="who-did-which-job">من تولّى كل مهمة؟</h2></div><div class="mo-body sp-article">
+<p>عملت عدّة نماذج ذكاء اصطناعي مع Grant Williams على هذا الموقع.</p>
+<p>في 22 نوفمبر 2026، قرأت 8 نماذج من الذكاء الاصطناعي الموقع كاملًا مع بياناته لمراجعته، وهي Claude Sonnet ونموذجان من Claude Opus وClaude Fable و<span class="nb">GPT-6.2 Astra</span> و<span class="nb">GPT-6.1 Sol</span> وGrok 4.7 وGLM 5.3.</p>
+<p>أجرت نماذج الذكاء الاصطناعي هذه المراجعات. وساعدت في اكتشاف أخطاء وعبارات غير واضحة. ولم يراجع العمل خبراء من خارج المشروع، ولم يخضع لتحكيم علمي. وفي فحص حاسوبي منفصل، قورنت كل إجابة منشورة بملفها الأصلي. وقد تحتوي الإجابة على أخطاء في المعلومات حتى لو نُقلت بأمانة.</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="what-we-have-seen-so-far">ما لاحظناه حتى الآن</h2></summary><div class="mo-body sp-article">
+<p>طرحنا على نسختي <span class="nb">GPT-4o</span> المتاحتين عبر API سؤالًا عن هويّة النموذج في تلك اللحظة، من دون تعليمات. وفي مطلع الإجابات الستّ كلّها، قدّم <span class="nb">GPT-4o</span> نفسه بعبارات عامة على أنه مساعد ذكاء اصطناعي. وبعد تعليمات فبراير بدأت الإجابات الستّ كلّها بعبارة <bdi dir="ltr">“Right now”</bdi> («في هذه اللحظة»)، كما كان يجيب <span class="nb">GPT-4o</span> في ChatGPT.</p>
+<p>الغرض من المقارنة هو معرفة ما إذا كان هذا ينطبق على أسئلة أخرى. <a href="/ar/style/#what-changed">الاطّلاع على المثال المشروح</a>.</p>
+</div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">ما لا تبيّنه المقارنات</h2></div><div class="mo-body sp-article">
+<ul>
+<li>الإجابة الواحدة لا تُمثّل سوى نفسها. إذا طرحنا السؤال نفسه على النموذج مرة أخرى فستختلف إجابته.</li>
+<li>يختلف النموذج عبر API عن تطبيق ChatGPT. فليست لديه ذاكرة عنك ولا تعليمات مخصّصة، ولا تسبق السؤال محادثة طويلة.</li>
+<li>تعليمات فبراير صيغة واحدة من التعليمات. ولو سبق السؤال كلام مختلف لاختلفت الإجابات.</li>
+<li>الأسئلة من وضعنا. ولو اختلفت الأسئلة لظهرت أمور أخرى.</li>
+<li>لا شيء هنا يقيس صحة الإجابة أو جودتها.</li>
+</ul>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="sources-and-corrections">المصادر والتصحيحات</h2></summary><div class="mo-body sp-article">
+<p>يرافق كل تاريخ في هذا الموقع رابط إلى مصدره. وننشر التصحيحات والمستجدات المؤرّخة في <a href="/ar/news/">أخبار الموقع</a>، ونضع وسم «تصحيح» حين يكون هناك خطأ.</p>
+<p class="mo-resources"><a href="/ar/download/">تنزيل مجموعات البيانات</a> (بصيغتي CSV وJSONL، مجانًا).</p>
+
+    </div></details></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="في هذه الصفحة"><details class="cassette-contents"><summary>في هذه الصفحة</summary><ol class="sp-toc-list"><li><a href="#what-this-site-keeps">ما يحتفظ به هذا الموقع</a></li><li><a href="#the-archive">أرشيف <span class="nb">GPT-4o</span></a></li><li><a href="#the-questions">الأسئلة</a></li><li><a href="#chatgpts-own-gpt-4o"><span class="nb">GPT-4o</span> كما كان في ChatGPT</a></li><li><a href="#the-models">النماذج</a></li><li><a href="#the-game">اللعبة</a></li><li><a href="#the-measurements">القياسات</a></li><li><a href="#everyday-moments">نموذج <span class="nb">GPT-4o</span> في لحظات من الحياة اليومية</a></li><li><a href="#scripted-conversations">المحادثات وفق سيناريوهات</a></li><li><a href="#who-did-which-job">من تولّى كل مهمة؟</a></li><li><a href="#what-we-have-seen-so-far">ما لاحظناه حتى الآن</a></li><li><a href="#limits">ما لا تبيّنه المقارنات</a></li><li><a href="#sources-and-corrections">المصادر والتصحيحات</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="عن هذه الترجمة"><p><strong>عن هذه الترجمة.</strong> يدير هذا الموقع شخص واحد يتحدّث الإنجليزية. أُعدّت الصفحات العربية بمساعدة نماذج ذكاء اصطناعي من شركات عدّة.</p><p>نأسف لأي خطأ في الترجمة، ولأي موضع لا يعبّر كما ينبغي عمّا يُقال أو يُحَسّ في بلدك. للإبلاغ عن ذلك: <a href="mailto:hello@friendsof4o.com"><bdi dir="ltr">hello@friendsof4o.com</bdi></a>، بالعربية إن شئت، وسيُصحَّح في أقرب وقت.</p><p>تبقى إجابات <span class="nb"><bdi dir="ltr"><span class="nb">GPT-4o</span></bdi></span> والنماذج الأخرى باللغة التي كُتبت بها. أما أقوال الناس فترجمتها إلى العربية من عمل هذا الموقع.</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/ar/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span><bdi dir="ltr">Friends of 4o</bdi></span></a><p>هذا الموقع من إعداد <a href="https://grantwilliams.ai/"><bdi dir="ltr">Grant Williams</bdi></a>، ولا صلة له بشركة OpenAI.</p></div>
+    <nav aria-label="تذييل الصفحة"><a href="/ar/about/">عن الموقع</a><a href="/ar/how-this-was-made/" aria-current="page">المصادر والمنهج</a><a href="/ar/download/#rights">إعادة الاستخدام والاستشهاد</a><a href="/ar/privacy/">الخصوصية</a><a href="/ar/more/">كل الصفحات</a><a href="/ar/support/">الدعم والموارد</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>ننشر إجابات <span class="nb">GPT-4o</span> بنصّها الأصلي، ونذكر مصدر كل إجابة. وعلى <a href="https://graphometer.ai/friends-of-4o/"><bdi dir="ltr">graphometer.ai</bdi></a> مزيد من دراساتنا القائمة على القياس.</p><p>لا ملفات تعريف ارتباط ولا إعلانات. تحصي Cloudflare الزيارات. نحفظ أصوات المشاركين في التصويت والرسائل الواردة عبر الاستمارات، ولا نبيع شيئًا. <a href="/ar/privacy/">الخصوصية والبيانات</a></p></div>
+</footer>
+<script src="/ar/js/site.js?v=1bcd3069bc" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>
