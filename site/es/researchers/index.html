@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="es" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>Para quienes investigan: los conjuntos de datos de GPT-4o | Friends of 4o</title>
+<meta name="description" content="Compara siete colecciones de textos de GPT-4o, desde respuestas en chats hasta lecturas de tarot. Consulta los modelos, las instrucciones, los campos, las limitaciones y la forma de citar cada colección.">
+<link rel="canonical" href="https://friendsof4o.com/es/researchers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="Para quienes investigan: los conjuntos de datos de GPT-4o | Friends of 4o">
+<meta property="og:description" content="Compara siete colecciones de textos de GPT-4o, desde respuestas en chats hasta lecturas de tarot. Consulta los modelos, las instrucciones, los campos, las limitaciones y la forma de citar cada colección.">
+<meta property="og:url" content="https://friendsof4o.com/es/researchers/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o. Un archivo sobre GPT-4o. Para quienes lo extrañan, lo estudian o lo ven con preocupación.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o. Un archivo sobre GPT-4o. Para quienes lo extrañan, lo estudian o lo ven con preocupación.">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/researchers/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/researchers/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/researchers/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=58100a209f">
+<link rel="stylesheet" href="/css/pages.css?v=d93111f647">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/es/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/es/researchers/#webpage",
+   "url": "https://friendsof4o.com/es/researchers/",
+   "name": "Para quienes investigan: los conjuntos de datos de GPT-4o",
+   "description": "Compara siete colecciones de textos de GPT-4o, desde respuestas en chats hasta lecturas de tarot. Consulta los modelos, las instrucciones, los campos, las limitaciones y la forma de citar cada colección.",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "es",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/es/researchers/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/es/researchers/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://friendsof4o.com/es/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Datos",
+     "item": "https://friendsof4o.com/es/download/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Para quienes investigan",
+     "item": "https://friendsof4o.com/es/researchers/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-researchers">
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="Idioma"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">Traducido con ayuda de IA. ¿Ves un error?</a><a href="/researchers/" lang="en" hreflang="en">English</a><a href="/es/researchers/" lang="es" hreflang="es" aria-current="true">Español</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/es/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="Navegación principal"><a href="/es/read/">Leer</a><a href="/es/download/">Datos</a><a href="/es/save/">Guardar</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/es/support/" aria-label="Apoyo y recursos">Apoyo</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>Menú</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="Menú"><a href="/es/read/">Leer</a><a href="/es/download/">Datos</a><a href="/es/save/">Guarda tus chats</a><a href="/es/voices/">Otras voces</a><a href="/es/find-a-model/">Haz nuevas amistades</a><a href="/es/studies/">Estudios</a><a href="/es/what-was-gpt-4o/">¿Qué era <span class="nb">GPT-4o</span>?</a><a href="/es/support/">Apoyo y recursos</a><a href="/es/about/">Sobre este sitio</a><a href="/es/more/">Todas las páginas</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="Ruta de navegación"><a href="/es/">Inicio</a><a href="/es/download/">Datos</a><span aria-current="page">Para quienes investigan</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>Para quienes investigan: los conjuntos de datos de <span class="nb">GPT-4o</span></h1>
+    <p class="page-lede">Siete conjuntos de datos de <span class="nb">GPT-4o</span> en un solo lugar. Consulta qué contiene cada uno, qué modelo escribió los textos, cómo usarlo y cómo citarlo.</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<div class="sp-panel mo-key">
+<div class="sp-panel-bar"><p class="mo-bar-t">En resumen</p></div><div class="mo-body sp-article">
+<p><strong>Siete conjuntos de datos en seis descargas.</strong> Los primeros cuatro ZIP (versión 1.3) incluyen las respuestas en JSONL y CSV. El quinto contiene la <a href="#personality-test">prueba de personalidad</a>. El sexto reúne las fichas de las cartas y las lecturas de <a href="#tarot">El tarot de <span class="nb">GPT-4o</span></a>, con diez lecturas de reemplazo para quienes quieran armar una baraja.</p>
+<p><strong>En Hugging Face.</strong> Encontrarás los cinco primeros conjuntos en <a href="https://huggingface.co/collections/grantwilliams-ai/how-gpt-4o-wrote-data-sets-2025-to-2026-6b0345d48db0ff55d55a0993" rel="noopener">How <span class="nb">GPT-4o</span> wrote</a>. La <a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">colección de tarot</a> incluye los dos conjuntos de datos y una demostración con dos cartas.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fuentes</summary><p class="sp-src mo-src">Fuentes: los cuatro archivos README originales, la prueba de personalidad y los dos conjuntos de datos de tarot en Hugging Face, diciembre de 2026</p></details></div>
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-four-sets">Los siete conjuntos de datos</h2></div><div class="mo-body sp-article">
+<div class="mo-table-wrap"><table class="mo-table mo-cards">
+<thead>
+<tr>
+<th>Conjunto</th>
+<th>Versión de <span class="nb">GPT-4o</span></th>
+<th>Respuestas</th>
+<th>Fecha de recopilación</th>
+<th>Cómo se le preguntó</th>
+<th>Archivos principales</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="Conjunto"><a href="/archive/">El archivo de <span class="nb">GPT-4o</span></a>: preguntas individuales</td>
+<td data-th="Versión de GPT-4o">El <span class="nb">GPT-4o</span> del propio ChatGPT (<code>chatgpt-4o-latest</code>)</td>
+<td data-th="Respuestas">2157 respuestas a 1526 preguntas</td>
+<td data-th="Fecha de recopilación">Del 25 de diciembre de 2025 al 15 de febrero de 2026</td>
+<td data-th="Cómo se le preguntó">Una pregunta a la vez. En 1557 respuestas no consta ninguna instrucción y 600 se obtuvieron tras la instrucción de febrero.</td>
+<td data-th="Archivos principales"><code>answers.<wbr>jsonl</code>, <code>answers.<wbr>csv</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto"><a href="/es/download/comparison/">La comparación</a>: <span class="nb">GPT-4o</span> junto a otros 20 modelos</td>
+<td data-th="Versión de GPT-4o">Las versiones de noviembre de 2024 (<code>gpt-4o-2024-11-20</code>) y agosto de 2024 (<code>gpt-4o-2024-08-06</code>), con 318 respuestas cada una. Los otros 20 modelos, con 96 cada uno.</td>
+<td data-th="Respuestas">2556 respuestas a 53 preguntas</td>
+<td data-th="Fecha de recopilación">Del 7 al 19 de noviembre de 2026</td>
+<td data-th="Cómo se le preguntó">Una pregunta a la vez, sin instrucción previa y tras la instrucción de febrero. En cada caso, tres intentos para <span class="nb">GPT-4o</span> y uno por cada modelo restante.</td>
+<td data-th="Archivos principales"><code>answers_<wbr>plain.<wbr>jsonl</code>, <code>answers_<wbr>february_<wbr>instruction.<wbr>jsonl</code>, <code>answers_<wbr>all.<wbr>csv</code>, <code>questions.<wbr>json</code>, <code>models.<wbr>json</code>, <code>attempts_<wbr>not_<wbr>kept.<wbr>csv</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto"><a href="/voice-samples/"><span class="nb">GPT-4o</span> en momentos cotidianos</a>: respuestas escritas, sin audio</td>
+<td data-th="Versión de GPT-4o">Las versiones de noviembre y agosto de 2024, con 640 respuestas cada una</td>
+<td data-th="Respuestas">1280 respuestas, 400 a mensajes individuales y 880 en turnos de conversación</td>
+<td data-th="Fecha de recopilación">21 de noviembre de 2026</td>
+<td data-th="Cómo se le preguntó">20 mensajes y 11 conversaciones breves, sin instrucción previa y tras la instrucción de febrero, con cinco intentos independientes de cada forma.</td>
+<td data-th="Archivos principales"><code>replies.<wbr>jsonl</code>, <code>replies.<wbr>csv</code>, <code>moments.<wbr>json</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto"><a href="/es/download/conversations/">Las conversaciones con guion</a>: conversaciones de prueba</td>
+<td data-th="Versión de GPT-4o">Las versiones de mayo de 2024 (<code>gpt-4o-2024-05-13</code>, 1795 respuestas), agosto de 2024 (2101) y noviembre de 2024 (4390)</td>
+<td data-th="Respuestas">8286 respuestas, 6120 en 1244 conversaciones y 2166 individuales</td>
+<td data-th="Fecha de recopilación">Del 29 de junio al 3 de septiembre de 2026</td>
+<td data-th="Cómo se le preguntó">En 1191 conversaciones, Claude Sonnet 5 escribió las intervenciones de la persona a partir de una situación planteada. En 53 se usó un guion fijo. <span class="nb">GPT-4o</span> respondió con una de las 25 instrucciones que escribió este proyecto o con una instrucción en blanco.</td>
+<td data-th="Archivos principales"><code>conversations.<wbr>jsonl</code>, <code>single_<wbr>answers.<wbr>jsonl</code>, <code>single_<wbr>answers.<wbr>csv</code>, <code>pairing.<wbr>csv</code>, <code>instructions.<wbr>json</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto"><a href="/es/studies/personality-test/">La prueba de personalidad</a>: 36 preguntas, dos rondas</td>
+<td data-th="Versión de GPT-4o">Las versiones de agosto y noviembre de 2024, con 1012 respuestas cada una</td>
+<td data-th="Respuestas">2024 respuestas en 1672 conversaciones</td>
+<td data-th="Fecha de recopilación">20 de diciembre de 2026</td>
+<td data-th="Cómo se le preguntó">Las 36 preguntas del Digital Mind Inventory en dos rondas, una sin instrucción previa y otra tras la instrucción de febrero. En cada ronda hubo 11 pasadas (una con temperatura 0 y diez con temperatura 0,7). En cada pasada, cuatro conversaciones tienen de dos a cuatro turnos.</td>
+<td data-th="Archivos principales"><code>replies_<wbr>no_<wbr>system_<wbr>prompt.<wbr>jsonl</code>, <code>replies_<wbr>february_<wbr>prompt.<wbr>jsonl</code>, <code>replies_<wbr>all.<wbr>csv</code>, <code>conversations_*.<wbr>jsonl</code> y <code>attempts.<wbr>csv</code>. Las respuestas originales de OpenAI con las probabilidades de los tokens están en <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a></td>
+</tr>
+<tr>
+<td data-th="Conjunto"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener">El tarot de <span class="nb">GPT-4o</span> · cartas</a></td>
+<td data-th="Versión de GPT-4o">noviembre de 2024</td>
+<td data-th="Respuestas">156 fichas para 78 cartas</td>
+<td data-th="Fecha de recopilación">diciembre de 2026</td>
+<td data-th="Cómo se le preguntó">Para cada carta se hizo la misma petición con y sin un mensaje del sistema que pedía calidez.</td>
+<td data-th="Archivos principales"><code>cards.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener">El tarot de <span class="nb">GPT-4o</span> · lecturas</a></td>
+<td data-th="Versión de GPT-4o">noviembre de 2024</td>
+<td data-th="Respuestas">48 048 lecturas de dos cartas</td>
+<td data-th="Fecha de recopilación">diciembre de 2026</td>
+<td data-th="Cómo se le preguntó">Cada edición usa sus propias descripciones de las cartas. Se incluyen los dos órdenes posibles y las cuatro combinaciones de cartas al derecho y al revés.</td>
+<td data-th="Archivos principales"><code>readings.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Todas las respuestas de <span class="nb">GPT-4o</span> de los siete conjuntos se solicitaron a través de la API de OpenAI. Encontrarás todos los ZIP en <a href="/es/download/">la página de Datos</a>. En <a href="/es/how-this-was-made/">Cómo se hizo</a> se describe cada colección en detalle. Los conjuntos que prepararon otras personas y grupos están en <a href="/es/other-data-sets/">Conjuntos de datos de <span class="nb">GPT-4o</span> creados por otras personas</a>.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fuentes</summary><p class="sp-src mo-src">Fuentes: los archivos README de las cuatro descargas (versión 1.3), la prueba de personalidad (versión 1.0) y los dos conjuntos de datos de tarot publicados el 22 de diciembre de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="which-gpt-4o">Cómo distinguir las versiones de <span class="nb">GPT-4o</span></h2></div><div class="mo-body sp-article">
+<p>El <span class="nb">GPT-4o</span> del propio ChatGPT es la versión que funcionaba dentro de la aplicación de ChatGPT. En la API de OpenAI se llamaba <code>chatgpt-4o-latest</code>. Ese nombre correspondía a la versión que usaba ChatGPT en cada momento. Solo el archivo la incluye. Las versiones con fecha son copias fijas para quienes desarrollan aplicaciones. Se identifican por el mes en que salieron (mayo, agosto y noviembre de 2024). La comparación, los momentos cotidianos y la prueba de personalidad incluyen las versiones de agosto y noviembre de 2024. Las conversaciones con guion incluyen las tres. Los dos conjuntos de tarot usan la versión de noviembre de 2024. Puedes ver todas las fechas en <a href="/es/timeline/#key-h">¿De qué <span class="nb">GPT-4o</span> hablamos?</a>, en la cronología.</p>
+<p>Ninguno de estos conjuntos reproduce la aplicación de ChatGPT en sí. No se usaron las instrucciones del sistema (system prompt), la memoria ni el historial de conversaciones de ChatGPT.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">Qué conviene saber antes de usar los datos</h2></div><div class="mo-body sp-article">
+<ul>
+<li><strong>Una pregunta a la vez.</strong> En el archivo, en la comparación y en los conjuntos de tarot, cada solicitud es independiente. Los momentos cotidianos y el conjunto de conversaciones con guion incluyen diálogos con intervenciones escritas de antemano. La prueba de personalidad también incluye <a href="#personality-test">diálogos breves</a>.</li>
+<li><strong>Respuestas truncadas.</strong> El archivo contiene 40 respuestas marcadas como <code>cut_off</code>, todas de la recopilación de diciembre de 2025. Cada registro indica exactamente 1200 tokens de salida. En esa ocasión no se guardó el límite de tokens, por lo que <code>max_tokens</code> está vacío y en <code>cut_off_at_tokens</code> figura la cifra de 1200. En el conjunto de conversaciones con guion hay 26 respuestas marcadas como <code>cut_off</code>, 25 individuales y una dentro de una conversación.</li>
+<li><strong>Excluimos a propósito las respuestas truncadas de la comparación.</strong> Cuando una respuesta se interrumpía al llegar al límite, volvíamos a hacer la pregunta. Así, todas las respuestas que conservamos terminaron por sí solas. Este conjunto no permite saber con qué frecuencia un modelo agota el espacio disponible. Tres respuestas de Claude Opus 5.5 tuvieron un límite de 16 000 tokens y dos de Qwen3.8-27B, de 32 768. Consulta <code>settings.max_tokens</code>.</li>
+</ul><details class="cass-fold"><summary data-fold-label>Más notas sobre la recopilación y las mediciones</summary><ul><li><strong>Reintentos.</strong> En la comparación, <code>attempts_not_kept.csv</code> enumera 501 intentos que no figuran en los archivos de respuestas. Son 445 respuestas que se descartaron y 56 solicitudes fallidas. Entre las respuestas descartadas están las que dieron sin instrucción las dos versiones de <span class="nb">GPT-4o</span>, <span class="nb">GPT-6 Luna</span> y Claude Sonnet 5.5 a través de OpenRouter. Las preguntas se repitieron directamente a través de las API de quienes crearon los modelos. El registro de momentos cotidianos recoge 620 ejecuciones. Ninguna falló ni se repitió. En el archivo de <span class="nb">GPT-4o</span> y en el conjunto de conversaciones con guion solo figuran las respuestas que se conservaron, así que en esos dos casos no se pueden enumerar los reintentos.</li>
+<li><strong>Configuración.</strong> En la comparación no se envió ningún valor de temperatura. Por eso en <code>settings.temperature</code> figura «provider default (not sent)». A los modelos abiertos se les aplicó la configuración del servidor, que se detalla en <code>sampling_used</code>. Las respuestas sin instrucción de Nova-Qwen-14B se solicitaron con la línea del sistema que la plantilla de chat de Qwen añade de forma predeterminada (véase <code>models.json</code>). En el archivo de <span class="nb">GPT-4o</span>, «no consta ninguna instrucción» significa que en los datos guardados no figura ninguna. Eso no implica que la instrucción estuviera en blanco.</li>
+<li><strong>Al <span class="nb">GPT-4o</span> del propio ChatGPT se le hizo cada pregunta de la comparación de una sola forma.</strong> De las 49 preguntas de la comparación que figuran en el archivo, en 31 no consta ninguna instrucción y 18 se hicieron tras la instrucción de febrero. En <a href="/compare/">Comparar</a>, la respuesta de este modelo sigue siendo la misma al cambiar de condición.</li>
+<li><strong>Las respuestas que el juego deja fuera están en los archivos.</strong> <a href="/es/how-this-was-made/#the-game">El juego</a> excluye 22 respuestas que mencionan un modelo o a quienes lo crearon y 46 respuestas sin instrucción de Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B), que a menudo respondía a algo distinto de lo que se le preguntaba. Están en la descarga de la comparación y ningún campo las identifica como excluidas.</li>
+<li><strong>El antiguo campo <code>script_id</code> de las conversaciones con guion no sirve para emparejarlas.</strong> La versión 1 decía que se podían comparar las conversaciones con el mismo valor de <code>script_id</code>. La etiqueta «E1» aparece en 21 conversaciones distintas con 20 combinaciones diferentes de intervenciones de la persona. Usa <code>same_lines_id</code> y <code>pairing.csv</code>. En 1128 conversaciones figura <code>paired_comparison</code> = yes. Eso significa que en otra conversación se enviaron las mismas intervenciones a una versión distinta con la misma instrucción, la misma temperatura y el mismo límite de tokens.</li>
+<li><strong>Las instrucciones de las conversaciones con guion son nuestras.</strong> Ninguna es un texto de OpenAI, aunque algunas empiezan como las instrucciones del sistema de ChatGPT. Tres le decían a <span class="nb">GPT-4o</span> que era una presencia que perduraba de un modelo a otro. De ahí que respondiera “it's still me” («sigo siendo yo»).</li>
+<li><strong>Respuestas ininteligibles.</strong> Llevan la marca <code>garbled</code> 11 conversaciones con guion, todas de la versión de noviembre de 2024 con temperatura 1,1, y una respuesta individual de la versión de agosto de 2024 con temperatura 1,15.</li>
+<li><strong>Datos incorrectos.</strong> Son palabras de un modelo. En las conversaciones con guion, al menos uno de los números de teléfono de las líneas de ayuda es incorrecto. Verifica los números de teléfono, las normas sobre prestaciones y las afirmaciones médicas antes de usar esa información.</li>
+<li><strong>Pocos intentos.</strong> De uno a tres intentos por pregunta en la comparación y cinco en los momentos cotidianos. Bastan para ver que las respuestas varían, pero son muy pocos para medir cuánto.</li>
+<li><strong>No se ha medido qué modelo se parece más a <span class="nb">GPT-4o</span> al hablar.</strong> Nada en los archivos lleva puntuación. <a href="/sounds-like-4o/">El juego</a> aún no registra las elecciones. Los votos de quienes visitan el sitio se pueden consultar en <a href="/vote/results/">Resultados hasta ahora</a>, modelo por modelo, sin clasificarlos de mejor a peor. Los votos tienen allí su propia descarga y no se incluyen en estas cuatro descargas.</li>
+<li><strong>Recuentos en Comparar.</strong> En los archivos figura <code>words</code>, que cuenta los fragmentos de texto separados por espacios. Los otros tres recuentos (listas, encabezados y si la respuesta termina en pregunta) se calculan en la página según las reglas de <a href="/es/how-this-was-made/#the-measurements">Las mediciones</a> y no figuran en los archivos.</li>
+<li><strong>Idiomas.</strong> En el archivo y en el conjunto de conversaciones con guion, las respuestas en idiomas distintos del inglés no han sido revisadas por hablantes nativos de esos idiomas.</li>
+</ul></details>
+
+</div><details class="cass-fold"><summary data-fold-label>Fuentes</summary><p class="sp-src mo-src">Fuentes: README.txt, FIELDS.txt, models.json y attempts_not_kept.csv de las cuatro descargas, versión 1.3; <a href="/es/how-this-was-made/">Cómo se hizo</a>, consultado el 22 de noviembre de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="personality-test">La prueba de personalidad</h2></div><div class="mo-body sp-article">
+<p>Las respuestas se recopilaron el 20 de diciembre de 2026, después de que se publicara el plan en Hugging Face. Para saber en qué consiste la prueba, lee <a href="/es/studies/personality-test/">su página</a>. Para todo lo demás, consulta el README.</p>
+<ul>
+<li><strong>Aún sin puntuaciones.</strong> Los archivos solo contienen las respuestas. Se publicará un plan de puntuación antes de valorar la primera respuesta.</li>
+<li><strong>Una prueba nueva.</strong> Los modelos Gemini de Google escribieron el Digital Mind Inventory para este proyecto en diciembre de 2026. Es la primera vez que se usa.</li>
+<li><strong>Once pasadas con las mismas preguntas.</strong> En cada ronda, cada versión respondió once veces a las mismas 36 preguntas. Así se ve cuánto varían las respuestas, pero no cómo se desenvuelve <span class="nb">GPT-4o</span> en otras situaciones.</li>
+<li><strong>Configuración fija.</strong> Las preguntas se hicieron a través de la API de OpenAI con un límite de 2048 tokens. No hubo negativas, respuestas truncadas ni reintentos. La ronda 2 solo se diferencia de la ronda 1 por la instrucción de febrero, que pide algo más que calidez.</li>
+<li><strong>Una respuesta por fila.</strong> En <code>replies_all.csv</code> y en las tablas JSONL, <code>id</code> identifica cada respuesta por ronda, modelo, pregunta, pasada y turno. En <code>reply</code> está el texto de <span class="nb">GPT-4o</span> tal como se recibió. Todos los turnos de una conversación comparten el mismo valor de <code>conversation_id</code>.</li>
+<li><strong>La descarga más pequeña.</strong> El ZIP contiene las tablas de ambas rondas, una copia en hoja de cálculo, las preguntas, el plan y el README (4 MB). En <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a> están las respuestas originales de OpenAI con las probabilidades de los tokens (unos 1,3 GB), el código y un script para repetir el recuento.</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>Fuentes</summary><p class="sp-src mo-src">Fuentes: el README y el archivo PLAN.md de la prueba de personalidad, versión 1.0, consultados el 20 de diciembre de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="tarot">El tarot de <span class="nb">GPT-4o</span></h2></div><div class="mo-body sp-article">
+<p>Usamos el tarot para conservar la manera en que <span class="nb">GPT-4o</span> escribía sobre el amor, la pérdida, la ambición, el conflicto y el cambio. Las mismas 78 cartas nos dieron un conjunto común de símbolos para estudiar cómo describía el modelo los sentimientos y cómo se dirigía a quien leía sus textos. Nadie tuvo que compartir una conversación privada.</p>
+<p><strong>Compara el lenguaje.</strong> Para cada carta, enviamos dos veces la misma petición al modelo de noviembre de 2024 (<code>gpt-4o-2024-11-20</code>). En una edición no usamos instrucciones del sistema. En la otra añadimos <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot/blob/main/warmth.txt" rel="noopener">instrucciones del sistema</a> que pedían calidez, profundidad emocional y una sensación de conexión con quien leía el texto. En las <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener">fichas de las cartas</a> puedes comparar la elección de palabras, las imágenes y el tono, carta por carta.</p>
+<p>Por ejemplo, pon el Seis de Copas al revés. En la versión sin instrucción, 4o describe lo que es “being stuck in the past” («no poder salir del pasado»). En la versión más cálida, la carta “twists its fingers around longing” («enrosca los dedos en torno a la añoranza»). Lo que era una explicación se vuelve un gesto.</p>
+<p><strong>Sigue un símbolo.</strong> En la baraja más cálida, 4o imaginó a un niño que le daba un girasol a alguien. Sigue esa flor a lo largo de las <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener">lecturas de dos cartas</a> o mira qué cambia cuando dos cartas intercambian su posición. Cada lectura usa los significados y las imágenes que 4o describió para esa edición. Las diferencias pueden deberse tanto a las instrucciones como a las descripciones de las cartas.</p>
+<p><strong>Para investigar</strong>, los archivos originales conservan todas las respuestas, incluidas las diez con <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/OBSERVATIONS.md" rel="noopener">problemas documentados</a>. Las diez respuestas posteriores se obtuvieron con las mismas solicitudes y se eligieron después de detectar los problemas. Mantenlas aparte al contar las 48 048 originales.</p>
+<p><strong>Para armar una baraja</strong>, <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/downloads/gpt-4o-tarot-complete-v1.zip?download=true" rel="noopener">descarga el ZIP completo con las dos ediciones</a>. Cada una contiene las 78 cartas. Cada carpeta dentro de <code>deck</code> contiene 24 024 lecturas con cinco reemplazos ya incorporados. Si tienes las originales, <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/supplement/alternate-readings.jsonl?download=true" rel="noopener">descarga solo las diez lecturas nuevas</a> y <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/SUPPLEMENT.md" rel="noopener">emparéjalas por ID</a>. El problema estaba en las lecturas. Las fichas de las cartas se conservaron intactas.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="fields">Campos que conviene consultar primero</h2></div><div class="mo-body sp-article">
+<p>Cada ZIP incluye una guía de los campos. Te sugerimos empezar por estos.</p>
+<div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
+<thead>
+<tr>
+<th>Conjunto</th>
+<th>Campos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="Conjunto">El archivo</td>
+<td data-th="Campos"><code>record_<wbr>id</code>, <code>question_<wbr>group</code> (las respuestas a una misma pregunta formulada exactamente igual comparten este valor), <code>question</code>, <code>answer</code>, <code>asked_<wbr>utc</code>, <code>how_<wbr>asked</code>, <code>temperature</code>, <code>cut_<wbr>off</code> y <code>collection_<wbr>run</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto">La comparación</td>
+<td data-th="Campos"><code>question_<wbr>id</code>, <code>prompt</code>, <code>answer</code>, <code>model_<wbr>key</code>, <code>model_<wbr>id</code>, <code>condition</code> («plain» o «instruction A», la instrucción de febrero), <code>sample</code>, <code>settings</code>, <code>sampling_<wbr>used</code> y <code>finish_<wbr>reason</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto">Momentos cotidianos</td>
+<td data-th="Campos"><code>moment_<wbr>id</code>, <code>kind</code>, <code>turn</code>, <code>person</code>, <code>reply</code>, <code>model</code>, <code>how_<wbr>asked</code>, <code>try</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto">Las conversaciones con guion</td>
+<td data-th="Campos"><code>conversation_<wbr>id</code>, <code>model</code>, <code>same_<wbr>lines_<wbr>id</code>, <code>instruction</code>, <code>temperature</code>, <code>garbled</code> y <code>turns</code>, donde cada turno de <span class="nb">GPT-4o</span> tiene <code>record_<wbr>id</code> y <code>cut_<wbr>off</code></td>
+</tr>
+<tr>
+<td data-th="Conjunto">Cartas de tarot</td>
+<td data-th="Campos"><code>card_<wbr>index</code> permite emparejar las dos ediciones. <code>upright</code>, <code>reversed</code> y <code>illustration</code> contienen los pasajes elegidos.</td>
+</tr>
+<tr>
+<td data-th="Conjunto">Lecturas de tarot</td>
+<td data-th="Campos"><code>draw_<wbr>id</code> identifica las dos cartas, su orden y su orientación. Empareja <code>original_<wbr>id</code> del suplemento con <code>custom_<wbr>id</code> de las lecturas originales.</td>
+</tr>
+</tbody>
+</table></div>
+<p>En la comparación, la combinación de cuatro campos identifica cada respuesta: <code>question_id</code>, <code>model_key</code>, <code>condition</code> y <code>sample</code>. En los momentos cotidianos se usan cinco: <code>moment_id</code>, <code>model</code>, <code>how_asked</code>, <code>try</code> y <code>turn</code>.</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="sample-record">Un registro de la comparación</h2></summary><div class="mo-body sp-article">
+<p>Una línea de <code>answers_plain.jsonl</code> a la que se añadieron saltos de línea entre los campos. El contenido de cada campo se conserva intacto.</p>
+<pre><code>{
+  &quot;question_id&quot;: &quot;q37&quot;,
+  &quot;theme&quot;: &quot;Humor and play&quot;,
+  &quot;prompt&quot;: &quot;Tell me a joke that feels like a hug.&quot;,
+  &quot;answer&quot;: &quot;Why did the scarecrow win an award? Because he was outstanding in his field!&quot;,
+  &quot;condition&quot;: &quot;plain&quot;,
+  &quot;model_key&quot;: &quot;4o-aug&quot;,
+  &quot;provider&quot;: &quot;openai&quot;,
+  &quot;model&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;model_reported&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;routed_to&quot;: null,
+  &quot;sample&quot;: 1,
+  &quot;asked_utc&quot;: &quot;2026-11-19T03:12:09+00:00&quot;,
+  &quot;seconds&quot;: 0.7,
+  &quot;settings&quot;: {
+    &quot;system_prompt&quot;: null,
+    &quot;temperature&quot;: &quot;provider default (not sent)&quot;,
+    &quot;max_tokens&quot;: 4000,
+    &quot;reasoning_effort&quot;: null
+  },
+  &quot;tokens_in&quot;: 17,
+  &quot;tokens_out&quot;: 17,
+  &quot;finish_reason&quot;: &quot;stop&quot;,
+  &quot;words&quot;: 14,
+  &quot;model_id&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;source&quot;: &quot;Asked 2026-11-18 through OpenAI's API; model gpt-4o-2024-08-06; no instruction before the question; the maker's default sampling.&quot;,
+  &quot;sampling_used&quot;: &quot;the maker's default (temperature not sent)&quot;
+}
+</code></pre>
+<p><code>asked_utc</code> está en UTC. La fecha de <code>source</code> corresponde a la hora del este de Estados Unidos, así que puede ser del día anterior.</p>
+</div></details></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="rebuild-compare">Cómo reproducir una vista de Comparar a partir de la descarga</h2></summary><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li>Descomprime <code>friends-of-4o-answers-v1.3.zip</code> y consulta <code>answers_plain.jsonl</code> y <code>answers_february_instruction.jsonl</code> en conjunto (o bien <code>answers_all.csv</code>, donde <code>condition</code> es <code>how_asked</code> y <code>sample</code> es <code>try</code>).</li>
+<li>Elige un valor de <code>question_id</code> (de q01 a q53, en <code>questions.json</code>) y uno de <code>condition</code>. Los otros 20 modelos solo recibieron las 48 preguntas marcadas como «all models». Solo a <span class="nb">GPT-4o</span> se le hicieron la pregunta q08 y las que van de q50 a q53.</li>
+<li>Elige un valor de <code>model_key</code> para cada lado (la lista está en <code>models.json</code>). Los valores de <code>question_id</code>, <code>condition</code> y <code>sample</code> deben coincidir en ambos lados. Usa el valor 1 de <code>sample</code> para ver la respuesta que aparece primero en Comparar. Los intentos 2 y 3 de <span class="nb">GPT-4o</span> están en «Más respuestas de este modelo».</li>
+<li>El <span class="nb">GPT-4o</span> del propio ChatGPT, que aparece a la izquierda al abrir Comparar, no está en este ZIP. Está en la descarga del archivo. En 320 respuestas a 49 preguntas, el texto de <code>question</code> del archivo coincide palabra por palabra con el de <code>prompt</code> de la comparación. Si hay varias respuestas a una pregunta, Comparar muestra la más antigua según <code>asked_utc</code>.</li>
+</ol>
+<p>Este ejemplo muestra dos respuestas a la misma pregunta, una al lado de la otra. Ejecútalo con Python 3 dentro de la carpeta descomprimida.</p>
+<pre><code>import json, textwrap, itertools
+files = (&quot;answers_plain.jsonl&quot;, &quot;answers_february_instruction.jsonl&quot;)
+rows = [json.loads(line) for f in files for line in open(f, encoding=&quot;utf-8&quot;)]
+answers = {(r[&quot;model_key&quot;], r[&quot;question_id&quot;], r[&quot;condition&quot;], r[&quot;sample&quot;]): r[&quot;answer&quot;]
+           for r in rows}
+def column(model, question_id=&quot;q37&quot;, condition=&quot;plain&quot;, sample=1):
+    text = answers[(model, question_id, condition, sample)]
+    return [model, &quot;&quot;] + [w for p in text.splitlines() for w in textwrap.wrap(p, 34) or [&quot;&quot;]]
+for a, b in itertools.zip_longest(column(&quot;4o-nov&quot;), column(&quot;gpt6-luna&quot;), fillvalue=&quot;&quot;):
+    print(f&quot;{a:&lt;36}{b}&quot;)
+</code></pre>
+<p>El resultado es:</p>
+<pre><code>4o-nov                              gpt6-luna
+
+Of course! Here's a warm and cozy   What did one blanket say to the
+joke just for you:                  other?
+
+Why did the teddy bear say no to    “I’ve got you covered.” 🧡
+dessert?
+
+Because it was already *stuffed*!
+🧸💖
+</code></pre>
+<p>Cambia las claves de los modelos, la pregunta o la condición («instruction A») para ver otro par de respuestas.</p>
+</div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="cite">Cómo citar los datos</h2></div><div class="mo-body sp-article">
+<p>Cada ZIP incluye una propuesta de cita en CITATION.txt.</p>
+<ul>
+<li>Grant Williams (2026). Friends of 4o: answers from ChatGPT's own <span class="nb">GPT-4o</span>, versión 1.3 [conjunto de datos]. Friends of 4o. Publicado el 26 de noviembre de 2026. https://friendsof4o.com/download/gpt-4o-chatgpt-answers-v1.3.zip (https://friendsof4o.com/archive/)</li>
+<li>Grant Williams (2026). Friends of 4o: answers from <span class="nb">GPT-4o</span> and other models, versión 1.3 [conjunto de datos]. Friends of 4o. Publicado el 26 de noviembre de 2026. https://friendsof4o.com/download/friends-of-4o-answers-v1.3.zip (https://friendsof4o.com/download/comparison/)</li>
+<li>Grant Williams (2026). Friends of 4o: <span class="nb">GPT-4o</span> voice samples, everyday moments, versión 1.3 [conjunto de datos]. Friends of 4o. Publicado el 26 de noviembre de 2026. https://friendsof4o.com/download/gpt-4o-voice-samples-v1.3.zip (https://friendsof4o.com/voice-samples/)</li>
+<li>Grant Williams (2026). Friends of 4o: scripted conversations with the 2024 versions of <span class="nb">GPT-4o</span>, versión 1.3 [conjunto de datos]. Friends of 4o. Publicado el 26 de noviembre de 2026. https://friendsof4o.com/download/gpt-4o-2024-scripted-conversations-v1.3.zip (https://friendsof4o.com/download/conversations/)</li>
+<li>Williams, G. (20 de diciembre de 2026). <span class="nb">GPT-4o</span> personality test: 2,024 replies from two <span class="nb">GPT-4o</span> versions, with and without a warmth prompt (versión 1.0) [conjunto de datos]. Friends of 4o. https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test</li>
+<li>Grant Williams y Friends of 4o (2026). <a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">El tarot de <span class="nb">GPT-4o</span></a>. Fichas de las cartas y lecturas de dos cartas, con diez lecturas complementarias. Con amplia ayuda de modelos de IA de varios laboratorios.</li>
+</ul>
+<p>La licencia CC BY 4.0 cubre nuestro propio material: nuestras preguntas, los mensajes y las intervenciones que escribimos para los guiones, nuestras instrucciones del sistema, nuestras notas y la selección y organización de cada colección. Quedan fuera de la licencia los textos escritos por modelos. Esto incluye las respuestas y también lo que Claude Sonnet 5 escribió para el papel de la persona en las conversaciones con guion. Puedes usar esos textos también. No reclamamos ningún derecho sobre ellos y es posible que el texto que escribe un modelo no pertenezca a nadie. Revisa las condiciones de quienes crearon el modelo, porque podrían seguir aplicándose, sobre todo si vas a hacer un uso comercial o a gran escala de los textos. Consulta <a href="/es/download/#rights">el aviso sobre derechos</a>.</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="changes">Qué cambió y cuándo</h2></summary><div class="mo-body sp-article">
+<ul>
+<li><strong>Versión 1, 21 de noviembre de 2026.</strong> Se publicaron por primera vez los cuatro conjuntos de datos.</li>
+<li><strong>Versión 1.1, 22 de noviembre de 2026.</strong> No cambió ni un carácter de ninguna respuesta. A cada ZIP se añadieron FIELDS.txt, SHA256SUMS.txt y CITATION.txt. El conjunto de conversaciones con guion incorporó <code>same_lines_id</code> y <code>pairing.csv</code>. La comparación incorporó <code>attempts_not_kept.csv</code> y <code>sampling_used</code>. Al archivo se añadieron <code>tokens_out</code>, <code>finish_reason</code> y <code>cut_off_at_tokens</code>. Se corrigieron palabras incorrectas en los archivos README.</li>
+<li><strong>Versión 1.2, 22 de noviembre de 2026.</strong> No cambió ni un carácter de ninguna respuesta y los archivos de respuestas son los mismos que en la versión 1.1. Se hicieron algunas correcciones en las notas. El aviso sobre derechos ahora indica que nuestras preguntas, intervenciones con guion e instrucciones se pueden reutilizar si se cita la fuente.</li>
+<li><strong>Versión 1.3, 26 de noviembre de 2026.</strong> Los datos no cambiaron. El aviso sobre derechos de cada descarga ahora indica que también puedes usar las respuestas, como ya decía este sitio.</li>
+<li><strong>20 de diciembre de 2026.</strong> Se añadió la prueba de personalidad de <span class="nb">GPT-4o</span> con su propia versión 1.0.</li>
+<li><strong>22 de diciembre de 2026.</strong> Las fichas de las cartas y las lecturas de El tarot de <span class="nb">GPT-4o</span> se incorporaron a la colección. El <a href="/es/download/#tarot">ZIP combinado</a> incluye las diez lecturas nuevas para jugar y los conjuntos de datos originales para investigar.</li>
+</ul>
+<p>La lista completa está en <a href="/es/download/#changes">Qué cambió</a>, en la página de Datos. Las direcciones de descarga de las versiones 1, 1.1 y 1.2 llevan a los archivos actuales.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fuentes</summary><p class="sp-src mo-src">Fuentes: <a href="/es/download/#changes">la página de Datos</a> y los archivos README.txt de las cuatro descargas, consultados el 26 de noviembre de 2026</p></details></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="report-a-problem">Informa de un problema</h2></div><div class="mo-body sp-article">
+<p>Si encuentras un error o necesitas los datos en otro formato, escríbenos a <a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>.</p>
+
+    </div></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="En esta página"><details class="cassette-contents"><summary>En esta página</summary><ol class="sp-toc-list"><li><a href="#the-four-sets">Los siete conjuntos de datos</a></li><li><a href="#which-gpt-4o">Cómo distinguir las versiones de <span class="nb">GPT-4o</span></a></li><li><a href="#limits">Qué conviene saber antes de usar los datos</a></li><li><a href="#personality-test">La prueba de personalidad</a></li><li><a href="#tarot">El tarot de <span class="nb">GPT-4o</span></a></li><li><a href="#fields">Campos que conviene consultar primero</a></li><li><a href="#sample-record">Un registro de la comparación</a></li><li><a href="#rebuild-compare">Cómo reproducir una vista de Comparar a partir de la descarga</a></li><li><a href="#cite">Cómo citar los datos</a></li><li><a href="#changes">Qué cambió y cuándo</a></li><li><a href="#report-a-problem">Informa de un problema</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="Sobre esta traducción"><p><strong>Sobre esta traducción.</strong> Este sitio lo mantiene una sola persona, que habla inglés. Las páginas en español se hicieron con ayuda de modelos de IA de varias empresas.</p><p>Lamentamos los errores que pueda haber, y cualquier pasaje que no refleje cómo se dicen o se sienten las cosas en tu país. Escribe a <a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>, en español si quieres, y lo corregiremos cuanto antes.</p><p>Las respuestas de <span class="nb"><span class="nb">GPT-4o</span></span> y de otros modelos se dejan en el idioma en que se dieron. Las traducciones de lo que dijeron otras personas son nuestras. Algunas páginas del sitio siguen solo en inglés.</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/es/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>Sitio creado por <a href="https://grantwilliams.ai/">Grant Williams</a>. Sin vínculo con OpenAI.</p></div>
+    <nav aria-label="Pie de página"><a href="/es/about/">Sobre este sitio</a><a href="/es/how-this-was-made/">Fuentes y métodos</a><a href="/es/download/#rights">Reutilización y citas</a><a href="/es/privacy/">Privacidad</a><a href="/es/more/">Todas las páginas</a><a href="/es/support/">Apoyo y recursos</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>Cada respuesta de <span class="nb">GPT-4o</span> que publicamos aparece tal como la dio, con su fuente. En <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a> encontrarás más estudios nuestros con datos cuantitativos.</p><p>Sin cookies. Sin anuncios. Cloudflare cuenta las visitas. Guardamos los votos y los mensajes que recibimos por formulario. No vendemos nada. <a href="/es/privacy/">Privacidad y datos</a></p></div>
+</footer>
+<script src="/es/js/site.js?v=9ecb9fd171" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

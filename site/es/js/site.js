@@ -93,10 +93,10 @@
         if (left < 0) { box.hidden = true; continue; }   // the date has passed: the box stays hidden
         count.textContent = String(left);
         var label = box.querySelector('[data-days-label]');
-        if (label) { label.textContent = left === 1 ? 'day left' : 'days left'; }
+        if (label) { label.textContent = left === 1 ? 'día restante' : 'días restantes'; }
       } else {
-        count.textContent = left > 1 ? left + ' days left' : left === 1 ? '1 day left' : left === 0 ? 'Today'
-          : 'This date has passed';
+        count.textContent = left > 1 ? left + ' días restantes' : left === 1 ? 'Queda 1 día' : left === 0 ? 'Hoy'
+          : 'Esta fecha ya pasó';
       }
       box.hidden = false;
       count.hidden = false;
@@ -129,8 +129,8 @@
   for (var f = 0; f < forms.length; f++) { setUpForm(forms[f]); }
 
   var FORM_WORDS = {
-    suggestion: { empty: 'Please write what you need first.', done: 'Thank you. Your request was sent.' },
-    ask: { empty: 'Please write your question first.', done: 'Thank you. Your question was sent.' }
+    suggestion: { empty: 'Primero escribe qué necesitas.', done: 'Gracias. Tu solicitud se envió.' },
+    ask: { empty: 'Primero escribe tu pregunta.', done: 'Gracias. Tu pregunta se envió.' }
   };
 
   function setUpForm(formEl) {
@@ -163,7 +163,7 @@
       var sent, entry = null;
       if (kind === 'signup') {
         if (!email.value || !email.checkValidity()) {
-          say('Please enter your email address.', email);
+          say('Escribe tu correo electrónico.', email);
           return;
         }
         sent = sendSignup({ email: email.value, website: website });
@@ -174,7 +174,7 @@
           return;
         }
         if (email.value && !email.checkValidity()) {
-          say('That email address does not look right. Fix it, or leave the box empty.', email);
+          say('Ese correo electrónico no parece correcto. Corrígelo o deja la casilla vacía.', email);
           return;
         }
         entry = { text: box.value.trim(), email: email.value.trim(), website: website };
@@ -185,7 +185,7 @@
       var settle = function () { pending = false; if (button) { button.removeAttribute('aria-disabled'); } };
       sent.then(function (r) {
         if (r && r.ok) {
-          say(kind === 'signup' ? (r.message || 'You are on the list.') : FORM_WORDS[kind].done);
+          say(kind === 'signup' ? (r.message || 'Ya formas parte de la lista.') : FORM_WORDS[kind].done);
           if (entry) {
             // clear only what was sent: anything typed since stays
             if (box.value.trim() === entry.text) { box.value = ''; }
@@ -193,15 +193,15 @@
             if (trap && trap.value === entry.website) { trap.value = ''; }
           }
         } else if (r && r.reason === 'not-connected') {
-          say('This form is not connected, so nothing was sent or saved.');
+          say('Este formulario no está conectado, así que no se envió ni se guardó nada.');
         } else if (r && r.reason === 'unconfirmed') {
-          say('We could not confirm this went through.');
+          say('No pudimos confirmar que se haya enviado.');
         } else if (r && r.reason === 'closed') {
-          say('This form has closed, so nothing was sent.');
+          say('Este formulario ya cerró, así que no se envió nada.');
         } else if (r && r.reason === 'busy') {
-          say('Too many sends in the last hour, so this one was not sent. Please try again later.');
+          say('Hubo demasiados envíos en la última hora, así que este no se envió. Inténtalo de nuevo más tarde.');
         } else {
-          say('Something went wrong, and nothing was sent. Please try again in a minute.');
+          say('Algo falló y no se envió nada. Inténtalo de nuevo en un minuto.');
         }
       }).then(settle, settle);
     });
