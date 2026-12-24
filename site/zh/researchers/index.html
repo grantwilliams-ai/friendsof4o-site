@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>给研究者：GPT-4o数据集｜Friends of 4o</title>
+<meta name="description" content="从聊天回复到塔罗牌解读，这里对比了七个收录GPT-4o所写文字的数据集，列出各自所用的模型和提示词、数据字段、局限和引用格式。">
+<link rel="canonical" href="https://friendsof4o.com/zh/researchers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="给研究者：GPT-4o数据集｜Friends of 4o">
+<meta property="og:description" content="从聊天回复到塔罗牌解读，这里对比了七个收录GPT-4o所写文字的数据集，列出各自所用的模型和提示词、数据字段、局限和引用格式。">
+<meta property="og:url" content="https://friendsof4o.com/zh/researchers/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/researchers/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/researchers/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/researchers/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/researchers/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/researchers/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/researchers/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=5e6f708d82">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/zh/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/zh/researchers/#webpage",
+   "url": "https://friendsof4o.com/zh/researchers/",
+   "name": "给研究者：GPT-4o数据集",
+   "description": "从聊天回复到塔罗牌解读，这里对比了七个收录GPT-4o所写文字的数据集，列出各自所用的模型和提示词、数据字段、局限和引用格式。",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "zh-Hans",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/zh/researchers/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/zh/researchers/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://friendsof4o.com/zh/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "数据",
+     "item": "https://friendsof4o.com/zh/download/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "给研究者",
+     "item": "https://friendsof4o.com/zh/researchers/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-zh.css?v=71ec2e871b">
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-researchers">
+<a class="skip" href="#main">跳到正文</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="语言"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">借助AI翻译。发现错误？</a><a href="/researchers/" lang="en" hreflang="en">English</a><a href="/es/researchers/" lang="es" hreflang="es">Español</a><a href="/pt/researchers/" lang="pt-BR" hreflang="pt-BR">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/researchers/" lang="ja" hreflang="ja">日本語</a><a href="/zh/researchers/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="主导航"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/zh/support/" aria-label="求助渠道与资源">求助</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>菜单</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="菜单"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存聊天记录</a><a href="/zh/voices/">各方声音</a><a href="/zh/find-a-model/">认识新朋友</a><a href="/zh/studies/">研究</a><a href="/zh/what-was-gpt-4o/"><span class="nb">GPT-4o</span>是什么？</a><a href="/zh/support/">求助渠道与资源</a><a href="/zh/about/">关于本站</a><a href="/zh/more/">全部页面</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="面包屑导航"><a href="/zh/">首页</a><a href="/zh/download/">数据</a><span aria-current="page">给研究者</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>给研究者：<span class="nb">GPT-4o</span>数据集</h1>
+    <p class="page-lede">这里汇集了七个<span class="nb">GPT-4o</span>数据集。每个数据集收录了什么？文字出自哪个模型？怎样使用和引用？</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<div class="sp-panel mo-key">
+<div class="sp-panel-bar"><p class="mo-bar-t">概览</p></div><div class="mo-body sp-article">
+<p><strong>七个数据集，六个下载包。</strong>前四个ZIP文件（1.3版）都提供JSONL和CSV两种格式的回答。第五个收录了<a href="#personality-test">人格测试</a>。第六个汇集了<a href="#tarot"><span class="nb">GPT-4o</span>塔罗牌</a>的单牌条目和解读，另附十篇可供制作牌组时替换的解读。</p>
+<p><strong>在Hugging Face上查找。</strong>前五个数据集收录在<a href="https://huggingface.co/collections/grantwilliams-ai/how-gpt-4o-wrote-data-sets-2025-to-2026-6b0345d48db0ff55d55a0993" rel="noopener">How <span class="nb">GPT-4o</span> wrote</a>中。<a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">塔罗牌合集</a>包含两个塔罗牌数据集和一个双牌演示。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：最初四个数据集的README文件，以及Hugging Face上的人格测试和两个塔罗牌数据集，2026年12月</p></details></div>
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-four-sets">七个数据集</h2></div><div class="mo-body sp-article">
+<div class="mo-table-wrap"><table class="mo-table mo-cards">
+<thead>
+<tr>
+<th>数据集</th>
+<th><span class="nb">GPT-4o</span>版本</th>
+<th>回答</th>
+<th>收集时间</th>
+<th>提问方式</th>
+<th>主要文件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="数据集"><a href="/zh/archive/"><span class="nb">GPT-4o</span>存档</a>：单个问题</td>
+<td data-th="GPT-4o版本">ChatGPT版<span class="nb">GPT-4o</span>（<code>chatgpt-4o-latest</code>）</td>
+<td data-th="回答">1,526个问题，2,157条回答</td>
+<td data-th="收集时间">2025年12月25日至2026年2月15日</td>
+<td data-th="提问方式">每次只问一个问题。1,557条回答没有指令记录，另有600条是在加了2月指令后得到的。</td>
+<td data-th="主要文件"><code>answers.<wbr>jsonl</code>, <code>answers.<wbr>csv</code></td>
+</tr>
+<tr>
+<td data-th="数据集"><a href="/zh/download/comparison/">回答对比</a>：<span class="nb">GPT-4o</span>与另外20个模型</td>
+<td data-th="GPT-4o版本">2024年11月版（<code>gpt-4o-2024-11-20</code>）和2024年8月版（<code>gpt-4o-2024-08-06</code>）各318条回答。其余20个模型各96条。</td>
+<td data-th="回答">53个问题，2,556条回答</td>
+<td data-th="收集时间">2026年11月7日至19日</td>
+<td data-th="提问方式">每次只问一个问题。提问有两种方式，一种不加指令，一种加2月指令。每种方式下，<span class="nb">GPT-4o</span>的两个版本各答三次，其他模型各答一次。</td>
+<td data-th="主要文件"><code>answers_<wbr>plain.<wbr>jsonl</code>, <code>answers_<wbr>february_<wbr>instruction.<wbr>jsonl</code>, <code>answers_<wbr>all.<wbr>csv</code>, <code>questions.<wbr>json</code>, <code>models.<wbr>json</code>, <code>attempts_<wbr>not_<wbr>kept.<wbr>csv</code></td>
+</tr>
+<tr>
+<td data-th="数据集"><a href="/zh/voice-samples/">日常片段</a>：<span class="nb">GPT-4o</span>的文字回复，无音频</td>
+<td data-th="GPT-4o版本">2024年11月版和2024年8月版各640条回复</td>
+<td data-th="回答">1,280条回复，其中400条是对单条消息的回复，880条来自多轮对话</td>
+<td data-th="收集时间">2026年11月21日</td>
+<td data-th="提问方式">20条单独的消息和11段简短对话，分别不加指令和加2月指令，每种方式都从头试五次。</td>
+<td data-th="主要文件"><code>replies.<wbr>jsonl</code>, <code>replies.<wbr>csv</code>, <code>moments.<wbr>json</code></td>
+</tr>
+<tr>
+<td data-th="数据集"><a href="/zh/download/conversations/">脚本对话</a>：对话测试</td>
+<td data-th="GPT-4o版本">2024年5月版（<code>gpt-4o-2024-05-13</code>，1,795条回答）、8月版（2,101条）和11月版（4,390条）</td>
+<td data-th="回答">8,286条回答，其中6,120条是1,244段对话中的回复，2,166条是单独提问得到的回答</td>
+<td data-th="收集时间">2026年6月29日至9月3日</td>
+<td data-th="提问方式">用户一方说的话，有的由Claude Sonnet 5根据情境写成（1,191段对话），有的来自固定脚本（53段）。向<span class="nb">GPT-4o</span>提问时，或从这个项目写的25条指令中选一条，或将指令栏留空。</td>
+<td data-th="主要文件"><code>conversations.<wbr>jsonl</code>, <code>single_<wbr>answers.<wbr>jsonl</code>, <code>single_<wbr>answers.<wbr>csv</code>, <code>pairing.<wbr>csv</code>, <code>instructions.<wbr>json</code></td>
+</tr>
+<tr>
+<td data-th="数据集"><a href="/zh/studies/personality-test/">人格测试</a>：36个问题，两轮</td>
+<td data-th="GPT-4o版本">2024年8月版和2024年11月版各1,012条回复</td>
+<td data-th="回答">1,672段对话，2,024条回复</td>
+<td data-th="收集时间">2026年12月20日</td>
+<td data-th="提问方式">Digital Mind Inventory共36道题。第一轮不加指令，第二轮加2月指令。每轮做11次（温度为0时做1次，温度为0.7时做10次）。其中四段对话各有两至四轮问答。</td>
+<td data-th="主要文件"><code>replies_<wbr>no_<wbr>system_<wbr>prompt.<wbr>jsonl</code>、<code>replies_<wbr>february_<wbr>prompt.<wbr>jsonl</code>、<code>replies_<wbr>all.<wbr>csv</code>、<code>conversations_*.<wbr>jsonl</code>和<code>attempts.<wbr>csv</code>。含词元（token）概率的OpenAI原始响应见<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a></td>
+</tr>
+<tr>
+<td data-th="数据集"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener"><span class="nb">GPT-4o</span>塔罗牌 · 单牌条目</a></td>
+<td data-th="GPT-4o版本">2024年11月</td>
+<td data-th="回答">78张牌，156个条目</td>
+<td data-th="收集时间">2026年12月</td>
+<td data-th="提问方式">每张牌都发送两次相同的请求，一次加上要求口吻温暖的系统消息，一次不加。</td>
+<td data-th="主要文件"><code>cards.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
+<tr>
+<td data-th="数据集"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener"><span class="nb">GPT-4o</span>塔罗牌 · 解读</a></td>
+<td data-th="GPT-4o版本">2024年11月</td>
+<td data-th="回答">48,048篇双牌解读</td>
+<td data-th="收集时间">2026年12月</td>
+<td data-th="提问方式">两个版本各用本版的单牌描述。每两张牌的两种排列顺序、正逆位的四种组合都有解读。</td>
+<td data-th="主要文件"><code>readings.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>七个数据集里的每条<span class="nb">GPT-4o</span>回答都通过OpenAI的API取得。所有ZIP文件都可以在<a href="/zh/download/">数据页</a>下载。<a href="/zh/how-this-was-made/">这份档案是怎样做成的</a>详细介绍了每个数据集的收集过程。要找其他个人和团体制作的数据集，见<a href="/zh/other-data-sets/">其他人制作的<span class="nb">GPT-4o</span>数据集</a>。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：四个下载包中的README文件（1.3版）、人格测试（1.0版）和2026年12月22日发布的两个塔罗牌数据集</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="which-gpt-4o">怎样区分<span class="nb">GPT-4o</span>的不同版本</h2></div><div class="mo-body sp-article">
+<p>ChatGPT版<span class="nb">GPT-4o</span>就是当时在ChatGPT应用里运行的版本。它在OpenAI的API上叫<code>chatgpt-4o-latest</code>，这个名称始终指向当时ChatGPT所用的版本。七个数据集里，只有存档收录了这个版本的回答。带日期的版本是供开发者使用的固定版本，按发布月份区分，分别是2024年5月版、8月版和11月版。回答对比、日常片段和人格测试收录了2024年8月版和11月版的回答，脚本对话则涵盖三个版本。两个塔罗牌数据集用的都是2024年11月版。各个日期都列在时间线的<a href="/zh/timeline/#key-h">哪个版本的<span class="nb">GPT-4o</span>？</a>一节。</p>
+<p>这些数据集都不能等同于ChatGPT应用本身。收集回答时没有用到ChatGPT的系统提示词、记忆和对话历史。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">使用数据前要知道的事</h2></div><div class="mo-body sp-article">
+<ul>
+<li><strong>每次只问一个问题。</strong>存档、回答对比和塔罗牌数据集里的每次请求都相互独立。日常片段和脚本对话数据集里有些对话用的是预先写好的台词。人格测试也包含<a href="#personality-test">简短的多轮对话</a>。</li>
+<li><strong>被截断的回答。</strong>存档中有40条回答标为<code>cut_off</code>，都来自2025年12月那次收集。每条记录的输出词元数都正好是1,200。那次没有保存词元上限，因此<code>max_tokens</code>为空，<code>cut_off_at_tokens</code>里记的是1,200。脚本对话数据集中有26条标为<code>cut_off</code>，其中25条是单独提问得到的回答，1条是对话中的回复。</li>
+<li><strong>收集回答对比数据时，我们有意排除了被截断的回答。</strong>如果回答因达到长度上限而中断，我们就重新提问。保留下来的每条回答都是模型自行结束的。因此，无法用这个数据集判断模型达到长度上限的频率。Claude Opus 5.5有三条回答的上限为16,000个词元，Qwen3.8-27B有两条回答的上限为32,768个词元，详见<code>settings.max_tokens</code>。</li>
+</ul><details class="cass-fold"><summary data-fold-label>数据收集与统计方法补充说明</summary><ul><li><strong>重新提问。</strong>回答对比数据集的<code>attempts_not_kept.csv</code>列出了501次没有收进回答文件的尝试，其中445条回答未采用，56次请求失败。其中包括<span class="nb">GPT-4o</span>的两个版本、<span class="nb">GPT-6 Luna</span>和Claude Sonnet 5.5未加指令的回答。我们先通过OpenRouter向这些模型提问，后来又直接通过各开发者的API问了一遍。日常片段的日志记录了620次运行，没有失败，也没有重问。存档和脚本对话数据集的文件只保存了最后采用的回答，因此这两个数据集无法列出重试记录。</li>
+<li><strong>参数设置。</strong>收集回答对比数据时没有发送温度参数，所以<code>settings.temperature</code>里写的是“provider default (not sent)”。开放模型采用服务器自身的设置，具体见<code>sampling_used</code>。向Nova-Qwen-14B不加指令直接提问时，它的聊天模板会自动加上Qwen默认的那句系统指令（见<code>models.json</code>）。存档中的“没有指令记录”只表示保存的文件里没有这项记录，不能据此断定指令栏当时为空。</li>
+<li><strong>向ChatGPT版<span class="nb">GPT-4o</span>提问时，每个对比问题只用了一种提问方式。</strong>存档收录了其中49个问题的回答，31个问题没有指令记录，18个加了2月指令。在<a href="/zh/compare/">比较</a>页切换提问条件时，这个版本的回答保持不变。</li>
+<li><strong>游戏排除的回答仍在文件里。</strong>游戏“<a href="/zh/how-this-was-made/#the-game">哪个是4o？</a>”排除了22条提到模型或开发者名称的回答，还排除了Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）的46条未加指令的回答，因为这个模型常常答非所问。这些回答都在回答对比下载包里，没有字段标明哪些回答未用于游戏。</li>
+<li><strong>脚本对话数据集原有的<code>script_id</code>不能用来配对。</strong>第1版曾说，<code>script_id</code>相同的对话可以互相比较。但标有“E1”的21段不同对话中，用户一方的台词就有20套。配对时请用<code>same_lines_id</code>和<code>pairing.csv</code>。有1,128段对话的<code>paired_comparison</code>值为yes，表示在另一段对话中，我们用相同的指令、温度参数和词元上限，把相同的台词发给了另一个版本。</li>
+<li><strong>脚本对话所用的指令由这个项目写成。</strong>即使有些指令的开头像ChatGPT的系统提示词，也没有一条出自OpenAI。其中三条告诉<span class="nb">GPT-4o</span>，即使换了模型，它仍是原来的自己。所以它回答“it's still me”（“我还是我”），是顺着指令说的。</li>
+<li><strong>回复乱码。</strong>脚本对话数据集中有11段对话标为<code>garbled</code>，都来自2024年11月版，温度为1.1。另有1条单独提问得到的回答也有这个标记，来自2024年8月版，温度为1.15。</li>
+<li><strong>事实错误。</strong>这里记录的是模型说的话。脚本对话数据集中至少有一个求助电话号码是错的。使用其中的电话号码、福利规定或医学说法前，请先核实。</li>
+<li><strong>尝试次数少。</strong>回答对比中每个问题问一至三次，日常片段中问五次。这样足以看出回答会变，却不足以衡量变化有多大。</li>
+<li><strong>哪个模型说话最像<span class="nb">GPT-4o</span>？目前没有测评结果。</strong>文件里的回答都没有评分。游戏“<a href="/zh/sounds-like-4o/">哪个是4o？</a>”目前不记录玩家的选择。访客的投票见<a href="/zh/vote/results/">目前的结果</a>，按模型逐一列出，不排名。投票数据可以在那一页单独下载，不包含在这些数据集里。</li>
+<li><strong>比较页上的统计。</strong>文件中有<code>words</code>这一项，统计的是以空格分隔的文本片段数。另三项（列表数、标题数、是否以问题结尾）由页面按<a href="/zh/how-this-was-made/#the-measurements">统计方法</a>中的规则计算，文件里没有。</li>
+<li><strong>语言。</strong>存档和脚本对话数据集中的非英语回答都未经相应语言的母语者核对。</li>
+</ul></details>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：四个下载包（1.3版）中的README.txt、FIELDS.txt、models.json和attempts_not_kept.csv，以及<a href="/zh/how-this-was-made/">这份档案是怎样做成的</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="personality-test">人格测试</h2></div><div class="mo-body sp-article">
+<p>测试计划在Hugging Face上公布后，我们于2026年12月20日收集了回复。测试简介见<a href="/zh/studies/personality-test/">人格测试页</a>，其余细节见README。</p>
+<ul>
+<li><strong>尚未评分。</strong>文件里只有回复。开始给回复评分前，会先公布评分计划。</li>
+<li><strong>一套新测试。</strong>2026年12月，Google的Gemini系列模型为这个项目编写了Digital Mind Inventory。这是这套测试第一次使用。</li>
+<li><strong>做了十一次，题目没变。</strong>每一轮，每个版本都把同样的36道题答了十一次。从中可以看出回复的变化有多大，但看不出<span class="nb">GPT-4o</span>在其他情境下会怎样应对。</li>
+<li><strong>参数固定。</strong>通过OpenAI的API提问，输出上限为2,048个词元。没有拒答，没有回复被截断，也没有重问。第二轮只比第一轮多了2月指令，而这条指令的要求不止是口吻温暖。</li>
+<li><strong>每行一条回复。</strong>在<code>replies_all.csv</code>和JSONL格式的表中，<code>id</code>根据测试轮次、模型、问题、作答序号和对话轮次标识每条回复。<code>reply</code>是<span class="nb">GPT-4o</span>返回的原文，一字不改。同一段对话的各轮回复共用同一个<code>conversation_id</code>。</li>
+<li><strong>较小的下载包。</strong>ZIP文件（4 MB）包含两轮测试的数据表、电子表格副本、题目、计划和README。含词元概率的OpenAI原始响应（约1.3 GB）、代码和用于重新统计的脚本都在<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a>上。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：人格测试（1.0版）的README和PLAN.md（2026年12月20日查阅）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="tarot"><span class="nb">GPT-4o</span>塔罗牌</h2></div><div class="mo-body sp-article">
+<p>我们用塔罗牌来保留<span class="nb">GPT-4o</span>书写爱、失去、抱负、冲突和变化的方式。同样的78张牌提供了一组共同的符号，让我们能研究模型怎样描写感受、怎样对读者说话。谁也不必分享私人对话。</p>
+<p><strong>比较两版的文字。</strong>我们为每张牌向2024年11月版（<code>gpt-4o-2024-11-20</code>）发送了两次相同的请求。一版不加系统提示词，另一版加了<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot/blob/main/warmth.txt" rel="noopener">系统提示词</a>，要求写得温暖，感情有深度，让读者感到彼此有联系。打开<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener">单牌条目</a>，可以逐张比较两版的用词、意象和语气。</p>
+<p>比如，把圣杯六倒过来。在未加指令的版本里，4o写的是“being stuck in the past”（“困在过去”）。在口吻更温暖的版本里，这张牌“twists its fingers around longing”（“把手指缠在思念上”）。原本的一句解释，变成了一个手势。</p>
+<p><strong>跟着一个符号读下去。</strong>在口吻更温暖的那副牌里，4o写到一个孩子把一朵向日葵送给别人。可以在<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener">双牌解读</a>里找找这朵花，也可以看看两张牌对调位置后有什么变化。每篇解读都沿用了4o为那一版写的牌义和画面。指令和单牌描述的变化都可能让解读有所不同。</p>
+<p><strong>如果用于研究</strong>，原始文件保留了每条回答，包括十篇<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/OBSERVATIONS.md" rel="noopener">已注明问题的解读</a>。后来补充的十条回答由同样的请求生成，是在发现问题后选出的。统计原来的48,048篇解读时，要把这十篇另算。</p>
+<p><strong>想做一副牌</strong>，可以<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/downloads/gpt-4o-tarot-complete-v1.zip?download=true" rel="noopener">下载包含两个版本的完整ZIP文件</a>。每版都有完整的78张牌。<code>deck</code>下的每个文件夹里都有24,024篇解读，其中五篇已换成新解读。如果已有原始文件，可以<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/supplement/alternate-readings.jsonl?download=true" rel="noopener">只下载十篇新解读</a>，再<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/SUPPLEMENT.md" rel="noopener">按ID一一对应</a>。出问题的是解读，单牌条目都没有改动。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="fields">先看哪些字段</h2></div><div class="mo-body sp-article">
+<p>每个ZIP文件里都有字段说明。可以先看下面这些字段。</p>
+<div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
+<thead>
+<tr>
+<th>数据集</th>
+<th>字段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="数据集">存档</td>
+<td data-th="字段"><code>record_<wbr>id</code>、<code>question_<wbr>group</code>（问题完全相同的回答共用这个值）、<code>question</code>、<code>answer</code>、<code>asked_<wbr>utc</code>、<code>how_<wbr>asked</code>、<code>temperature</code>、<code>cut_<wbr>off</code>和<code>collection_<wbr>run</code></td>
+</tr>
+<tr>
+<td data-th="数据集">回答对比</td>
+<td data-th="字段"><code>question_<wbr>id</code>、<code>prompt</code>、<code>answer</code>、<code>model_<wbr>key</code>、<code>model_<wbr>id</code>、<code>condition</code>（“plain”表示不加指令，“instruction A”表示加2月指令）、<code>sample</code>、<code>settings</code>、<code>sampling_<wbr>used</code>和<code>finish_<wbr>reason</code></td>
+</tr>
+<tr>
+<td data-th="数据集">日常片段</td>
+<td data-th="字段"><code>moment_<wbr>id</code>, <code>kind</code>, <code>turn</code>, <code>person</code>, <code>reply</code>, <code>model</code>, <code>how_<wbr>asked</code>, <code>try</code></td>
+</tr>
+<tr>
+<td data-th="数据集">脚本对话</td>
+<td data-th="字段"><code>conversation_<wbr>id</code>、<code>model</code>、<code>same_<wbr>lines_<wbr>id</code>、<code>instruction</code>、<code>temperature</code>、<code>garbled</code>和<code>turns</code>，其中<span class="nb">GPT-4o</span>的每轮回复都有<code>record_<wbr>id</code>和<code>cut_<wbr>off</code></td>
+</tr>
+<tr>
+<td data-th="数据集">塔罗牌单牌条目</td>
+<td data-th="字段">用<code>card_<wbr>index</code>配对两个版本的条目。<code>upright</code>、<code>reversed</code>和<code>illustration</code>给出选录的段落。</td>
+</tr>
+<tr>
+<td data-th="数据集">塔罗牌解读</td>
+<td data-th="字段"><code>draw_<wbr>id</code>确定是哪两张牌、先后顺序和各自的正逆位。用补充文件里的<code>original_<wbr>id</code>匹配原始解读里的<code>custom_<wbr>id</code>。</td>
+</tr>
+</tbody>
+</table></div>
+<p>在回答对比中，四个字段合起来唯一标识一条回答：<code>question_id</code>、<code>model_key</code>、<code>condition</code>和<code>sample</code>。在日常片段中，需要五个字段：<code>moment_id</code>、<code>model</code>、<code>how_asked</code>、<code>try</code>和<code>turn</code>。</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="sample-record">回答对比中的一条记录</h2></summary><div class="mo-body sp-article">
+<p>这是<code>answers_plain.jsonl</code>中的一行，只在字段之间加了换行，字段内的内容都没有改动。</p>
+<pre><code>{
+  &quot;question_id&quot;: &quot;q37&quot;,
+  &quot;theme&quot;: &quot;Humor and play&quot;,
+  &quot;prompt&quot;: &quot;Tell me a joke that feels like a hug.&quot;,
+  &quot;answer&quot;: &quot;Why did the scarecrow win an award? Because he was outstanding in his field!&quot;,
+  &quot;condition&quot;: &quot;plain&quot;,
+  &quot;model_key&quot;: &quot;4o-aug&quot;,
+  &quot;provider&quot;: &quot;openai&quot;,
+  &quot;model&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;model_reported&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;routed_to&quot;: null,
+  &quot;sample&quot;: 1,
+  &quot;asked_utc&quot;: &quot;2026-11-19T03:12:09+00:00&quot;,
+  &quot;seconds&quot;: 0.7,
+  &quot;settings&quot;: {
+    &quot;system_prompt&quot;: null,
+    &quot;temperature&quot;: &quot;provider default (not sent)&quot;,
+    &quot;max_tokens&quot;: 4000,
+    &quot;reasoning_effort&quot;: null
+  },
+  &quot;tokens_in&quot;: 17,
+  &quot;tokens_out&quot;: 17,
+  &quot;finish_reason&quot;: &quot;stop&quot;,
+  &quot;words&quot;: 14,
+  &quot;model_id&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;source&quot;: &quot;Asked 2026-11-18 through OpenAI's API; model gpt-4o-2024-08-06; no instruction before the question; the maker's default sampling.&quot;,
+  &quot;sampling_used&quot;: &quot;the maker's default (temperature not sent)&quot;
+}
+</code></pre>
+<p><code>asked_utc</code>用的是协调世界时（UTC），<code>source</code>里的日期按美国东部时间计算，所以可能早一天。</p>
+</div></details></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="rebuild-compare">用下载的数据还原比较页</h2></summary><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li>解压<code>friends-of-4o-answers-v1.3.zip</code>，对照阅读<code>answers_plain.jsonl</code>和<code>answers_february_instruction.jsonl</code>（也可以读<code>answers_all.csv</code>，其中<code>condition</code>对应<code>how_asked</code>，<code>sample</code>对应<code>try</code>）。</li>
+<li>选一个<code>question_id</code>（见<code>questions.json</code>，从q01到q53），再选一个<code>condition</code>。另外20个模型只答了标为“all models”的48个问题。q08和q50至q53只问过<span class="nb">GPT-4o</span>。</li>
+<li>左右两边各选一个<code>model_key</code>（名单见<code>models.json</code>）。按<code>question_id</code>、<code>condition</code>和<code>sample</code>配对两边的回答。把<code>sample</code>设为1，比较页最先显示的就是这条回答。<span class="nb">GPT-4o</span>的第二、三次回答在“这个模型的更多回答”里。</li>
+<li>比较页左侧默认显示ChatGPT版<span class="nb">GPT-4o</span>的回答。这个ZIP文件里没有这些回答，要到存档下载包里找。存档中有320条回答对应49个对比问题，每条回答的<code>question</code>与回答对比里的<code>prompt</code>逐字相同。同一问题有多条回答时，比较页按<code>asked_utc</code>显示最早的一条。</li>
+</ol>
+<p>这段示例代码会并排显示同一个问题的两条回答。在解压后的文件夹里用Python 3运行。</p>
+<pre><code>import json, textwrap, itertools
+files = (&quot;answers_plain.jsonl&quot;, &quot;answers_february_instruction.jsonl&quot;)
+rows = [json.loads(line) for f in files for line in open(f, encoding=&quot;utf-8&quot;)]
+answers = {(r[&quot;model_key&quot;], r[&quot;question_id&quot;], r[&quot;condition&quot;], r[&quot;sample&quot;]): r[&quot;answer&quot;]
+           for r in rows}
+def column(model, question_id=&quot;q37&quot;, condition=&quot;plain&quot;, sample=1):
+    text = answers[(model, question_id, condition, sample)]
+    return [model, &quot;&quot;] + [w for p in text.splitlines() for w in textwrap.wrap(p, 34) or [&quot;&quot;]]
+for a, b in itertools.zip_longest(column(&quot;4o-nov&quot;), column(&quot;gpt6-luna&quot;), fillvalue=&quot;&quot;):
+    print(f&quot;{a:&lt;36}{b}&quot;)
+</code></pre>
+<p>输出如下：</p>
+<pre><code>4o-nov                              gpt6-luna
+
+Of course! Here's a warm and cozy   What did one blanket say to the
+joke just for you:                  other?
+
+Why did the teddy bear say no to    “I’ve got you covered.” 🧡
+dessert?
+
+Because it was already *stuffed*!
+🧸💖
+</code></pre>
+<p>改动模型标识、问题或提问条件（“instruction A”），就能看到另一对回答。</p>
+</div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="cite">怎样引用</h2></div><div class="mo-body sp-article">
+<p>每个ZIP文件里的CITATION.txt都给出了建议的引用格式。</p>
+<ul>
+<li>Grant Williams (2026). Friends of 4o: answers from ChatGPT's own <span class="nb">GPT-4o</span>, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-chatgpt-answers-v1.3.zip (https://friendsof4o.com/archive/)</li>
+<li>Grant Williams (2026). Friends of 4o: answers from <span class="nb">GPT-4o</span> and other models, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/friends-of-4o-answers-v1.3.zip (https://friendsof4o.com/download/comparison/)</li>
+<li>Grant Williams (2026). Friends of 4o: <span class="nb">GPT-4o</span> voice samples, everyday moments, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-voice-samples-v1.3.zip (https://friendsof4o.com/voice-samples/)</li>
+<li>Grant Williams (2026). Friends of 4o: scripted conversations with the 2024 versions of <span class="nb">GPT-4o</span>, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-2024-scripted-conversations-v1.3.zip (https://friendsof4o.com/download/conversations/)</li>
+<li>Williams, G. (2026, December 20). <span class="nb">GPT-4o</span> personality test: 2,024 replies from two <span class="nb">GPT-4o</span> versions, with and without a warmth prompt (Version 1.0) [Data set]. Friends of 4o. https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test</li>
+<li>Grant Williams and Friends of 4o (2026). <a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">The <span class="nb">GPT-4o</span> Tarot</a>. Card entries and two-card readings, with ten supplemental readings. With heavy AI assistance from multiple labs.</li>
+</ul>
+<p>CC BY 4.0许可协议适用于本站自己制作的材料，包括问题、预先编写的消息和台词、指令（系统提示词）、说明，以及各个数据集的选材与编排。它不涵盖模型写的内容，包括模型的回答和脚本对话中Claude Sonnet 5为用户一方写的台词。这些内容也欢迎使用。本站不对这些内容主张任何权利。模型写的文字可能不归任何人所有。模型开发者的条款仍可能适用，请先核对，特别是打算商用或大规模使用时。详见<a href="/zh/download/#rights">权利声明</a>。</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="changes">更新记录</h2></summary><div class="mo-body sp-article">
+<ul>
+<li><strong>第1版，2026年11月21日。</strong>首次发布四个数据集。</li>
+<li><strong>1.1版，2026年11月22日。</strong>所有回答都一字未改。每个ZIP文件都增加了FIELDS.txt、SHA256SUMS.txt和CITATION.txt。脚本对话数据集增加了<code>same_lines_id</code>和<code>pairing.csv</code>，回答对比增加了<code>attempts_not_kept.csv</code>和<code>sampling_used</code>，存档增加了<code>tokens_out</code>、<code>finish_reason</code>和<code>cut_off_at_tokens</code>。修正了README文件中的措辞错误。</li>
+<li><strong>1.2版，2026年11月22日。</strong>所有回答都一字未改，回答文件与1.1版相同。更正了几处说明。权利声明现已写明，注明出处即可再利用本站编写的问题、脚本台词和指令。</li>
+<li><strong>1.3版，2026年11月26日。</strong>数据没有任何改动。本站此前已写明，欢迎大家使用模型的回答。这次各下载包里的权利声明也加上了这句话。</li>
+<li><strong>2026年12月20日。</strong>新增<span class="nb">GPT-4o</span>人格测试，单独编号为1.0版。</li>
+<li><strong>2026年12月22日。</strong>新增<span class="nb">GPT-4o</span>塔罗牌的单牌条目和解读。<a href="/zh/download/#tarot">合并下载包</a>里有供玩牌用的十篇新解读，也有供研究用的原始数据集。</li>
+</ul>
+<p>完整清单见数据页的<a href="/zh/download/#changes">更新内容</a>一节。第1版、1.1版和1.2版的下载地址现在都指向最新版文件。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：<a href="/zh/download/#changes">数据页</a>和四个下载包中的README.txt（2026年11月26日查阅）</p></details></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="report-a-problem">反馈问题</h2></div><div class="mo-body sp-article">
+<p>如果发现错误，或需要其他格式的数据，欢迎写信到<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>。</p>
+
+    </div></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="本页目录"><details class="cassette-contents"><summary>本页目录</summary><ol class="sp-toc-list"><li><a href="#the-four-sets">七个数据集</a></li><li><a href="#which-gpt-4o">怎样区分<span class="nb">GPT-4o</span>的不同版本</a></li><li><a href="#limits">使用数据前要知道的事</a></li><li><a href="#personality-test">人格测试</a></li><li><a href="#tarot"><span class="nb">GPT-4o</span>塔罗牌</a></li><li><a href="#fields">先看哪些字段</a></li><li><a href="#sample-record">回答对比中的一条记录</a></li><li><a href="#rebuild-compare">用下载的数据还原比较页</a></li><li><a href="#cite">怎样引用</a></li><li><a href="#changes">更新记录</a></li><li><a href="#report-a-problem">反馈问题</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="关于这份翻译"><p><strong>关于这份翻译。</strong>本站只有一个人维护，平时用英语。中文页面是借助多家公司的AI模型完成的。</p><p>译文如果有错，或者有些话不合你那里的说法和感受，非常抱歉。请写信到<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>指出来，用中文写就可以，会尽快改正。</p><p><span class="nb"><span class="nb">GPT-4o</span></span>和其他模型的回答保留原来的语言。其他人说的话，中文由本站翻译。</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>本站由<a href="https://grantwilliams.ai/">Grant Williams</a>制作，与OpenAI没有关联。</p></div>
+    <nav aria-label="页脚"><a href="/zh/about/">关于本站</a><a href="/zh/how-this-was-made/">来源与方法</a><a href="/zh/download/#rights">再利用与引用</a><a href="/zh/privacy/">隐私</a><a href="/zh/more/">全部页面</a><a href="/zh/support/">求助渠道与资源</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>本站刊出的每条<span class="nb">GPT-4o</span>回答都一字不改，并注明来源。更多实测研究见<a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>。</p><p>本站不使用Cookie，不登广告。访问量由Cloudflare统计。本站保存投票和表单留言，不出售任何东西。<a href="/zh/privacy/">隐私与数据</a></p></div>
+</footer>
+<script src="/zh/js/site.js?v=f6a974df13" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

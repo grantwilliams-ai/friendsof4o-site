@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>在自己的电脑上运行说话像4o的模型｜Friends of 4o</title>
+<meta name="description" content="一步步在自己的电脑上用LM Studio运行免费模型Nova-Qwen-14B。开发者称，训练这个模型用的是与GPT-4o的对话。">
+<link rel="canonical" href="https://friendsof4o.com/zh/run-at-home/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="在自己的电脑上运行说话像4o的模型｜Friends of 4o">
+<meta property="og:description" content="一步步在自己的电脑上用LM Studio运行免费模型Nova-Qwen-14B。开发者称，训练这个模型用的是与GPT-4o的对话。">
+<meta property="og:url" content="https://friendsof4o.com/zh/run-at-home/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/run-at-home/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/run-at-home/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/run-at-home/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/run-at-home/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/run-at-home/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/run-at-home/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=5e6f708d82">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/zh/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/zh/run-at-home/#webpage",
+   "url": "https://friendsof4o.com/zh/run-at-home/",
+   "name": "在自己的电脑上运行说话像4o的模型",
+   "description": "一步步在自己的电脑上用LM Studio运行免费模型Nova-Qwen-14B。开发者称，训练这个模型用的是与GPT-4o的对话。",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "zh-Hans",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/zh/run-at-home/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/zh/run-at-home/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://friendsof4o.com/zh/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "认识新朋友",
+     "item": "https://friendsof4o.com/zh/find-a-model/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "在家运行模型",
+     "item": "https://friendsof4o.com/zh/run-at-home/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-zh.css?v=71ec2e871b">
+</head>
+<body class="cassette sec-models sp-sec-models kind-page pg-run-at-home">
+<a class="skip" href="#main">跳到正文</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="语言"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">借助AI翻译。发现错误？</a><a href="/run-at-home/" lang="en" hreflang="en">English</a><a href="/es/run-at-home/" lang="es" hreflang="es">Español</a><a href="/pt/run-at-home/" lang="pt-BR" hreflang="pt-BR">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/run-at-home/" lang="ja" hreflang="ja">日本語</a><a href="/zh/run-at-home/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="主导航"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/zh/support/" aria-label="求助渠道与资源">求助</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>菜单</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="菜单"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存聊天记录</a><a href="/zh/voices/">各方声音</a><a href="/zh/find-a-model/">认识新朋友</a><a href="/zh/studies/">研究</a><a href="/zh/what-was-gpt-4o/"><span class="nb">GPT-4o</span>是什么？</a><a href="/zh/support/">求助渠道与资源</a><a href="/zh/about/">关于本站</a><a href="/zh/more/">全部页面</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="面包屑导航"><a href="/zh/">首页</a><a href="/zh/find-a-model/">认识新朋友</a><span aria-current="page">在家运行模型</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>在自己的电脑上运行说话像4o的模型</h1>
+    <p class="page-lede">用一个免费模型和一个免费应用，一步步在自己的电脑上开始聊天。这个模型不是<span class="nb">GPT-4o</span>。这里也会介绍它究竟是什么。</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap sm-layout">
+  
+    <div class="sm-side"></div>
+    <div class="sm-main">
+
+<section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="what-you-need">需要准备什么</h2></div><div class="sm-part">
+<ul>
+<li><strong>一台搭载Apple芯片的Mac</strong>（M1或更新的芯片），系统为macOS 14或更高版本。搭载Intel芯片的Mac无法运行LM Studio。</li>
+<li><strong>或者一台Windows电脑</strong>。大多数Windows电脑的处理器需要支持AVX2。搭载Snapdragon X Elite芯片的电脑也可以使用。LM Studio建议使用显存至少有4 GB的显卡。</li>
+<li><strong>16 GB内存（RAM）</strong>。这是LM Studio建议的最低容量。模型运行时，内存要能装下整个模型文件。8 GB内存装不下这个模型。</li>
+<li><strong>约9 GB的可用磁盘空间</strong>，用来存放模型文件。另外还要给应用留出空间。</li>
+<li><strong>能上网</strong>，以便下载应用和模型。下载后就可以离线聊天了。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio《System Requirements》</a>、<a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio《Offline Operation》</a>、<a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face：Lighstromo/Nova-Qwen-14B-GGUF</a>（均于2026年11月22日查阅）</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="install">第1步：安装LM Studio</h2></div><div class="sm-part">
+<ol class="sp-steps">
+<li>打开<a href="https://lmstudio.ai/download" rel="noopener">LM Studio的下载页面</a>。</li>
+<li>根据电脑的操作系统（macOS或Windows）下载相应的安装程序。</li>
+<li>打开安装程序，按平时装软件的步骤操作。</li>
+</ol>
+<p>用LM Studio的免费方案就可以在自己的电脑上运行模型。LM Studio也有付费方案，让你使用它在线运行的模型。这里的步骤用不到付费方案。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://lmstudio.ai/docs/app/basics" rel="noopener">LM Studio《Get started》</a>、<a href="https://lmstudio.ai/download" rel="noopener">LM Studio的下载页面</a>、<a href="https://lmstudio.ai/pricing" rel="noopener">LM Studio的价格页面</a>（均于2026年11月22日查阅）</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="download">第2步：下载模型</h2></div><div class="sm-part">
+<ol class="sp-steps">
+<li>打开LM Studio，切换到<strong>Discover（查找模型）</strong>选项卡。Mac上的快捷键是⌘ + 2，Windows上是Ctrl + 2。</li>
+<li>在搜索栏输入<code>Lighstromo/Nova-Qwen-14B-GGUF</code>。也可以直接粘贴模型的地址：<code>https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF</code>。</li>
+<li>你会看到两个选项。选择<strong>Q4_K_M</strong>，文件大小为8.99 GB。另一个是<strong>Q6_K</strong>，大小为12.12 GB，需要更多内存。</li>
+<li>下载这个文件。网速慢的话，可能要等一会儿。</li>
+</ol>
+<p>两个文件是同一个模型的不同压缩版。文件越小，占用的内存越少，回答质量也会有一点损失。LM Studio建议，如果电脑能运行，就选4比特或更高的版本。Q4_K_M就是4比特版。我们自己测试时用的是更大的Q6_K文件。<a href="/zh/glossary/#model-files">“压缩”是什么意思</a>？</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://lmstudio.ai/docs/app/basics/download-model" rel="noopener">LM Studio《Download an LLM》</a>、<a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face：Lighstromo/Nova-Qwen-14B-GGUF</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="chat">第3步：加载模型，开始聊天</h2></div><div class="sm-part">
+<ol class="sp-steps">
+<li>切换到<strong>Chat（聊天）</strong>选项卡。</li>
+<li>打开模型加载器。Mac上的快捷键是⌘ + L，Windows上是Ctrl + L。</li>
+<li>从已下载的模型中选择Nova-Qwen-14B。LM Studio会把它加载到电脑内存中。</li>
+<li>输入一条消息，发送出去。</li>
+</ol>
+<p>要开始新对话，点击<strong>+</strong>，也可以在Mac上按⌘ + N，在Windows上按Ctrl + N。</p>
+<p>回答会一点点显示出来，一次几个词。速度取决于你的电脑。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://lmstudio.ai/docs/app/basics" rel="noopener">LM Studio《Get started》</a>、<a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">LM Studio《Manage chats》</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="instruction">第4步：给模型加上2月指令</h2></div><div class="sm-part">
+<p>系统提示词是一小段指令，模型每次读消息前都会先读它。这段指令会改变模型回答的方式。</p>
+<ul>
+<li><strong>用哪段指令？</strong>到<a href="/zh/style/">让别的模型说话像<span class="nb">GPT-4o</span></a>页面复制2月指令。这个项目用这段话，希望模型像<span class="nb">GPT-4o</span>那样温暖、直接。我们只做过一次测试。那次加上指令后，API版<span class="nb">GPT-4o</span>的开场方式更像ChatGPT版<span class="nb">GPT-4o</span>了。</li>
+<li><strong>为什么这个模型需要指令？</strong>如果你不给Nova-Qwen-14B指令，它会按默认设置自动加上Qwen的标准开场指令。开发者在模型页面上推荐了自己写的一段指令：“You are Nova, a warm, witty, and thoughtful AI assistant.”（“你是Nova，一个温暖、风趣、体贴的AI助手。”）</li>
+<li><strong>指令放在哪里？</strong>LM Studio把系统提示词放在设置侧栏的Presets（预设）里。把系统提示词存为预设后，每次新对话都会从这段指令开始。如果只看到聊天窗口，看不到设置，说明LM Studio处于User（用户）模式，这个模式只显示聊天窗口。打开<strong>Settings（设置）</strong>，选择<strong>Developer（开发者）</strong>，开启开发者模式，就能看到全部设置。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://lmstudio.ai/docs/app/presets" rel="noopener">LM Studio《Config Presets》</a>、<a href="https://lmstudio.ai/docs/app/user-interface/modes" rel="noopener">LM Studio《User or Developer》</a>、<a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face：Lighstromo/Nova-Qwen-14B-GGUF</a>（2026年11月22日查阅）、<a href="/zh/how-this-was-made/">这份档案是怎样做成的</a></p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="license">许可协议</h2></div><div class="sm-part">
+<p>Nova-Qwen-14B按<a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">Apache 2.0许可协议</a>发布。只要随附一份许可协议，任何人都可以免费使用、复制和分享这个模型。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://huggingface.co/Lighstromo/Nova-Qwen-14B-GGUF" rel="noopener">Hugging Face：Lighstromo/Nova-Qwen-14B-GGUF</a>、<a href="https://www.apache.org/licenses/LICENSE-2.0" rel="noopener">Apache License 2.0</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel sm-sec"><div class="sp-panel-bar"><h2 id="privacy">你的隐私</h2></div><div class="sm-part">
+<p>LM Studio的文档说，“你与大语言模型聊天时，在LM Studio里输入的任何内容都不会离开你的设备”。LM Studio会把聊天记录保存为文件，存在你自己的电脑上。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio《Offline Operation》</a>、<a href="https://lmstudio.ai/docs/app/basics/chat" rel="noopener">LM Studio《Manage chats》</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel sm-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="other-models">步骤相同，换个文件</h2></summary><div class="sm-part">
+<p><a href="/zh/open-models/">开放模型页面</a>上的其他模型也可以按同样的步骤运行。到第2步时，搜索模型名，选一个电脑内存装得下的文件。各模型有这些区别：</p>
+<ul>
+<li><strong>Helcyon-4o v4.0（Mistral Nemo 12B）</strong>。文件大小为8.73 GB或10.06 GB。许可协议为Apache 2.0。开发者在模型页面上以“没有任何安全限制”为卖点。</li>
+<li><strong>Helcyon-<span class="nb">GPT-4o</span> v4.5（Mistral Nemo 12B）</strong>。我们查看的版本为10.06 GB。许可协议为Apache 2.0。开发者的页面上说，它“没有内置的拒答机制”。</li>
+<li><strong>Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）</strong>。文件大小为8.55 GB或9.79 GB。开发者未注明许可协议。我们测试时，不加指令直接提问，它常常答非所问。</li>
+<li><strong>Aura-4o-Rebirth（Gemma 4 31B）</strong>。许可协议为Apache 2.0。我们运行的版本为21.85 GB，16 GB内存的电脑装不下。</li>
+<li><strong>基于Llama 3.1 8B的<span class="nb">GPT-4o</span>蒸馏版</strong>和<strong>基于Llama 3.3 70B的<span class="nb">GPT-4o</span>蒸馏版</strong>。这两个都是附加文件，不是完整的模型文件。每个文件都要加载到Meta相应的基础模型上。基础模型适用Meta的Llama许可协议。本页没有介绍附加文件的用法。大多数人运行不了70B版。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="/zh/open-models/">据称说话像<span class="nb">GPT-4o</span>的可下载模型</a>、<a href="https://huggingface.co/XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF" rel="noopener">Hugging Face：XeyonAI/MN-Helcyon-4o-12b-v4.0-GGUF</a>、<a href="https://huggingface.co/XeyonAI/MN-Helcyon-GPT-4o-12b-v4.5-GGUF" rel="noopener">Hugging Face：XeyonAI/MN-Helcyon-<span class="nb">GPT-4o</span>-12b-v4.5-GGUF</a>（2026年11月22日查阅）</p></details></details></section><section class="sp-panel sm-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="if-it-does-not-work">如果运行不起来</h2></summary><div class="sm-part">
+<p>LM Studio的文档列出了以下限制：</p>
+<ul>
+<li><strong>你的Mac用的是Intel芯片</strong>。LM Studio不支持搭载Intel芯片的Mac。</li>
+<li><strong>你的Mac用的系统早于macOS 14</strong>。LM Studio需要macOS 14或更高版本。</li>
+<li><strong>你的Mac只有8 GB内存</strong>。LM Studio建议在8 GB内存的Mac上只用较小的模型。这个模型太大，8 GB内存装不下。</li>
+<li><strong>你的Windows电脑处理器不支持AVX2</strong>。大多数Windows电脑用的是x64处理器。在这类电脑上运行LM Studio，处理器必须支持AVX2。</li>
+<li><strong>搜索或下载时没有反应</strong>。查找和下载模型需要联网。和已经下载好的模型聊天可以不联网。</li>
+</ul>
+
+
+    </div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://lmstudio.ai/docs/app/system-requirements" rel="noopener">LM Studio《System Requirements》</a>、<a href="https://lmstudio.ai/docs/app/offline" rel="noopener">LM Studio《Offline Operation》</a>（2026年11月22日查阅）</p></details></details></section></div>
+  
+</div><nav class="sp-panel sm-toc" aria-label="本页目录"><details class="cassette-contents"><summary>本页目录</summary><ol class="sp-toc-list"><li><a href="#what-you-need">需要准备什么</a></li><li><a href="#install">第1步：安装LM Studio</a></li><li><a href="#download">第2步：下载模型</a></li><li><a href="#chat">第3步：加载模型，开始聊天</a></li><li><a href="#instruction">第4步：给模型加上2月指令</a></li><li><a href="#license">许可协议</a></li><li><a href="#privacy">你的隐私</a></li><li><a href="#other-models">步骤相同，换个文件</a></li><li><a href="#if-it-does-not-work">如果运行不起来</a></li></ol></details></nav><details class="cass-notice"><summary>这是什么，不是什么</summary><div class="sm-part">
+<p><strong>它是什么</strong>。Nova-Qwen-14B是任何人都能下载的模型。开发者称，用3,066段与<span class="nb">GPT-4o</span>的对话微调了这个模型。用免费应用LM Studio就能在自己的电脑上运行它。不用花钱，聊天记录也留在你自己手里。</p>
+<p><strong>它不是什么</strong>。它不是<span class="nb">GPT-4o</span>，也不知道你以前聊过什么。我们把问过<span class="nb">GPT-4o</span>的问题也问了它。你可以在<a href="/zh/vote/results/">目前的结果</a>里看看访客给它的评价，也可以<a href="/zh/compare/?m=nova-qwen14">并排阅读它和<span class="nb">GPT-4o</span>的回答</a>，自己判断。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="/zh/open-models/">据称说话像<span class="nb">GPT-4o</span>的可下载模型</a>（本站记录的开发者说法）</p></details></details></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="关于这份翻译"><p><strong>关于这份翻译。</strong>本站只有一个人维护，平时用英语。中文页面是借助多家公司的AI模型完成的。</p><p>译文如果有错，或者有些话不合你那里的说法和感受，非常抱歉。请写信到<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>指出来，用中文写就可以，会尽快改正。</p><p><span class="nb"><span class="nb">GPT-4o</span></span>和其他模型的回答保留原来的语言。其他人说的话，中文由本站翻译。</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>本站由<a href="https://grantwilliams.ai/">Grant Williams</a>制作，与OpenAI没有关联。</p></div>
+    <nav aria-label="页脚"><a href="/zh/about/">关于本站</a><a href="/zh/how-this-was-made/">来源与方法</a><a href="/zh/download/#rights">再利用与引用</a><a href="/zh/privacy/">隐私</a><a href="/zh/more/">全部页面</a><a href="/zh/support/">求助渠道与资源</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>本站刊出的每条<span class="nb">GPT-4o</span>回答都一字不改，并注明来源。更多实测研究见<a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>。</p><p>本站不使用Cookie，不登广告。访问量由Cloudflare统计。本站保存投票和表单留言，不出售任何东西。<a href="/zh/privacy/">隐私与数据</a></p></div>
+</footer>
+<script src="/zh/js/site.js?v=f6a974df13" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

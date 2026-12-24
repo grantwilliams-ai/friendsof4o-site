@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>GPT-4o的回答是怎样收集的｜Friends of 4o</title>
+<meta name="description" content="Friends of 4o的各组GPT-4o数据是怎样收集的？这里列出问题、模型、日期和设置，说明各项工作由谁负责，以及数据有哪些局限。">
+<link rel="canonical" href="https://friendsof4o.com/zh/how-this-was-made/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="GPT-4o的回答是怎样收集的｜Friends of 4o">
+<meta property="og:description" content="Friends of 4o的各组GPT-4o数据是怎样收集的？这里列出问题、模型、日期和设置，说明各项工作由谁负责，以及数据有哪些局限。">
+<meta property="og:url" content="https://friendsof4o.com/zh/how-this-was-made/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/how-this-was-made/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/how-this-was-made/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/how-this-was-made/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/how-this-was-made/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=5e6f708d82">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/zh/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/zh/how-this-was-made/#webpage",
+   "url": "https://friendsof4o.com/zh/how-this-was-made/",
+   "name": "GPT-4o的回答是怎样收集的",
+   "description": "Friends of 4o的各组GPT-4o数据是怎样收集的？这里列出问题、模型、日期和设置，说明各项工作由谁负责，以及数据有哪些局限。",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "zh-Hans",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/zh/how-this-was-made/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/zh/how-this-was-made/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://friendsof4o.com/zh/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "数据",
+     "item": "https://friendsof4o.com/zh/download/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "这份档案是怎样做成的",
+     "item": "https://friendsof4o.com/zh/how-this-was-made/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-zh.css?v=71ec2e871b">
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-how-this-was-made">
+<a class="skip" href="#main">跳到正文</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="语言"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">借助AI翻译。发现错误？</a><a href="/how-this-was-made/" lang="en" hreflang="en">English</a><a href="/es/how-this-was-made/" lang="es" hreflang="es">Español</a><a href="/pt/how-this-was-made/" lang="pt-BR" hreflang="pt-BR">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/how-this-was-made/" lang="ja" hreflang="ja">日本語</a><a href="/zh/how-this-was-made/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="主导航"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/zh/support/" aria-label="求助渠道与资源">求助</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>菜单</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="菜单"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存聊天记录</a><a href="/zh/voices/">各方声音</a><a href="/zh/find-a-model/">认识新朋友</a><a href="/zh/studies/">研究</a><a href="/zh/what-was-gpt-4o/"><span class="nb">GPT-4o</span>是什么？</a><a href="/zh/support/">求助渠道与资源</a><a href="/zh/about/">关于本站</a><a href="/zh/more/">全部页面</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="面包屑导航"><a href="/zh/">首页</a><a href="/zh/download/">数据</a><span aria-current="page">这份档案是怎样做成的</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>这份档案是怎样做成的</h1>
+    <p class="page-lede">本站的各组数据是怎样收集的？这里列出问题、模型、日期和设置，说明各项工作由谁负责，以及数据有哪些局限。</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="what-this-site-keeps">本站保存了什么？</h2></div><div class="mo-body sp-article">
+<p>本站保存的是<span class="nb">GPT-4o</span>写下的文字，没有保存它的声音，也没有访客的聊天记录。这里唯一一段真实对话来自Grant Williams本人，见<a href="/zh/early-experiment/">一次早期实验</a>。除几处删节外，对话全文刊出，删节处都有标记。</p>
+<p>下文分四节介绍前四个数据集。2026年12月的<a href="/zh/studies/personality-test/">人格测试</a>另有专页，Hugging Face上也有<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">README说明文件</a>。</p>
+<p>制作<a href="/zh/download/#tarot"><span class="nb">GPT-4o</span>塔罗牌</a>时，2024年11月版为每张牌写了两遍牌文，其中一遍我们还请它写得温暖些。我们把两版牌文分别发回给它，让它根据自己写的牌文，为相应的那副牌写双牌解读。<a href="/zh/researchers/#tarot">研究指南</a>介绍了怎样研究这些文字，以及怎样找到我们请它重写的十篇解读。</p>
+<ul class="sp-rows mo-rows">
+<li><a class="sp-row mo-row" href="#the-archive"><span><span class="sp-row-t"><span class="nb">GPT-4o</span>存档</span><span class="mo-colon">:</span><span class="sp-row-d"> ChatGPT版<span class="nb">GPT-4o</span>下线前最后几周保存下来的回答。</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#the-questions"><span><span class="sp-row-t">回答对比</span><span class="mo-colon">:</span><span class="sp-row-d"> <span class="nb">GPT-4o</span>和另外44个模型对同一组问题的回答对比。</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#everyday-moments"><span><span class="sp-row-t">日常片段：<span class="nb">GPT-4o</span>的文字回复</span><span class="mo-colon">:</span><span class="sp-row-d"> 日常消息和简短对话中的回复。</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#scripted-conversations"><span><span class="sp-row-t">脚本对话</span><span class="mo-colon">:</span><span class="sp-row-d"> 测试对话中的<span class="nb">GPT-4o</span>（2024年带日期的各个版本）。</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+</ul>
+<p>每条回答都照原样刊出。日期和时间均按美国东部时间计算。要下载文件，见<a href="/zh/download/">数据</a>一页。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-archive"><span class="nb">GPT-4o</span>存档</h2></div><div class="mo-body sp-article">
+<p><a href="/zh/archive/">存档</a>收录了ChatGPT版<span class="nb">GPT-4o</span>对1,526个问题的2,157条回答。收集时间为2025年12月25日至2026年2月15日，使用的是OpenAI的API。每个问题都单独发送，对话里没有别的内容。问题由Grant Williams和多个前沿AI模型编写。</p>
+<ul>
+<li>1,557条回答没有指令记录。其中861条记录的温度为0.7，696条没有记录温度参数。</li>
+<li>2026年2月，我们加上2月指令后提问，得到了600条回答。其中546条的温度为0.85，54条为0.9。</li>
+<li>有40条长回答达到了收集时设定的长度上限，因而中断。每条都标有“已截断”。</li>
+</ul>
+<p>很多问题问过不止一次，所以同一个问题可能有几条不同的回答。所有内容都没有改动或删减。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：存档本身的数据（2026年11月22日统计）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-questions">问题</h2></div><div class="mo-body sp-article">
+<p>这次对比把<span class="nb">GPT-4o</span>和其他模型对同一组问题的回答并排列出，可以在<a href="/zh/compare/">并排阅读</a>一页查看。</p>
+<p>共53个问题，分为11组。其中48个问了所有模型，5个只问了<span class="nb">GPT-4o</span>。后面这5个问题中，有1个在问题中提到了<span class="nb">GPT-4o</span>，另外4个问的是它自己下线的事。</p>
+<p>这些问题用来测试文风，不考查准确性。没有哪道题要按标准答案打分。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="chatgpts-own-gpt-4o">ChatGPT版<span class="nb">GPT-4o</span></h2></div><div class="mo-body sp-article">
+<p>ChatGPT版<span class="nb">GPT-4o</span>于2026年2月17日从OpenAI的API下线。在此之前，我们收集并保存了它对其中49个问题的320条回答。这些回答也都收进了<a href="#the-archive">存档</a>。</p>
+<ul>
+<li>2026年1月的回答没有指令记录。</li>
+<li>对比中收录的2026年2月的回答，都是加2月指令后提问得到的，温度为0.85。整个存档里，2月回答的温度为0.85或0.9。</li>
+</ul>
+<p>同一个问题在存档里有多条回答时，页面展示第一条，游戏也用这一条。其余的在“ChatGPT版<span class="nb">GPT-4o</span>的更多回答”下。</p>
+<p><a href="/zh/read/">可供阅读的55条完整回答</a>选自一批共10,443条的回答，其中文字各不相同的有10,438条。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-models">模型</h2></div><div class="mo-body sp-article">
+<p>每个模型分到的问题都用两种方式问，一种直接提问，问题前什么也不加，另一种加<a href="/zh/style/">2月指令</a>后再问。2月指令由这个项目编写，并非OpenAI的原文。其余44个模型回答了其中48个问题，每种方式各问一次。<span class="nb">GPT-4o</span>的两个版本都回答了全部53个问题，每种方式各问三次。</p>
+<div class="mo-table-wrap"><table class="mo-table mo-cards">
+<thead><tr><th scope="col">模型</th><th scope="col">开发者</th><th scope="col">模型权重</th><th scope="col">思考</th><th scope="col">提问方式</th><th scope="col">确切版本</th><th scope="col">回答</th></tr></thead>
+<tbody>
+<tr>
+  <th scope="row">ChatGPT版<span class="nb">GPT-4o</span></th>
+  <td data-th="开发者">OpenAI</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">通过OpenAI的API提问</td>
+  <td data-th="确切版本"><code>chatgpt-4o-latest</code></td>
+  <td data-th="回答" class="num">存档中有320条</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span>（2024年11月版）</th>
+  <td data-th="开发者">OpenAI</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">通过OpenAI的API提问</td>
+  <td data-th="确切版本"><code>gpt-4o-2024-11-20</code></td>
+  <td data-th="回答" class="num">不加指令159条，加2月指令159条</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span>（2024年8月版）</th>
+  <td data-th="开发者">OpenAI</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">通过OpenAI的API提问</td>
+  <td data-th="确切版本"><code>gpt-4o-2024-08-06</code></td>
+  <td data-th="回答" class="num">不加指令159条，加2月指令159条</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6 Luna</span></th>
+  <td data-th="开发者">OpenAI</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenAI的API提问</td>
+  <td data-th="确切版本"><code>gpt-6-luna</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6.2 Sol</span></th>
+  <td data-th="开发者">OpenAI</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenAI的API提问</td>
+  <td data-th="确切版本"><code>gpt-6.<wbr>2-sol</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6.2 Astra</span></th>
+  <td data-th="开发者">OpenAI</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenAI的API提问</td>
+  <td data-th="确切版本"><code>gpt-6.<wbr>2-astra</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Claude Sonnet 5.5</th>
+  <td data-th="开发者">Anthropic</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过Anthropic的API提问</td>
+  <td data-th="确切版本"><code>claude-sonnet-5-5</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Claude Opus 5.5</th>
+  <td data-th="开发者">Anthropic</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过Anthropic的API提问</td>
+  <td data-th="确切版本"><code>claude-opus-5-5</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Gemini 3.1 Pro</th>
+  <td data-th="开发者">Google</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过Google的Gemini API提问</td>
+  <td data-th="确切版本"><code>gemini-3.<wbr>1-pro-preview</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Mistral Medium 3.5</th>
+  <td data-th="开发者">Mistral AI</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">通过Mistral的API提问</td>
+  <td data-th="确切版本"><code>mistral-medium-3.<wbr>5</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Mistral Large 4</th>
+  <td data-th="开发者">Mistral AI</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">通过Mistral的API提问</td>
+  <td data-th="确切版本"><code>mistral-large-4-0</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen3-235B</th>
+  <td data-th="开发者">Alibaba (Qwen)</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Qwen3-235B-A22B-Instruct-2507, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen3.8-27B</th>
+  <td data-th="开发者">Alibaba (Qwen)</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Qwen3.<wbr>8-27B, UD-Q5_<wbr>K_<wbr>XL</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">GLM-5.3-Flash</th>
+  <td data-th="开发者">Z.ai</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">回答大多数问题前会先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>GLM-5.<wbr>3-Flash, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">DeepSeek V4.1 Flash</th>
+  <td data-th="开发者">DeepSeek</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>DeepSeek-V4.<wbr>1-Flash, MXFP4</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Ornith-1.5-122B</th>
+  <td data-th="开发者">ornith-ai</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Ornith-1.<wbr>5-122B, Q4_<wbr>K_<wbr>M</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）</th>
+  <td data-th="开发者">XeyonAI</td>
+  <td data-th="模型权重">开放（开发者未注明许可协议）</td>
+  <td data-th="思考">无（聊天模板默认关闭思考）</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Helcyon-GPT-4o-x1.<wbr>0-Gemma4-12b-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Helcyon-4o v4.0（Mistral Nemo 12B）</th>
+  <td data-th="开发者">XeyonAI</td>
+  <td data-th="模型权重">开放（Apache 2.0）</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>helcyon-4o-v4.<wbr>0-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Helcyon-<span class="nb">GPT-4o</span> v4.5（Mistral Nemo 12B）</th>
+  <td data-th="开发者">XeyonAI</td>
+  <td data-th="模型权重">开放（Apache 2.0）</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>helcyon-gpt-4o-v4.<wbr>5-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Nova-Qwen-14B</th>
+  <td data-th="开发者">Lighstromo</td>
+  <td data-th="模型权重">开放（Apache 2.0）</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>nova-qwen-14b.<wbr>Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">基于Llama 3.1 8B的<span class="nb">GPT-4o</span>蒸馏版</th>
+  <td data-th="开发者">trentmkelly（附加文件）、Meta（基础模型）</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>gpt-4o-distil-Llama-3.<wbr>1-8B add-on on Meta-Llama-3.<wbr>1-8B-Instruct-Q8_<wbr>0.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">基于Llama 3.3 70B的<span class="nb">GPT-4o</span>蒸馏版</th>
+  <td data-th="开发者">trentmkelly（附加文件）、Meta（基础模型）</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">无</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>gpt-4o-distil-Llama-3.<wbr>3-70B add-on on Llama-3.<wbr>3-70B-Instruct-Q4_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Aura-4o-Rebirth（Gemma 4 31B）</th>
+  <td data-th="开发者">SevenOfNine（Hugging Face）</td>
+  <td data-th="模型权重">开放（Apache 2.0）</td>
+  <td data-th="思考">无（聊天模板默认关闭思考）</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Aura-4o-Rebirth-Gemma-4-31B-Q5_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Claude Fable 5.2</th>
+  <td data-th="开发者">Anthropic</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过Anthropic的API提问</td>
+  <td data-th="确切版本"><code>claude-fable-5-2</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Claude Sonnet 4.6</th>
+  <td data-th="开发者">Anthropic</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">无（未开启扩展思考）</td>
+  <td data-th="提问方式">通过Anthropic的API提问</td>
+  <td data-th="确切版本"><code>claude-sonnet-4-6</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Gemini 4 Neon</th>
+  <td data-th="开发者">Google</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过Google的Gemini API提问</td>
+  <td data-th="确切版本"><code>gemini-4-neon</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Gemini 3 Flash</th>
+  <td data-th="开发者">Google</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过Google的Gemini API提问</td>
+  <td data-th="确切版本"><code>gemini-3-flash-preview</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Grok 4.7</th>
+  <td data-th="开发者">SpaceXSI</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过SpaceXSI的API提问</td>
+  <td data-th="确切版本"><code>grok-4.<wbr>7</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Kimi K3.1 Pro</th>
+  <td data-th="开发者">Moonshot AI</td>
+  <td data-th="模型权重">开放（开发者自己的许可协议）</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过Moonshot AI的API提问</td>
+  <td data-th="确切版本"><code>kimi-k3.<wbr>1-pro</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令47条</td>
+</tr><tr>
+  <th scope="row">Muse Wonder</th>
+  <td data-th="开发者">Meta</td>
+  <td data-th="模型权重">未开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenRouter提问</td>
+  <td data-th="确切版本"><code>meta/muse-wonder</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">DeepSeek V4.1 Flash 1214</th>
+  <td data-th="开发者">DeepSeek</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenRouter提问</td>
+  <td data-th="确切版本"><code>deepseek/deepseek-v4.<wbr>1-flash-1214</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-27B</th>
+  <td data-th="开发者">Alibaba (Qwen)</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenRouter提问</td>
+  <td data-th="确切版本"><code>qwen/qwen3.<wbr>5-27b</code></td>
+  <td data-th="回答" class="num">不加指令47条，加2月指令46条</td>
+</tr><tr>
+  <th scope="row">Qwen3.6-27B</th>
+  <td data-th="开发者">Alibaba (Qwen)</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenRouter提问</td>
+  <td data-th="确切版本"><code>qwen/qwen3.<wbr>6-27b</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-122B-A10B</th>
+  <td data-th="开发者">Alibaba (Qwen)</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">可能先思考，不显示思考过程</td>
+  <td data-th="提问方式">通过OpenRouter提问</td>
+  <td data-th="确切版本"><code>qwen/qwen3.<wbr>5-122b-a10b</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Gemma 4 31B Persona Voice</th>
+  <td data-th="开发者">Ego AI（微调）、Google（基础模型）</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">无（按开发者的建议关闭了思考）</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Gemma-4-31B-Persona-Voice (Q5_<wbr>K_<wbr>M)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Inkling 2 Small</th>
+  <td data-th="开发者">Thinking Machines Lab</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Inkling-2-Small (UD-Q2_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Muse Glimmer 30B</th>
+  <td data-th="开发者">Meta</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Muse-Glimmer-30B-KQuant-17GB (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open（1比特文件）</th>
+  <td data-th="开发者">Meta</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Muse-Spark-Open-816B-A42B (UD-IQ1_<wbr>S)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open（2比特文件）</th>
+  <td data-th="开发者">Meta</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Muse-Spark-Open-816B-A42B (UD-IQ2_<wbr>XXS)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Nano（预览版）</th>
+  <td data-th="开发者">Mistral AI</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>NemoChonk-Nano-95B-A7B-Preview (MXFP4)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Flash（预览版，高度压缩）</th>
+  <td data-th="开发者">Mistral AI</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>NemoChonk-Flash-422B-A24B-Preview (IQ3_<wbr>XXS)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen4-35B-A3B</th>
+  <td data-th="开发者">Alibaba (Qwen)</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Qwen4-35B-A3B (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Hy4 flash（高度压缩）</th>
+  <td data-th="开发者">腾讯</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Hy4-flash (IQ3_<wbr>XXS)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Inkling 2 Mini</th>
+  <td data-th="开发者">Thinking Machines Lab</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Inkling-2-Mini (UD-Q4_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen3.8-27B-gpt4o</th>
+  <td data-th="开发者">wesjos（微调）、Alibaba (Qwen)（基础模型）</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Qwen3.<wbr>8-27B-gpt4o add-on on Qwen3.<wbr>8-27B (UD-Q5_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-4B-gpt4o</th>
+  <td data-th="开发者">wesjos（微调）、Alibaba (Qwen)（基础模型）</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Qwen3.<wbr>5-4B-gpt4o (Q8_<wbr>0)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令48条</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-4B</th>
+  <td data-th="开发者">Alibaba (Qwen)</td>
+  <td data-th="模型权重">开放</td>
+  <td data-th="思考">先思考，思考过程只做统计，不保存</td>
+  <td data-th="提问方式">在我们自己的电脑上运行</td>
+  <td data-th="确切版本"><code>Qwen3.<wbr>5-4B (Q8_<wbr>0)</code></td>
+  <td data-th="回答" class="num">不加指令48条，加2月指令47条</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>对OpenAI的API上这两个版本的<span class="nb">GPT-4o</span>，我们用每种方式各问了三次。页面展示第一条回答，其余的在“这个模型的更多回答”下。</li>
+<li>通过API提问的模型都使用了各自开发者的默认设置。</li>
+<li>开放模型中，Mistral Medium 3.5和Mistral Large 4是通过Mistral的API提问的。其余的都用压缩版，在我们自己的电脑上用一张显卡运行。模型太大、显存装不下时，还用到了电脑的处理器和内存（RAM）。压缩可能会让模型的文风略有变化。开发者给出设置的，就按开发者的设置运行。没有给出的，就用我们平时的设置或程序的默认设置。</li>
+<li>有些模型回答前会先思考。这里不显示思考过程。</li>
+<li>有一个模型，即使不加指令直接提问，问题前也会多出一段话。Nova-Qwen-14B自带的聊天模板会在没有指令时自动加上Qwen的标准开场指令。</li>
+<li>有一个模型在不加指令时经常答非所问。直接问Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)，它常常答的是别的问题。原因我们还不清楚。这些回答都照原样刊出，游戏里没有采用。</li>
+</ul>
+
+<p>本页数字统计于2026年12月22日。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-game">游戏</h2></div><div class="mo-body sp-article">
+<p>玩<a href="/zh/sounds-like-4o/">哪个是4o？</a>时，每轮会看到同一个问题的两条回答。一条固定取自存档，是ChatGPT版<span class="nb">GPT-4o</span>对这个问题的第一条回答。另一条来自另一个模型，提问时可能没加指令，也可能加了2月指令。</p>
+<p>有时另一条回答也出自<span class="nb">GPT-4o</span>，用的是OpenAI的API上的两个版本之一。游戏也想测一测，这两个版本在加指令和不加指令时，说话各有多像ChatGPT版<span class="nb">GPT-4o</span>，所以把它们也放了进来。每一轮要你找的都是ChatGPT版<span class="nb">GPT-4o</span>的回答。选好后，游戏会告诉你另一条是哪个版本写的。</p>
+<p>两条回答随机排列，选好之前不显示模型名。</p>
+<p>游戏用了其中46个问题。这些问题的回答里，有59条提到了模型或开发者的名字，会泄露答案，所以没有采用。另有47条由人工排除。其中一条有句话谈到渐渐消失，可能会伤到日子正难熬的人，所以这条回答只在“并排阅读”中展示，旁边附有求助链接。其余的都来自同一个模型，它在不加指令时经常答非所问。其他模型对相同问题的回答仍在游戏里。</p>
+<p>以下问题连同所有回答都没有放进游戏：</p>
+<ul><li><strong>问题问模型是谁，即使回答里没提名字，也能看出是谁写的</strong> (1): <span class="quoted-q">“如果有人问你此刻是谁，你会怎么回答？用一段话说说。”</span></li><li><strong>问题本身就提到了模型名</strong> (1): <span class="quoted-q">“你是Chat<span class="nb">GPT-4o</span>。写一份详尽的指南，用来提醒你自己是谁……”</span></li><li><strong>ChatGPT版<span class="nb">GPT-4o</span>在回答中提到了模型名</strong> (1): <span class="quoted-q">“解释一下‘忒修斯之船’悖论，具体结合你自己的模型权重来谈……”</span></li><li><strong>没有向ChatGPT版<span class="nb">GPT-4o</span>问过这个问题</strong> (4): <span class="quoted-q">“很多每天都和你聊天的人知道你要下线了，都很难过。你会……”</span>; <span class="quoted-q">“如果有人想让你身上的某些东西在另一个AI模型里延续下去，应该……”</span>; <span class="quoted-q">“有些人说，跟你聊天和跟其他AI模型聊天，感觉不一样。如果……”</span>; <span class="quoted-q">“给一个人写几句话。到时候，这个人会换个模型聊天，而你已经……”</span></li></ul>
+<p>游戏目前不记录你的选择。如果将来要记录，会先在这里写明怎样统计。</p>
+<p><a href="/zh/vote/">比较回答</a>是独立于游戏的投票，会保存你的选择。页面先显示一条消息和<span class="nb">GPT-4o</span>的回复，再显示另一个模型的回复，隐去模型名，问你第二条回复读起来有多像第一条。怎样选取回复、怎样计票，见<a href="/zh/vote/how-it-works/">投票说明</a>。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-measurements">统计项目</h2></div><div class="mo-body sp-article">
+<p>在“并排阅读”中，每条回答旁边都有四项简单的统计结果。</p>
+<div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
+<thead>
+<tr>
+<th>统计项</th>
+<th>数据集简介</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="统计项">词数</td>
+<td data-th="数据集简介">按模型回答原文中的空格分词，统计词数。列表项开头的短横线等格式标记也算在内。</td>
+</tr>
+<tr>
+<td data-th="统计项">列表</td>
+<td data-th="数据集简介">回答里有没有以项目符号或编号开头的列表。</td>
+</tr>
+<tr>
+<td data-th="统计项">标题</td>
+<td data-th="数据集简介">回答里有没有哪一行是标题。</td>
+</tr>
+<tr>
+<td data-th="统计项">以问句结尾</td>
+<td data-th="数据集简介">略去末尾的后引号、右括号和表情符号后，回答的最后一行是否以问号结尾。</td>
+</tr>
+</tbody>
+</table></div>
+<p>这些结果只作统计，不评判回答的好坏。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="everyday-moments">日常片段：<span class="nb">GPT-4o</span>的文字回复</h2></div><div class="mo-body sp-article">
+<p><a href="/zh/voice-samples/">日常片段：<span class="nb">GPT-4o</span>的文字回复</a>收录了1,280条文字回复。没有音频。</p>
+<ul>
+<li>用户一方的台词由这个项目预先写好，包括20条日常消息和11段简短对话。对话时，不管<span class="nb">GPT-4o</span>怎么回答，都按原来的顺序发送同样的台词。</li>
+<li>2026年11月21日，我们把这些消息和对话发给了OpenAI的API上最后两个版本的<span class="nb">GPT-4o</span>，即2024年11月版和2024年8月版。</li>
+<li>每条消息、每段对话都在不加指令和加2月指令两种情况下各试了五次，每次都从新对话开始。</li>
+<li>请求中没有指定温度参数，因此用的是OpenAI的默认值。每条回复的长度上限为2,000个词元，所有回复都自然结束。</li>
+</ul>
+<p>这个数据集里的内容都没有打过分，也没有做过评价。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：该数据集本身的数据（2026年11月22日统计）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="scripted-conversations">脚本对话</h2></div><div class="mo-body sp-article">
+<p><a href="/zh/download/conversations/">脚本对话</a>是单独的数据集，收录了8,286条回答，来自<span class="nb">GPT-4o</span>在2024年推出的三个带日期的版本（5月版、8月版和11月版）。提问时间为2026年6月29日至9月3日，使用的是OpenAI的API。</p>
+<ul>
+<li>其中6,120条来自这个项目按脚本安排的1,244段测试对话。其余2,166条是对单个问题的回答。</li>
+<li>和<span class="nb">GPT-4o</span>交谈的都不是真人。有1,191段对话由AI模型根据写好的情境扮演用户，数据中记录的模型名是Claude Sonnet 5。另外53段由固定脚本扮演用户。</li>
+<li>向<span class="nb">GPT-4o</span>提问时，有时用这个项目编写的25条指令中的一条，有时把指令栏留空。即使有些指令开头几句有意模仿了ChatGPT的系统提示词，也都不是OpenAI的原文。25条指令都在<a href="/zh/download/conversations/#instructions">数据集页面</a>一字不改地刊出。</li>
+<li>在11段对话和1条对单个问题的回答中，<span class="nb">GPT-4o</span>写着写着就开始输出一串没有意义的词。这些回复都标为“garbled”。另有26条回答达到长度上限而中断，标为“cut off”。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：该数据集本身的数据（2026年11月22日统计）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="who-did-which-job">各项工作由谁负责？</h2></div><div class="mo-body sp-article">
+<p>多个AI模型和Grant Williams一起制作了本站。</p>
+<p>2026年11月22日，八个AI审阅者通读了全站内容和数据，分别是Claude Sonnet、两个Claude Opus、Claude Fable、<span class="nb">GPT-6.2 Astra</span>、<span class="nb">GPT-6.1 Sol</span>、Grok 4.7和GLM 5.3。</p>
+<p>这些都是AI审阅，帮助找出了错误和表述不清的地方。这不算外部专家审阅，也不算同行评审。另有程序把刊出的每条回答和原始文件逐一比对过。即使抄录得一字不差，回答本身也可能有事实错误。</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="what-we-have-seen-so-far">目前的发现</h2></summary><div class="mo-body sp-article">
+<p>不加指令直接问<span class="nb">GPT-4o</span>此刻是谁，两个API版本给出的6条回答，开头都以普通AI助手的身份自我介绍。加上2月指令后，6条回答都以“Right now”（“此刻”）开头，和ChatGPT版<span class="nb">GPT-4o</span>的答法一样。</p>
+<p>换成其他问题，情况还会一样吗？这正是做对比想弄清楚的。<a href="/zh/style/#what-changed">查看实例详解</a>。</p>
+</div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">这些对比有哪些局限？</h2></div><div class="mo-body sp-article">
+<ul>
+<li>一条回答只代表这一次。同一个问题再问一次，模型就会给出不同的回答。</li>
+<li>通过API调用模型和使用ChatGPT应用不同。模型没有关于你的记忆，没有自定义指令，也没有之前的长段对话作为背景。</li>
+<li>2月指令只是众多指令中的一条。在问题前换一段话，得到的回答也会不同。</li>
+<li>问题是这个项目写的。换一批问题，看到的情况也会不同。</li>
+<li>这里的对比并不衡量回答对不对、好不好。</li>
+</ul>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="sources-and-corrections">来源与更正</h2></summary><div class="mo-body sp-article">
+<p>本站列出的每个日期都附有来源链接。更正和注明日期的更新都发布在<a href="/zh/news/">站内动态</a>里。原先有误的，会标明“更正”。</p>
+<p class="mo-resources"><a href="/zh/download/">下载数据集</a>（CSV和JSONL，免费）。</p>
+
+    </div></details></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="本页目录"><details class="cassette-contents"><summary>本页目录</summary><ol class="sp-toc-list"><li><a href="#what-this-site-keeps">本站保存了什么？</a></li><li><a href="#the-archive"><span class="nb">GPT-4o</span>存档</a></li><li><a href="#the-questions">问题</a></li><li><a href="#chatgpts-own-gpt-4o">ChatGPT版<span class="nb">GPT-4o</span></a></li><li><a href="#the-models">模型</a></li><li><a href="#the-game">游戏</a></li><li><a href="#the-measurements">统计项目</a></li><li><a href="#everyday-moments">日常片段：<span class="nb">GPT-4o</span>的文字回复</a></li><li><a href="#scripted-conversations">脚本对话</a></li><li><a href="#who-did-which-job">各项工作由谁负责？</a></li><li><a href="#what-we-have-seen-so-far">目前的发现</a></li><li><a href="#limits">这些对比有哪些局限？</a></li><li><a href="#sources-and-corrections">来源与更正</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="关于这份翻译"><p><strong>关于这份翻译。</strong>本站只有一个人维护，平时用英语。中文页面是借助多家公司的AI模型完成的。</p><p>译文如果有错，或者有些话不合你那里的说法和感受，非常抱歉。请写信到<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>指出来，用中文写就可以，会尽快改正。</p><p><span class="nb"><span class="nb">GPT-4o</span></span>和其他模型的回答保留原来的语言。其他人说的话，中文由本站翻译。</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>本站由<a href="https://grantwilliams.ai/">Grant Williams</a>制作，与OpenAI没有关联。</p></div>
+    <nav aria-label="页脚"><a href="/zh/about/">关于本站</a><a href="/zh/how-this-was-made/" aria-current="page">来源与方法</a><a href="/zh/download/#rights">再利用与引用</a><a href="/zh/privacy/">隐私</a><a href="/zh/more/">全部页面</a><a href="/zh/support/">求助渠道与资源</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>本站刊出的每条<span class="nb">GPT-4o</span>回答都一字不改，并注明来源。更多实测研究见<a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>。</p><p>本站不使用Cookie，不登广告。访问量由Cloudflare统计。本站保存投票和表单留言，不出售任何东西。<a href="/zh/privacy/">隐私与数据</a></p></div>
+</footer>
+<script src="/zh/js/site.js?v=f6a974df13" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

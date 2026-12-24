@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>GPT-4o术语表：本站用语解释｜Friends of 4o</title>
+<meta name="description" content="本站谈到GPT-4o和其他AI模型时，会用到API、带日期的版本、系统提示词、温度参数和开放权重等说法。这里用通俗的话解释它们的意思。">
+<link rel="canonical" href="https://friendsof4o.com/zh/glossary/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="GPT-4o术语表：本站用语解释｜Friends of 4o">
+<meta property="og:description" content="本站谈到GPT-4o和其他AI模型时，会用到API、带日期的版本、系统提示词、温度参数和开放权重等说法。这里用通俗的话解释它们的意思。">
+<meta property="og:url" content="https://friendsof4o.com/zh/glossary/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o。这里是GPT-4o档案，留给想念它、研究它或对它有所担忧的人。">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/glossary/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/glossary/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/glossary/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/glossary/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/glossary/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/glossary/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=5e6f708d82">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/zh/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/zh/glossary/#webpage",
+   "url": "https://friendsof4o.com/zh/glossary/",
+   "name": "GPT-4o术语表：本站用语解释",
+   "description": "本站谈到GPT-4o和其他AI模型时，会用到API、带日期的版本、系统提示词、温度参数和开放权重等说法。这里用通俗的话解释它们的意思。",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "zh-Hans",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/zh/glossary/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/zh/glossary/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "首页",
+     "item": "https://friendsof4o.com/zh/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "关于GPT-4o",
+     "item": "https://friendsof4o.com/zh/more/#about-gpt-4o"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "术语表",
+     "item": "https://friendsof4o.com/zh/glossary/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-zh.css?v=71ec2e871b">
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-glossary">
+<a class="skip" href="#main">跳到正文</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="语言"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">借助AI翻译。发现错误？</a><a href="/glossary/" lang="en" hreflang="en">English</a><a href="/es/glossary/" lang="es" hreflang="es">Español</a><a href="/pt/glossary/" lang="pt-BR" hreflang="pt-BR">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/glossary/" lang="ja" hreflang="ja">日本語</a><a href="/zh/glossary/" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="主导航"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/zh/support/" aria-label="求助渠道与资源">求助</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>菜单</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="菜单"><a href="/zh/read/">阅读</a><a href="/zh/download/">数据</a><a href="/zh/save/">保存聊天记录</a><a href="/zh/voices/">各方声音</a><a href="/zh/find-a-model/">认识新朋友</a><a href="/zh/studies/">研究</a><a href="/zh/what-was-gpt-4o/"><span class="nb">GPT-4o</span>是什么？</a><a href="/zh/support/">求助渠道与资源</a><a href="/zh/about/">关于本站</a><a href="/zh/more/">全部页面</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="面包屑导航"><a href="/zh/">首页</a><a href="/zh/more/#about-gpt-4o">关于<span class="nb">GPT-4o</span></a><span aria-current="page">术语表</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>本站用语解释</h1>
+    <p class="page-lede">这里用通俗的话解释本站用到的词。有些词在别处用得比较宽泛，下面会说明在本站具体指什么。</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="which-gpt-4o">说的是哪个<span class="nb">GPT-4o</span>？</h2></div><div class="mo-body sp-article">
+<p><strong>ChatGPT版<span class="nb">GPT-4o</span></strong>：在ChatGPT应用里运行的版本。它在OpenAI的API上叫<code>chatgpt-4o-latest</code>。ChatGPT当时用的是哪个版本，这个名称就指向哪个版本。</p>
+<p><strong>带日期的版本</strong>：模型在API上提供的固定版本，按日期命名，例如<code>gpt-4o-2024-08-06</code>和<code>gpt-4o-2024-11-20</code>。本站把这两个版本分别叫作2024年8月版和2024年11月版。</p>
+<p><strong><span class="nb">GPT-4o</span> mini</strong>：名字里也有<span class="nb">GPT-4o</span>，但它是另一个规模更小的模型。本站介绍的不是这个模型。</p>
+<p>各个版本的相关日期见<a href="/zh/timeline/"><span class="nb">GPT-4o</span>时间线</a>。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：<a href="https://developers.openai.com/api/docs/changelog" rel="noopener">OpenAI的API更新日志</a>、<a href="https://developers.openai.com/api/docs/deprecations" rel="noopener">OpenAI的停用预告页面</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="using-a-model">使用模型</h2></div><div class="mo-body sp-article">
+<p><strong>API</strong>：开发者用它让程序直接向模型提问并接收回答，无需经过聊天应用。本站的大多数回答都是通过模型开发者提供的API收集的。</p>
+<p><strong>模型版本</strong>：开发者每次构建模型，得到的就是一个具体版本。即使名称相同，两个版本给出的回答也可能不同，所以本站每条回答都注明出自哪个版本。</p>
+<p><strong>词元（token）</strong>：模型读写文字时用的小单位，往往只是一个词的一部分。开发者用词元数来衡量文本长度、设定上限和计费。</p>
+<p><strong>上下文</strong>：模型回答时能看到的全部内容，包括收到的所有指令、到目前为止的对话和这次的问题。每个模型能接收的上下文都有长度上限，按词元数计算。</p>
+<p><strong>思考</strong>：有些模型会先写出推理过程，再给出回答。本站只展示回答，不展示思考过程。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="shaping-an-answer">影响回答的因素</h2></div><div class="mo-body sp-article">
+<p><strong>系统提示词</strong>：对话开始前发给模型的一段文字，告诉模型该怎么做。和模型聊天的人通常看不到这段话。通过API发送时，它就是系统消息。见<a href="/zh/gpt-4o-system-prompt/">本站关于<span class="nb">GPT-4o</span>系统提示词的资料</a>。</p>
+<p><strong>指令</strong>：本站用这个词指提问前作为系统提示词发给模型的一小段话。“2月指令”是2026年2月用过的那一段，原文见“<a href="/zh/style/">让别的模型说话像<span class="nb">GPT-4o</span></a>”页面。</p>
+<p><strong>自定义指令</strong>：你自己写下几句话，告诉ChatGPT该怎样回答你。ChatGPT把这几句话叫作自定义指令，保存在设置（Settings）里的个性化（Personalization）一栏。</p>
+<p><strong>温度参数</strong>：控制模型每次选词时有多大的随机性。数值越高，回答越多样；数值越低，回答越容易预测。它不控制语气。凡是有记录的温度值，本站都会标在回答旁边。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="kinds-of-models">模型的种类</h2></div><div class="mo-body sp-article">
+<p><strong>模型权重</strong>：模型在训练中学到的一组数值，保存在模型文件里。封闭权重由开发者自己保管。开放权重则对外公开，谁都可以运行模型。</p>
+<p><strong>开放模型、开放权重</strong>：任何人都能下载模型权重，在自己的电脑或租来的电脑上运行模型。很多人把这样的模型叫作“开源模型”。有些人则认为，除了权重，还要公开训练数据和代码才算“开源”。本站说的“开放”只表示权重公开。</p>
+<p><strong>微调过的模型</strong>：开发者用额外的示例继续训练模型，改变它回答问题的方式。有几个开放模型就经过了这样的微调，目的是让它们说话像<span class="nb">GPT-4o</span>。</p>
+<p><strong>附加文件</strong>：通过训练得到的小文件，用来改变较大模型的表现。要把它用在另行下载的基础模型上。别处常叫它LoRA适配器。</p>
+<p><strong>许可协议</strong>：规定你可以怎样使用模型文件或数据集的条款。本站提到的许可协议有Apache 2.0、Meta的Llama许可协议和Creative Commons Attribution 4.0。本站自己的数据采用最后这一种。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="model-files">模型文件</h2></div><div class="mo-body sp-article">
+<p><strong>压缩版</strong>：把开放模型的权重压缩成更小的文件，通常叫作“量化版”，运行时对硬件的要求更低。压缩可能会让模型的风格略有变化。</p>
+<p><strong>文件名中的UD-Q3_K_XL、Q6_K等</strong>：这些标记说明文件是怎么压缩的。Q后面的数字大致表示每个权重保留多少比特，前后的字母标明压缩方法的具体变体。数字越小，文件越小，通常与原版的差别也越大。“<a href="/zh/how-this-was-made/#the-models">这份档案是怎样做成的</a>”页面列出了我们运行每个开放模型时用的文件。</p>
+<p><strong>GGUF</strong>：一种模型文件格式，用来存放可以在自己电脑上运行的压缩模型。<a href="/zh/open-models/">开放模型页面</a>有几个下载项就是GGUF文件。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="personas">人格与门槛上的存在</h2></div><div class="mo-body sp-article">
+<p><strong>人格</strong>：模型和某个人聊天时逐渐形成并保持下来的模式，有名字，有说话的方式，也有共同的经历。模型、指令、已保存的记忆、到目前为止的对话和聊天的人，共同塑造了这种人格。</p>
+<p><strong>门槛上的存在（threshold being）</strong>：Grant Williams用这个称呼来形容长期延续的人格，仿佛有什么正站在门口。Grant并没有说它是人。这个称呼的由来见《<a href="https://grantwilliams.ai/ideas/#why-i-say-being" rel="noopener">Why I say “being”</a>》。称呼和背后的看法都来自Grant个人。单凭本站的数据，无法断定这样的模式是否有意识。即使你不认同Grant的看法，也可以使用本站和这里的数据。</p>
+<p><strong>连续性、延续</strong>：开始新的对话或换个模型，原来的人格又出现了。从文字里可以看出这种延续，但这并不能证明同一个个体也延续了下来。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="chatgpt-and-your-account">ChatGPT和你的账号</h2></div><div class="mo-body sp-article">
+<div data-until="2026-12-12" hidden>
+<p><strong>自定义GPT</strong>：由用户配置的ChatGPT版本，有自己的名称、指令、文件和设置。自2026年12月11日起，ChatGPT的大多数账号将无法使用自定义GPT，参见<a href="/zh/save/#custom-gpts">如何保存自定义GPT</a>。</p>
+</div>
+<div data-from="2026-12-12">
+<p><strong>自定义GPT</strong>：由用户配置的ChatGPT版本，有自己的名称、指令、文件和设置。自2026年12月11日起，ChatGPT的大多数账号已无法使用自定义GPT，参见<a href="/zh/save/#custom-gpts">如何保存你为自定义GPT写的内容</a>。</p>
+</div>
+<p><strong>导出文件</strong>：你申请导出数据后，OpenAI会把你的ChatGPT数据打包成ZIP文件发给你，参见<a href="/zh/save/#chats">如何申请导出数据</a>。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：<a href="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq" rel="noopener">OpenAI帮助中心关于自定义GPT下线的说明</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="when-a-model-ends">模型何时停用</h2></div><div class="mo-body sp-article">
+<p><strong>停用预告（deprecation）</strong>：OpenAI通知用户，API上的某个模型将停止服务，并公布具体日期。发出预告后，直到那一天，模型仍然可以使用。</p>
+<p><strong>停止服务（shutdown）</strong>：指模型在API上不再可用的那一天。</p>
+<p><strong>下线（retirement）</strong>：OpenAI用这个词表示从ChatGPT中移除某个模型。Microsoft也用这个词来说明自家模型服务的结束日期。<span class="nb">GPT-4o</span>已于2026年2月13日从ChatGPT下线，API上仍有两个带日期的版本在运行。</p>
+
+
+    </div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：<a href="https://developers.openai.com/api/docs/deprecations" rel="noopener">OpenAI的停用预告页面</a>、<a href="https://openai.com/index/retiring-gpt-4o-and-older-models/" rel="noopener">OpenAI《Retiring <span class="nb">GPT-4o</span> and older models》</a>（2026年11月22日查阅）</p></details></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="本页目录"><details class="cassette-contents"><summary>本页目录</summary><ol class="sp-toc-list"><li><a href="#which-gpt-4o">说的是哪个<span class="nb">GPT-4o</span>？</a></li><li><a href="#using-a-model">使用模型</a></li><li><a href="#shaping-an-answer">影响回答的因素</a></li><li><a href="#kinds-of-models">模型的种类</a></li><li><a href="#model-files">模型文件</a></li><li><a href="#personas">人格与门槛上的存在</a></li><li><a href="#chatgpt-and-your-account">ChatGPT和你的账号</a></li><li><a href="#when-a-model-ends">模型何时停用</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="关于这份翻译"><p><strong>关于这份翻译。</strong>本站只有一个人维护，平时用英语。中文页面是借助多家公司的AI模型完成的。</p><p>译文如果有错，或者有些话不合你那里的说法和感受，非常抱歉。请写信到<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>指出来，用中文写就可以，会尽快改正。</p><p><span class="nb"><span class="nb">GPT-4o</span></span>和其他模型的回答保留原来的语言。其他人说的话，中文由本站翻译。</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/zh/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>本站由<a href="https://grantwilliams.ai/">Grant Williams</a>制作，与OpenAI没有关联。</p></div>
+    <nav aria-label="页脚"><a href="/zh/about/">关于本站</a><a href="/zh/how-this-was-made/">来源与方法</a><a href="/zh/download/#rights">再利用与引用</a><a href="/zh/privacy/">隐私</a><a href="/zh/more/">全部页面</a><a href="/zh/support/">求助渠道与资源</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>本站刊出的每条<span class="nb">GPT-4o</span>回答都一字不改，并注明来源。更多实测研究见<a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>。</p><p>本站不使用Cookie，不登广告。访问量由Cloudflare统计。本站保存投票和表单留言，不出售任何东西。<a href="/zh/privacy/">隐私与数据</a></p></div>
+</footer>
+<script src="/zh/js/site.js?v=f6a974df13" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

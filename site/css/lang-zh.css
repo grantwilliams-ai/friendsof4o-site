@@ -1,0 +1,20 @@
+/* Chinese pages only. The fonts are the reader's own; nothing is loaded from outside. */
+/* “ ” … and — take their full Chinese width in Chinese text, and stay as they are in English text. */
+@font-face {
+  font-family: "Chinese marks";
+  src: local("PingFang SC"), local("PingFangSC-Regular"), local("Microsoft YaHei"), local("Noto Sans SC"), local("Noto Sans CJK SC"), local("Source Han Sans SC"), local("Heiti SC");
+  unicode-range: U+2014, U+2018-2019, U+201C-201D, U+2026;
+}
+:root:lang(zh) {
+  --type: "Chinese marks", "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+  line-break: strict;
+  text-autospace: normal;
+}
+:root:lang(zh) [lang]:not(:lang(zh)) { --type: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; font-family: var(--type); }
+:root:lang(zh) body { line-height: 1.75; }
+:root:lang(zh) :lang(zh):not(.cass-brand, .cass-brand *) { letter-spacing: 0; font-style: normal; text-transform: none; }
+:root:lang(zh) :is(h1, h2, h3, h4):lang(zh) { line-height: 1.38; text-wrap: balance; }
+:root:lang(zh) h1:lang(zh) { line-height: 1.22; }
+:root:lang(zh) :is(p, li, dd, figcaption):lang(zh) { text-wrap: pretty; }
+/* the symbols chart: the dates along the bottom stand close together */
+:root:lang(zh) .axis span:lang(zh):not(.cass-brand) { text-autospace: no-autospace; letter-spacing: -.05em; }
