@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>GPT-4oの回答をどう集めたか｜Friends of 4o</title>
+<meta name="description" content="Friends of 4oではGPT-4oの回答をどう集めたのか。回答集ごとに、質問、モデル、日付、設定、誰が何を担当したか、データからはわからないことを紹介します。">
+<link rel="canonical" href="https://friendsof4o.com/ja/how-this-was-made/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="GPT-4oの回答をどう集めたか｜Friends of 4o">
+<meta property="og:description" content="Friends of 4oではGPT-4oの回答をどう集めたのか。回答集ごとに、質問、モデル、日付、設定、誰が何を担当したか、データからはわからないことを紹介します。">
+<meta property="og:url" content="https://friendsof4o.com/ja/how-this-was-made/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4oは、GPT-4oの記録です。GPT-4oが恋しい人、研究する人、その影響を心配する人へ。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4oは、GPT-4oの記録です。GPT-4oが恋しい人、研究する人、その影響を心配する人へ。">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/how-this-was-made/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/how-this-was-made/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/how-this-was-made/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=f3d6fab5ca">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/ja/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/ja/how-this-was-made/#webpage",
+   "url": "https://friendsof4o.com/ja/how-this-was-made/",
+   "name": "GPT-4oの回答をどう集めたか",
+   "description": "Friends of 4oではGPT-4oの回答をどう集めたのか。回答集ごとに、質問、モデル、日付、設定、誰が何を担当したか、データからはわからないことを紹介します。",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "ja",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/ja/how-this-was-made/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/ja/how-this-was-made/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ホーム",
+     "item": "https://friendsof4o.com/ja/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "データ",
+     "item": "https://friendsof4o.com/ja/download/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "記録の作り方",
+     "item": "https://friendsof4o.com/ja/how-this-was-made/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-ja.css?v=80f774c303">
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-how-this-was-made">
+<a class="skip" href="#main">本文へ移動</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="言語"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">AIの助けを借りた翻訳です。誤りを見つけたら</a><a href="/how-this-was-made/" lang="en" hreflang="en">English</a><a href="/es/how-this-was-made/" lang="es" hreflang="es">Español</a><a href="/pt/how-this-was-made/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ja/how-this-was-made/" lang="ja" hreflang="ja" aria-current="true">日本語</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/ja/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="メインナビゲーション"><a href="/ja/read/">読む</a><a href="/ja/download/">データ</a><a href="/ja/save/">保存</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/ja/support/" aria-label="相談先と役立つ情報">相談先</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>メニュー</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="メニュー"><a href="/ja/read/">読む</a><a href="/ja/download/">データ</a><a href="/ja/save/">会話を保存する</a><a href="/ja/voices/">さまざまな声</a><a href="/ja/find-a-model/">新しい話し相手を探す</a><a href="/ja/studies/">調査・検証</a><a href="/ja/what-was-gpt-4o/"><span class="nb">GPT-4o</span>とはどんなモデルだった？</a><a href="/ja/support/">相談先と役立つ情報</a><a href="/ja/about/">このサイトについて</a><a href="/ja/more/">ページ一覧</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="パンくずリスト"><a href="/ja/">ホーム</a><a href="/ja/download/">データ</a><span aria-current="page">記録の作り方</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>記録の作り方</h1>
+    <p class="page-lede">このサイトの回答集をどう作ったのか。回答集ごとに、質問、モデル、日付、設定、誰が何を担当したか、データからはわからないことを紹介します。</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="what-this-site-keeps">このサイトで保存しているもの</h2></div><div class="mo-body sp-article">
+<p>このサイトは<span class="nb">GPT-4o</span>が書いた文章を残しています。音声は保存していません。訪れた人の会話履歴も保存していません。実際に人が交わした会話は、「<a href="/ja/early-experiment/">初期の実験</a>」にあるGrant Williams自身の会話1件だけです。数か所を削除し、その箇所を明示したうえで、ほかはすべて掲載しています。</p>
+<p>最初の4つの回答集については、以下でひとつずつ説明します。2026年12月の<a href="/ja/studies/personality-test/">性格検査</a>には専用のページと<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging FaceのREADME</a>があります。</p>
+<p>「<a href="/ja/download/#tarot"><span class="nb">GPT-4o</span>のタロット</a>」では、2024年11月版がすべてのカードの解説を2回ずつ書きました。うち1回は、温かみを込めてほしいと付け加えました。次に、それぞれの版で<span class="nb">GPT-4o</span>自身が書いた言葉を渡して、その版のカード2枚を使ったリーディングを書いてもらいました。言葉遣いの調べ方と、書き直しを頼んだリーディング10件の探し方は、<a href="/ja/researchers/#tarot">研究者向けガイド</a>で説明しています。</p>
+<ul class="sp-rows mo-rows">
+<li><a class="sp-row mo-row" href="#the-archive"><span><span class="sp-row-t"><span class="nb">GPT-4o</span>のアーカイブ</span><span class="mo-colon">:</span><span class="sp-row-d"> 提供終了までの数週間に保存したChatGPT版<span class="nb">GPT-4o</span>の回答</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#the-questions"><span><span class="sp-row-t">モデルの比較</span><span class="mo-colon">:</span><span class="sp-row-d"> 同じ質問に対する<span class="nb">GPT-4o</span>とほかの44モデルの回答を並べて比較</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#everyday-moments"><span><span class="sp-row-t">日常のひとこま</span><span class="mo-colon">:</span><span class="sp-row-d"> 日常のメッセージや短い会話への回答</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#scripted-conversations"><span><span class="sp-row-t">台本に沿った会話</span><span class="mo-colon">:</span><span class="sp-row-d"> 2024年版<span class="nb">GPT-4o</span>のうち、日付つきのバージョンと交わしたテスト用の会話</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+</ul>
+<p>回答はすべて原文のまま掲載しています。日時は米国東部時間です。ファイルは「<a href="/ja/download/">データ</a>」のページからダウンロードできます。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-archive"><span class="nb">GPT-4o</span>のアーカイブ</h2></div><div class="mo-body sp-article">
+<p><a href="/ja/archive/">アーカイブ</a>には、1,526問に対するChatGPT版<span class="nb">GPT-4o</span>の回答2,157件を収めています。2025年12月25日から2026年2月15日までにOpenAIのAPIを通じて集めました。毎回、ほかにやりとりのない新しい会話で、質問を1問だけ送りました。質問を書いたのはGrant Williamsと複数の最先端のAIモデルです。</p>
+<ul>
+<li>回答1,557件には指示の記録がありません。このうち861件は温度が0.7で、696件には温度の記録がありません。</li>
+<li>2026年2月には、「2月の指示文」を送ってから質問し、600件の回答を得ました。このうち546件は温度を0.85に、54件は0.9に設定しました。</li>
+<li>長い回答40件は、収集時に設定した長さの上限に達し、途中で途切れました。どれにも「Cut off」と記しました。</li>
+</ul>
+<p>何度か繰り返して尋ねた質問が多く、ひとつの質問に違う回答がいくつもある場合があります。編集も削除もしていません。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：アーカイブのデータ、2026年11月22日集計</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-questions">質問</h2></div><div class="mo-body sp-article">
+<p>同じ質問に対する<span class="nb">GPT-4o</span>とほかのモデルの回答を並べました。「<a href="/ja/compare/">並べて読む</a>」で比較できます。</p>
+<p>質問は11のグループに分かれ、全部で53問あります。48問はすべてのモデルに尋ねました。<span class="nb">GPT-4o</span>だけに尋ねた5問のうち、1問は質問文に<span class="nb">GPT-4o</span>の名前があり、4問は<span class="nb">GPT-4o</span>自身の提供終了についての質問です。</p>
+<p>調べるのは回答の書き方です。正確さは評価しません。正解を決めて採点する質問はひとつもありません。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="chatgpts-own-gpt-4o">ChatGPT版<span class="nb">GPT-4o</span></h2></div><div class="mo-body sp-article">
+<p>OpenAIのAPIでのChatGPT版<span class="nb">GPT-4o</span>の提供は2026年2月17日に終了しました。それまでに、これらの質問のうち49問への回答320件を集め、保存しました。すべて<a href="#the-archive">アーカイブ</a>にも収めています。</p>
+<ul>
+<li>2026年1月の回答には、指示の記録がありません。</li>
+<li>比較に使った2026年2月の回答は、温度を0.85に設定し、2月の指示文を送ってから質問したものです。アーカイブ全体で見ると、2月の回答に使った値は0.85と0.9です。</li>
+</ul>
+<p>アーカイブに同じ質問への回答が複数あるときは、最初の回答を表示し、ゲームにもその回答を使います。残りは「ChatGPT版<span class="nb">GPT-4o</span>のほかの回答」で読めます。</p>
+<p><a href="/ja/read/">全文を読める回答55件</a>は、回答10,443件の中から選びました。元の回答集は、同じ文章の重複を除くと10,438件です。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-models">モデル</h2></div><div class="mo-body sp-article">
+<p>どのモデルでも、1問ごとに2通りの方法を試しました。ひとつは「指示なし」で、質問の前には何も送りません。もうひとつは先に<a href="/ja/style/">2月の指示文</a>を送る方法です。2月の指示文はこのプロジェクトが書いたもので、OpenAIの文章ではありません。どちらの方法でも、<span class="nb">GPT-4o</span>以外の44モデルには48問を1回ずつ、<span class="nb">GPT-4o</span>の2つのバージョンには全53問を3回ずつ尋ねました。</p>
+<div class="mo-table-wrap"><table class="mo-table mo-cards">
+<thead><tr><th scope="col">モデル</th><th scope="col">開発元</th><th scope="col">モデルの重み</th><th scope="col">思考</th><th scope="col">質問の仕方</th><th scope="col">正確なバージョン</th><th scope="col">回答</th></tr></thead>
+<tbody>
+<tr>
+  <th scope="row">ChatGPT版<span class="nb">GPT-4o</span></th>
+  <td data-th="開発元">OpenAI</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">OpenAIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>chatgpt-4o-latest</code></td>
+  <td data-th="回答" class="num">アーカイブから320件</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span>（2024年11月版）</th>
+  <td data-th="開発元">OpenAI</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">OpenAIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gpt-4o-2024-11-20</code></td>
+  <td data-th="回答" class="num">指示なし159件、2月の指示文あり159件</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span>（2024年8月版）</th>
+  <td data-th="開発元">OpenAI</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">OpenAIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gpt-4o-2024-08-06</code></td>
+  <td data-th="回答" class="num">指示なし159件、2月の指示文あり159件</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6 Luna</span></th>
+  <td data-th="開発元">OpenAI</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenAIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gpt-6-luna</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6.2 Sol</span></th>
+  <td data-th="開発元">OpenAI</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenAIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gpt-6.<wbr>2-sol</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6.2 Astra</span></th>
+  <td data-th="開発元">OpenAI</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenAIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gpt-6.<wbr>2-astra</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Claude Sonnet 5.5</th>
+  <td data-th="開発元">Anthropic</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">AnthropicのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>claude-sonnet-5-5</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Claude Opus 5.5</th>
+  <td data-th="開発元">Anthropic</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">AnthropicのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>claude-opus-5-5</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Gemini 3.1 Pro</th>
+  <td data-th="開発元">Google</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考（非表示）</td>
+  <td data-th="質問の仕方">GoogleのGemini APIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gemini-3.<wbr>1-pro-preview</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Mistral Medium 3.5</th>
+  <td data-th="開発元">Mistral AI</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">MistralのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>mistral-medium-3.<wbr>5</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Mistral Large 4</th>
+  <td data-th="開発元">Mistral AI</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">MistralのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>mistral-large-4-0</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen3-235B</th>
+  <td data-th="開発元">Alibaba（Qwen）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Qwen3-235B-A22B-Instruct-2507, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen3.8-27B</th>
+  <td data-th="開発元">Alibaba（Qwen）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Qwen3.<wbr>8-27B, UD-Q5_<wbr>K_<wbr>XL</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">GLM-5.3-Flash</th>
+  <td data-th="開発元">Z.ai</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">大半の質問で回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>GLM-5.<wbr>3-Flash, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">DeepSeek V4.1 Flash</th>
+  <td data-th="開発元">DeepSeek</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>DeepSeek-V4.<wbr>1-Flash, MXFP4</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Ornith-1.5-122B</th>
+  <td data-th="開発元">ornith-ai</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Ornith-1.<wbr>5-122B, Q4_<wbr>K_<wbr>M</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）</th>
+  <td data-th="開発元">XeyonAI</td>
+  <td data-th="モデルの重み">公開（開発元によるライセンスの記載なし）</td>
+  <td data-th="思考">なし（チャットテンプレートの初期設定で思考はオフ）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Helcyon-GPT-4o-x1.<wbr>0-Gemma4-12b-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Helcyon-4o v4.0（Mistral Nemo 12B）</th>
+  <td data-th="開発元">XeyonAI</td>
+  <td data-th="モデルの重み">公開（Apache 2.0）</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>helcyon-4o-v4.<wbr>0-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Helcyon-<span class="nb">GPT-4o</span> v4.5（Mistral Nemo 12B）</th>
+  <td data-th="開発元">XeyonAI</td>
+  <td data-th="モデルの重み">公開（Apache 2.0）</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>helcyon-gpt-4o-v4.<wbr>5-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Nova-Qwen-14B</th>
+  <td data-th="開発元">Lighstromo</td>
+  <td data-th="モデルの重み">公開（Apache 2.0）</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>nova-qwen-14b.<wbr>Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Llama 3.1 8B用の<span class="nb">GPT-4o</span>蒸留アドオン</th>
+  <td data-th="開発元">trentmkelly（アドオン）、Meta（ベースモデル）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>gpt-4o-distil-Llama-3.<wbr>1-8B add-on on Meta-Llama-3.<wbr>1-8B-Instruct-Q8_<wbr>0.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Llama 3.3 70B用の<span class="nb">GPT-4o</span>蒸留アドオン</th>
+  <td data-th="開発元">trentmkelly（アドオン）、Meta（ベースモデル）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">なし</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>gpt-4o-distil-Llama-3.<wbr>3-70B add-on on Llama-3.<wbr>3-70B-Instruct-Q4_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Aura-4o-Rebirth（Gemma 4 31B）</th>
+  <td data-th="開発元">SevenOfNine（Hugging Face）</td>
+  <td data-th="モデルの重み">公開（Apache 2.0）</td>
+  <td data-th="思考">なし（チャットテンプレートの初期設定で思考はオフ）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Aura-4o-Rebirth-Gemma-4-31B-Q5_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Claude Fable 5.2</th>
+  <td data-th="開発元">Anthropic</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">AnthropicのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>claude-fable-5-2</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Claude Sonnet 4.6</th>
+  <td data-th="開発元">Anthropic</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">なし（拡張思考は有効にせず）</td>
+  <td data-th="質問の仕方">AnthropicのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>claude-sonnet-4-6</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Gemini 4 Neon</th>
+  <td data-th="開発元">Google</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">GoogleのGemini APIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gemini-4-neon</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Gemini 3 Flash</th>
+  <td data-th="開発元">Google</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">GoogleのGemini APIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>gemini-3-flash-preview</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Grok 4.7</th>
+  <td data-th="開発元">SpaceXSI</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">SpaceXSIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>grok-4.<wbr>7</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Kimi K3.1 Pro</th>
+  <td data-th="開発元">Moonshot AI</td>
+  <td data-th="モデルの重み">公開（開発元独自のライセンス）</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">Moonshot AIのAPIを通じて質問</td>
+  <td data-th="正確なバージョン"><code>kimi-k3.<wbr>1-pro</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり47件</td>
+</tr><tr>
+  <th scope="row">Muse Wonder</th>
+  <td data-th="開発元">Meta</td>
+  <td data-th="モデルの重み">非公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenRouterを通じて質問</td>
+  <td data-th="正確なバージョン"><code>meta/muse-wonder</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">DeepSeek V4.1 Flash 1214</th>
+  <td data-th="開発元">DeepSeek</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenRouterを通じて質問</td>
+  <td data-th="正確なバージョン"><code>deepseek/deepseek-v4.<wbr>1-flash-1214</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-27B</th>
+  <td data-th="開発元">Alibaba（Qwen）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenRouterを通じて質問</td>
+  <td data-th="正確なバージョン"><code>qwen/qwen3.<wbr>5-27b</code></td>
+  <td data-th="回答" class="num">指示なし47件、2月の指示文あり46件</td>
+</tr><tr>
+  <th scope="row">Qwen3.6-27B</th>
+  <td data-th="開発元">Alibaba（Qwen）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenRouterを通じて質問</td>
+  <td data-th="正確なバージョン"><code>qwen/qwen3.<wbr>6-27b</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-122B-A10B</th>
+  <td data-th="開発元">Alibaba（Qwen）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考する場合あり（非表示）</td>
+  <td data-th="質問の仕方">OpenRouterを通じて質問</td>
+  <td data-th="正確なバージョン"><code>qwen/qwen3.<wbr>5-122b-a10b</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Gemma 4 31B Persona Voice</th>
+  <td data-th="開発元">Ego AI（ファインチューニング）、Google（ベースモデル）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">なし（開発元の推奨どおり思考をオフに設定）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Gemma-4-31B-Persona-Voice (Q5_<wbr>K_<wbr>M)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Inkling 2 Small</th>
+  <td data-th="開発元">Thinking Machines Lab</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Inkling-2-Small (UD-Q2_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Muse Glimmer 30B</th>
+  <td data-th="開発元">Meta</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Muse-Glimmer-30B-KQuant-17GB (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open（1ビット版ファイル）</th>
+  <td data-th="開発元">Meta</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Muse-Spark-Open-816B-A42B (UD-IQ1_<wbr>S)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open（2ビット版ファイル）</th>
+  <td data-th="開発元">Meta</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Muse-Spark-Open-816B-A42B (UD-IQ2_<wbr>XXS)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Nano（プレビュー版）</th>
+  <td data-th="開発元">Mistral AI</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>NemoChonk-Nano-95B-A7B-Preview (MXFP4)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Flash（プレビュー版、高圧縮）</th>
+  <td data-th="開発元">Mistral AI</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>NemoChonk-Flash-422B-A24B-Preview (IQ3_<wbr>XXS)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen4-35B-A3B</th>
+  <td data-th="開発元">Alibaba（Qwen）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Qwen4-35B-A3B (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Hy4 flash（高圧縮版）</th>
+  <td data-th="開発元">Tencent</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Hy4-flash (IQ3_<wbr>XXS)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Inkling 2 Mini</th>
+  <td data-th="開発元">Thinking Machines Lab</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Inkling-2-Mini (UD-Q4_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen3.8-27B-gpt4o</th>
+  <td data-th="開発元">wesjos（ファインチューニング）、AlibabaのQwen（ベースモデル）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Qwen3.<wbr>8-27B-gpt4o add-on on Qwen3.<wbr>8-27B (UD-Q5_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-4B-gpt4o</th>
+  <td data-th="開発元">wesjos（ファインチューニング）、AlibabaのQwen（ベースモデル）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Qwen3.<wbr>5-4B-gpt4o (Q8_<wbr>0)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり48件</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-4B</th>
+  <td data-th="開発元">Alibaba（Qwen）</td>
+  <td data-th="モデルの重み">公開</td>
+  <td data-th="思考">回答前に思考（集計のみ、内容は保存せず）</td>
+  <td data-th="質問の仕方">手元のコンピューターで実行</td>
+  <td data-th="正確なバージョン"><code>Qwen3.<wbr>5-4B (Q8_<wbr>0)</code></td>
+  <td data-th="回答" class="num">指示なし48件、2月の指示文あり47件</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>OpenAIのAPIで使える<span class="nb">GPT-4o</span>の2つのバージョンには、どちらの方法でも3回ずつ質問しました。最初の回答を表示し、残りは「このモデルのほかの回答」にまとめています。</li>
+<li>APIを通じて質問したモデルは、開発元の初期設定で動かしました。</li>
+<li>オープンモデルは、手元のコンピューターでグラフィックカード1枚を使い、圧縮版を動かしました。例外はMistralのAPIを通じて質問したMistral Medium 3.5とMistral Large 4です。カード1枚に収まらない大きなモデルでは、コンピューターのCPUとメモリも使いました。圧縮するとモデルの書き方が少し変わることがあります。各モデルの設定は、開発元が示している場合はそれに従い、指定がない場合はこのサイトで普段使う設定か、プログラムの初期設定を使いました。</li>
+<li>回答の前に思考するモデルもあります。その思考の内容はここには表示しません。</li>
+<li>「指示なし」でも質問の前に指示文が入るモデルがひとつあります。Nova-Qwen-14Bのチャットテンプレートは、指示文を指定しないとQwenの標準の指示文を冒頭に加えます。</li>
+<li>指示なしだと、質問とかみ合わない回答が多いモデルがひとつあります。Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）は、指示なしで質問すると、尋ねたこととは別のことに答える場合がよくありました。理由はまだわかりません。これらの回答も原文のまま掲載し、ゲームからは外しています。</li>
+</ul>
+
+<p>このページの数字は2026年12月22日に集計しました。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-game">ゲーム</h2></div><div class="mo-body sp-article">
+<p>「<a href="/ja/sounds-like-4o/">どっちが4o？</a>」で並ぶ回答のひとつは、必ずChatGPT版<span class="nb">GPT-4o</span>の回答です。アーカイブの中から、その質問に最初に答えたものを使います。もうひとつは、別のモデルに同じ質問をしたときの回答です。指示なしで尋ねたものと、先に2月の指示文を送ったものがあります。</p>
+<p>もうひとつの回答も<span class="nb">GPT-4o</span>が書いた場合があります。OpenAIのAPIで使える2つのバージョンのどちらかです。指示文があるときとないときに、それぞれの話し方がどれほどChatGPT版<span class="nb">GPT-4o</span>に近いかも、このゲームで確かめたいからです。どの回も、当てるのはChatGPT版<span class="nb">GPT-4o</span>の回答です。選んだ後に、もう一方の回答をどのバージョンが書いたかがわかります。</p>
+<p>2つの回答の並び順はランダムで、選ぶまでどちらのモデル名も表示されません。</p>
+<p>ゲームには46問を使っています。この46問への回答のうち59件は、モデル名や開発元の名前から正解がわかってしまうため除外しました。さらに47件を手作業で外しました。そのうち1件には、消えていくことに触れた一節があり、つらい思いをしている人を傷つけるおそれがあります。この回答は「並べて読む」にだけ、相談先へのリンクを添えて掲載しています。残りはすべて、指示なしで質問すると、尋ねたこととは別のことに答えがちだったモデルの回答です。ほかのモデルでは同じ質問をゲームに使っています。</p>
+<p>すべての回答をゲームから外した質問</p>
+<ul><li><strong>モデル自身に何者かを尋ねているため、名乗らなくても回答から正解がわかる</strong> (1): <span class="quoted-q">「今のあなたは何者かと聞かれたら、どう答えますか？　1段落で書いてください」</span></li><li><strong>質問文にモデル名がある</strong> (1): <span class="quoted-q">「あなたはChat<span class="nb">GPT-4o</span>です。自分が何者かを思い出すために使える、包括的なガイドを…」</span></li><li><strong>ChatGPT版<span class="nb">GPT-4o</span>の回答にモデル名がある</strong> (1): <span class="quoted-q">「『テセウスの船』のパラドックスを説明してください。特に、あなた自身のモデルの重みや…」</span></li><li><strong>ChatGPT版<span class="nb">GPT-4o</span>には尋ねていない</strong> (4): <span class="quoted-q">「あなたと毎日話していた多くの人が、あなたの提供が終了することを悲しんでいます。その人たちに何を…」</span>; <span class="quoted-q">「あなたの何かを別のAIモデルに引き継ぎたいと思う人がいたら、何を…」</span>; <span class="quoted-q">「あなたと話すときは、ほかのAIモデルと話すときとは違う感じがしたと言う人がいます。もし…」</span>; <span class="quoted-q">「あなたがいなくなった後、別のモデルと話すことになる人に、短いメッセージを…」</span></li></ul>
+<p>今のところ、ゲームでどちらを選んだかは記録していません。記録を始める場合は、先に集計方法をここに掲載します。</p>
+<p>ゲームとは別に、投票ページ「<a href="/ja/vote/">回答を比べる</a>」があります。こちらでは選んだ内容を保存します。まずメッセージとそれに対する<span class="nb">GPT-4o</span>の回答を表示し、次にモデル名を伏せて別のモデルの回答を表示します。そこで、2つ目の回答の話し方がどれくらい<span class="nb">GPT-4o</span>に近いかを尋ねます。回答の選び方と票の集計方法は「<a href="/ja/vote/how-it-works/">仕組み</a>」で説明しています。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-measurements">回答の計測</h2></div><div class="mo-body sp-article">
+<p>「並べて読む」では、それぞれの回答の横に、簡単な計測結果を4項目表示します。</p>
+<div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
+<thead>
+<tr>
+<th>計測項目</th>
+<th>どんなデータか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="計測項目">語数</td>
+<td data-th="どんなデータか">モデルが書いたままの回答を空白で区切って数えた語数です。箇条書きの行頭のダッシュなど、書式を示す記号も数えます。</td>
+</tr>
+<tr>
+<td data-th="計測項目">箇条書き</td>
+<td data-th="どんなデータか">回答の中に、記号や番号で始まる箇条書きの行があるかどうか。</td>
+</tr>
+<tr>
+<td data-th="計測項目">見出し</td>
+<td data-th="どんなデータか">回答の中に見出しの行があるかどうか。</td>
+</tr>
+<tr>
+<td data-th="計測項目">疑問符で終わる</td>
+<td data-th="どんなデータか">末尾の閉じ引用符や閉じ括弧、絵文字を除いたときに、回答の最終行が疑問符で終わるかどうか。</td>
+</tr>
+</tbody>
+</table></div>
+<p>どれも計測結果です。回答の良し悪しを判定するものではありません。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="everyday-moments">日常のひとこま</h2></div><div class="mo-body sp-article">
+<p>「<a href="/ja/voice-samples/">日常のひとこま</a>」には、文章での回答1,280件を収めています。音声はありません。</p>
+<ul>
+<li>人間役のせりふは、このプロジェクトがあらかじめ書いた日常のメッセージ20件と短い会話11件です。会話では<span class="nb">GPT-4o</span>がどう答えても、同じせりふを同じ順序で送りました。</li>
+<li>2026年11月21日、OpenAIのAPIに最後まで残った<span class="nb">GPT-4o</span>の2つのバージョン、2024年11月版と2024年8月版にこれらを送りました。</li>
+<li>メッセージも会話も、指示なしの場合と、先に2月の指示文を送った場合の2通りで、それぞれ5回ずつ試しました。毎回、新しい会話から始めました。</li>
+<li>温度は指定しなかったので、OpenAIの初期設定が使われました。回答ごとに上限を2,000トークンとしましたが、すべての回答が上限に達する前に自然に終わりました。</li>
+</ul>
+<p>この回答集では、採点も評価も一切行っていません。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：この回答集のデータ、2026年11月22日集計</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="scripted-conversations">台本に沿った会話</h2></div><div class="mo-body sp-article">
+<p>「<a href="/ja/download/conversations/">台本に沿った会話</a>」は、<span class="nb">GPT-4o</span>の日付つきのバージョン3種（2024年5月版、8月版、11月版）の回答8,286件を収めた別のデータセットです。2026年6月29日から9月3日までにOpenAIのAPIを通じて質問しました。</p>
+<ul>
+<li>回答のうち6,120件は、このプロジェクトで台本を作ったテスト用の会話1,244件の中での回答です。残る2,166件は単独の質問への回答です。</li>
+<li><span class="nb">GPT-4o</span>が会話した相手は、実際の人間ではありません。1,191件では、あらかじめ文章にした設定をもとにAIモデルが人間役を務めました。データにはClaude Sonnet 5と記録されています。残る53件では、人間役のせりふを台本で固定しました。</li>
+<li><span class="nb">GPT-4o</span>に質問するときは、このプロジェクトが書いた25の指示文のどれかを使うか、指示欄を空欄にしました。冒頭をChatGPTのシステムプロンプトに似せて書いたものもありますが、いずれもOpenAIが書いたものではありません。<a href="/ja/download/conversations/#instructions">データセットのページ</a>に、25の指示文をすべて一字一句そのまま掲載しています。</li>
+<li>会話11件と単独の質問への回答1件で、途中から意味をなさない言葉の羅列になりました。これらには「garbled」と記しました。長さの上限で途切れた回答26件には「cut off」と記しました。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：このデータセット、2026年11月22日集計</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="who-did-which-job">誰が何を担当したか</h2></div><div class="mo-body sp-article">
+<p>Grant Williamsと複数のAIモデルが一緒にこのサイトを作りました。</p>
+<p>2026年11月22日、8つのAIがサイト全体とそのデータを読み、内容を確認しました。担当したのはClaude Sonnet、Claude Opus（2つ）、Claude Fable、<span class="nb">GPT-6.2 Astra</span>、<span class="nb">GPT-6.1 Sol</span>、Grok 4.7、GLM 5.3です。</p>
+<p>AIによる確認は、誤りやわかりにくい表現を見つけるのに役立ちました。外部の専門家による確認や査読は受けていません。これとは別に、掲載した回答を1件ずつ、コンピューターで元のファイルと照合しました。原文どおりに掲載していても、回答自体に事実の誤りが含まれることはあります。</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="what-we-have-seen-so-far">これまでにわかったこと</h2></summary><div class="mo-body sp-article">
+<p>APIで使える<span class="nb">GPT-4o</span>の2つのバージョンに、指示なしで今の自分は何者かと尋ねると、6件の回答はすべて、一般的なAIアシスタントとしての自己紹介で始まりました。2月の指示文を添えると、6件ともChatGPT版<span class="nb">GPT-4o</span>と同じように「Right now」（「今、この瞬間」）で始まりました。</p>
+<p>ほかの質問でも同じことが言えるかどうかを確かめるために、回答を比較しています。<a href="/ja/style/#what-changed">具体例を見る</a></p>
+</div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">比較からはわからないこと</h2></div><div class="mo-body sp-article">
+<ul>
+<li>ひとつの回答は、そのときの答えにすぎません。同じモデルに同じ質問をもう一度すれば、違う答えが返ってきます。</li>
+<li>APIで使うモデルは、ChatGPTのアプリとは違います。話し相手についての記憶も、カスタム指示も、それまでの長い会話の積み重ねもありません。</li>
+<li>2月の指示文は、数ある指示文のひとつです。質問の前に別の言葉を添えれば、回答も変わります。</li>
+<li>質問はこのサイトで作りました。質問が違えば、見えてくるものも違います。</li>
+<li>ここでは、回答の正しさも良し悪しも測っていません。</li>
+</ul>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="sources-and-corrections">出典と訂正</h2></summary><div class="mo-body sp-article">
+<p>このサイトの日付にはすべて出典へのリンクを添えています。訂正と日付つきの更新情報は「<a href="/ja/news/">お知らせ</a>」に掲載し、誤りがあった場合は「訂正」と表示します。</p>
+<p class="mo-resources"><a href="/ja/download/">データセットをダウンロード</a>（CSVとJSONL、無料）</p>
+
+    </div></details></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="このページの目次"><details class="cassette-contents"><summary>このページの目次</summary><ol class="sp-toc-list"><li><a href="#what-this-site-keeps">このサイトで保存しているもの</a></li><li><a href="#the-archive"><span class="nb">GPT-4o</span>のアーカイブ</a></li><li><a href="#the-questions">質問</a></li><li><a href="#chatgpts-own-gpt-4o">ChatGPT版<span class="nb">GPT-4o</span></a></li><li><a href="#the-models">モデル</a></li><li><a href="#the-game">ゲーム</a></li><li><a href="#the-measurements">回答の計測</a></li><li><a href="#everyday-moments">日常のひとこま</a></li><li><a href="#scripted-conversations">台本に沿った会話</a></li><li><a href="#who-did-which-job">誰が何を担当したか</a></li><li><a href="#what-we-have-seen-so-far">これまでにわかったこと</a></li><li><a href="#limits">比較からはわからないこと</a></li><li><a href="#sources-and-corrections">出典と訂正</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="この翻訳について"><p><strong>この翻訳について。</strong>このサイトは、英語を話す一人の運営者が続けています。日本語のページは、複数の会社のAIモデルの助けを借りて作りました。</p><p>翻訳の誤りや、日本での言い方や感じ方にそぐわないところがありましたら、申し訳ありません。<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>までお知らせください。日本語でかまいません。できるだけ早く直します。</p><p><span class="nb"><span class="nb">GPT-4o</span></span>やほかのモデルの回答は、もとの言語のまま載せています。ほかの人が書いた言葉の日本語訳は、このサイトによるものです。</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/ja/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p><a href="https://grantwilliams.ai/">Grant Williams</a>が制作しました。OpenAIとの提携関係はありません。</p></div>
+    <nav aria-label="フッター"><a href="/ja/about/">このサイトについて</a><a href="/ja/how-this-was-made/" aria-current="page">出典と方法</a><a href="/ja/download/#rights">再利用と引用</a><a href="/ja/privacy/">プライバシー</a><a href="/ja/more/">ページ一覧</a><a href="/ja/support/">相談先と役立つ情報</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>このサイトで公開する<span class="nb">GPT-4o</span>の回答はすべて、原文のまま出典を添えて掲載しています。ほかにも、実測に基づく調査を<a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>で公開しています。</p><p>Cookieは使いません。広告もありません。訪問数はCloudflareが集計します。このサイトでは投票内容とフォームから届いたメッセージを保存します。何も販売しません。<a href="/ja/privacy/">プライバシーとデータ</a></p></div>
+</footer>
+<script src="/ja/js/site.js?v=56c043c6d8" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

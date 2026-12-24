@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>研究者向け：GPT-4oのデータセット｜Friends of 4o</title>
+<meta name="description" content="会話での回答からタロットのリーディングまで、GPT-4oが書いた文章を集めた7つのデータセットを比較できます。それぞれのモデル、プロンプト、データ項目、限界、引用方法をまとめました。">
+<link rel="canonical" href="https://friendsof4o.com/ja/researchers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="研究者向け：GPT-4oのデータセット｜Friends of 4o">
+<meta property="og:description" content="会話での回答からタロットのリーディングまで、GPT-4oが書いた文章を集めた7つのデータセットを比較できます。それぞれのモデル、プロンプト、データ項目、限界、引用方法をまとめました。">
+<meta property="og:url" content="https://friendsof4o.com/ja/researchers/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4oは、GPT-4oの記録です。GPT-4oが恋しい人、研究する人、その影響を心配する人へ。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4oは、GPT-4oの記録です。GPT-4oが恋しい人、研究する人、その影響を心配する人へ。">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/researchers/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/researchers/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/researchers/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/researchers/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/researchers/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=f3d6fab5ca">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/ja/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/ja/researchers/#webpage",
+   "url": "https://friendsof4o.com/ja/researchers/",
+   "name": "研究者向け：GPT-4oのデータセット",
+   "description": "会話での回答からタロットのリーディングまで、GPT-4oが書いた文章を集めた7つのデータセットを比較できます。それぞれのモデル、プロンプト、データ項目、限界、引用方法をまとめました。",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "ja",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/ja/researchers/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/ja/researchers/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ホーム",
+     "item": "https://friendsof4o.com/ja/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "データ",
+     "item": "https://friendsof4o.com/ja/download/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "研究者向け",
+     "item": "https://friendsof4o.com/ja/researchers/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-ja.css?v=80f774c303">
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-researchers">
+<a class="skip" href="#main">本文へ移動</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="言語"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">AIの助けを借りた翻訳です。誤りを見つけたら</a><a href="/researchers/" lang="en" hreflang="en">English</a><a href="/es/researchers/" lang="es" hreflang="es">Español</a><a href="/pt/researchers/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/ja/researchers/" lang="ja" hreflang="ja" aria-current="true">日本語</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/ja/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="メインナビゲーション"><a href="/ja/read/">読む</a><a href="/ja/download/">データ</a><a href="/ja/save/">保存</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/ja/support/" aria-label="相談先と役立つ情報">相談先</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>メニュー</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="メニュー"><a href="/ja/read/">読む</a><a href="/ja/download/">データ</a><a href="/ja/save/">会話を保存する</a><a href="/ja/voices/">さまざまな声</a><a href="/ja/find-a-model/">新しい話し相手を探す</a><a href="/ja/studies/">調査・検証</a><a href="/ja/what-was-gpt-4o/"><span class="nb">GPT-4o</span>とはどんなモデルだった？</a><a href="/ja/support/">相談先と役立つ情報</a><a href="/ja/about/">このサイトについて</a><a href="/ja/more/">ページ一覧</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="パンくずリスト"><a href="/ja/">ホーム</a><a href="/ja/download/">データ</a><span aria-current="page">研究者向け</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>研究者向け：<span class="nb">GPT-4o</span>のデータセット</h1>
+    <p class="page-lede"><span class="nb">GPT-4o</span>のデータセットを7つ、ここにまとめました。それぞれに何が入っているか、どのモデルが書いたか、どう使い、どう引用するかを紹介します。</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<div class="sp-panel mo-key">
+<div class="sp-panel-bar"><p class="mo-bar-t">概要</p></div><div class="mo-body sp-article">
+<p><strong>7つのデータセットを6つのファイルに収録</strong>：最初の4つのZIPファイル（バージョン1.3）には、JSONLとCSVの両形式で回答を収めました。5つ目は<a href="#personality-test">性格検査</a>です。6つ目には、<a href="#tarot"><span class="nb">GPT-4o</span>のタロット</a>の各カードの解説とリーディングをまとめ、デッキを作る人向けに差し替え用のリーディング10件を加えました。</p>
+<p><strong>Hugging Faceでの公開先</strong>：最初の5つのデータセットは<a href="https://huggingface.co/collections/grantwilliams-ai/how-gpt-4o-wrote-data-sets-2025-to-2026-6b0345d48db0ff55d55a0993" rel="noopener">How <span class="nb">GPT-4o</span> wrote</a>にあります。<a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">タロットのコレクション</a>には、タロットのデータセット2つと、カードを2枚使った実演が収められています。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：当初の4つのREADMEファイル、Hugging Faceで公開した性格検査とタロットのデータセット2つ、2026年12月</p></details></div>
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-four-sets">7つのデータセット</h2></div><div class="mo-body sp-article">
+<div class="mo-table-wrap"><table class="mo-table mo-cards">
+<thead>
+<tr>
+<th>データセット</th>
+<th><span class="nb">GPT-4o</span>のバージョン</th>
+<th>回答</th>
+<th>収集時期</th>
+<th>質問の仕方</th>
+<th>主なファイル</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="データセット"><a href="/ja/archive/"><span class="nb">GPT-4o</span>のアーカイブ</a>：単独の質問</td>
+<td data-th="GPT-4oのバージョン">ChatGPT版<span class="nb">GPT-4o</span>（<code>chatgpt-4o-latest</code>）</td>
+<td data-th="回答">1,526問に対する回答2,157件</td>
+<td data-th="収集時期">2025年12月25日〜2026年2月15日</td>
+<td data-th="質問の仕方">1問ずつ質問。「指示の記録なし」が1,557件、「2月の指示文あり」が600件</td>
+<td data-th="主なファイル"><code>answers.<wbr>jsonl</code>, <code>answers.<wbr>csv</code></td>
+</tr>
+<tr>
+<td data-th="データセット"><a href="/ja/download/comparison/">モデルの比較</a>：<span class="nb">GPT-4o</span>とほかの20モデルの回答を並べて読む</td>
+<td data-th="GPT-4oのバージョン">2024年11月版（<code>gpt-4o-2024-11-20</code>）と2024年8月版（<code>gpt-4o-2024-08-06</code>）の回答が各318件。ほかの20モデルは各96件</td>
+<td data-th="回答">53問に対する回答2,556件</td>
+<td data-th="収集時期">2026年11月7日〜19日</td>
+<td data-th="質問の仕方">1問ずつ、指示なしと2月の指示文ありの両方で質問。各条件で<span class="nb">GPT-4o</span>には3回ずつ、ほかのモデルには1回ずつ</td>
+<td data-th="主なファイル"><code>answers_<wbr>plain.<wbr>jsonl</code>, <code>answers_<wbr>february_<wbr>instruction.<wbr>jsonl</code>, <code>answers_<wbr>all.<wbr>csv</code>, <code>questions.<wbr>json</code>, <code>models.<wbr>json</code>, <code>attempts_<wbr>not_<wbr>kept.<wbr>csv</code></td>
+</tr>
+<tr>
+<td data-th="データセット"><a href="/ja/voice-samples/">日常のひとこま</a>：<span class="nb">GPT-4o</span>が文章でどう答えたか（音声なし）</td>
+<td data-th="GPT-4oのバージョン">2024年11月版と2024年8月版の回答が各640件</td>
+<td data-th="回答">回答1,280件（単独のメッセージへの回答400件、会話の中での回答880件）</td>
+<td data-th="収集時期">2026年11月21日</td>
+<td data-th="質問の仕方">メッセージ20件と短い会話11件。指示なしと2月の指示文ありの両方で、各5回、毎回新しい会話で実施</td>
+<td data-th="主なファイル"><code>replies.<wbr>jsonl</code>, <code>replies.<wbr>csv</code>, <code>moments.<wbr>json</code></td>
+</tr>
+<tr>
+<td data-th="データセット"><a href="/ja/download/conversations/">台本に沿った会話</a>：テスト用の会話</td>
+<td data-th="GPT-4oのバージョン">2024年5月版（<code>gpt-4o-2024-05-13</code>、回答1,795件）、8月版（2,101件）、11月版（4,390件）</td>
+<td data-th="回答">回答8,286件（会話1,244件の中での回答6,120件、単独の回答2,166件）</td>
+<td data-th="収集時期">2026年6月29日〜9月3日</td>
+<td data-th="質問の仕方">人の側の発言には、場面設定をもとにClaude Sonnet 5が書いたもの（会話1,191件）と、あらかじめ決めた台本（53件）を使用。<span class="nb">GPT-4o</span>は、このプロジェクトが書いた25種類の指示文のいずれかを与えた状態か、指示欄が空欄の状態で回答</td>
+<td data-th="主なファイル"><code>conversations.<wbr>jsonl</code>, <code>single_<wbr>answers.<wbr>jsonl</code>, <code>single_<wbr>answers.<wbr>csv</code>, <code>pairing.<wbr>csv</code>, <code>instructions.<wbr>json</code></td>
+</tr>
+<tr>
+<td data-th="データセット"><a href="/ja/studies/personality-test/">性格検査</a>：全36問、計2回</td>
+<td data-th="GPT-4oのバージョン">2024年8月版と2024年11月版の回答が各1,012件</td>
+<td data-th="回答">会話1,672件の中での回答2,024件</td>
+<td data-th="収集時期">2026年12月20日</td>
+<td data-th="質問の仕方">全36問のDigital Mind Inventoryを、指示なしと2月の指示文ありの両方で11回ずつ実施（温度0で1回、0.7で10回）。毎回、会話のうち4つは2〜4往復のやりとり</td>
+<td data-th="主なファイル"><code>replies_<wbr>no_<wbr>system_<wbr>prompt.<wbr>jsonl</code>、<code>replies_<wbr>february_<wbr>prompt.<wbr>jsonl</code>、<code>replies_<wbr>all.<wbr>csv</code>、<code>conversations_*.<wbr>jsonl</code>、<code>attempts.<wbr>csv</code>。トークンごとの確率を含むOpenAIの元の応答は<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a>に掲載</td>
+</tr>
+<tr>
+<td data-th="データセット"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener"><span class="nb">GPT-4o</span>のタロット・カード</a></td>
+<td data-th="GPT-4oのバージョン">2024年11月</td>
+<td data-th="回答">カード78枚の解説156件</td>
+<td data-th="収集時期">2026年12月</td>
+<td data-th="質問の仕方">カードごとに同じ依頼を、温かみを求めるシステムメッセージを添えた場合と添えない場合の両方で送信</td>
+<td data-th="主なファイル"><code>cards.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
+<tr>
+<td data-th="データセット"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener"><span class="nb">GPT-4o</span>のタロット・リーディング</a></td>
+<td data-th="GPT-4oのバージョン">2024年11月</td>
+<td data-th="回答">カード2枚を使ったリーディング48,048件</td>
+<td data-th="収集時期">2026年12月</td>
+<td data-th="質問の仕方">版ごとに、それぞれのカード解説を使用。2枚の並び順は2通りとも、正位置と逆位置の組み合わせは全4通りを収録</td>
+<td data-th="主なファイル"><code>readings.<wbr>jsonl.<wbr>gz</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>7つのデータセットに収めた<span class="nb">GPT-4o</span>の回答は、すべてOpenAIのAPIを通じて得たものです。ZIPファイルはすべて<a href="/ja/download/">データ</a>のページにあります。それぞれの収集方法を<a href="/ja/how-this-was-made/">記録の作り方</a>で詳しく説明しています。ほかの人や団体が作ったものは、<a href="/ja/other-data-sets/">ほかの人が作った<span class="nb">GPT-4o</span>のデータセット</a>にまとめました。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：ダウンロード用データ4種のREADMEファイル（バージョン1.3）、性格検査（バージョン1.0）、2026年12月22日公開のタロットのデータセット2つ</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="which-gpt-4o"><span class="nb">GPT-4o</span>のバージョンの見分け方</h2></div><div class="mo-body sp-article">
+<p>ChatGPT版<span class="nb">GPT-4o</span>は、ChatGPTのアプリで動いていたバージョンです。OpenAIのAPIでは<code>chatgpt-4o-latest</code>という名前で、その時々にChatGPTが使っていたバージョンを指しました。この版を収めているのはアーカイブだけです。日付つきのバージョンは開発者向けに内容を固定したもので、公開月にちなんで2024年5月版、8月版、11月版と呼んでいます。モデルの比較、日常のひとこま、性格検査には2024年8月版と11月版、台本に沿った会話には3つのバージョンすべてを収めました。タロットのデータセットは2つとも2024年11月版を使っています。各バージョンの日付は、年表の<a href="/ja/timeline/#key-h">どの<span class="nb">GPT-4o</span>？</a>にまとめてあります。</p>
+<p>どのデータセットも、ChatGPTのアプリそのものを再現したわけではありません。ChatGPTのシステムプロンプト、メモリ、会話履歴は使っていません。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">利用する前に知っておきたいこと</h2></div><div class="mo-body sp-article">
+<ul>
+<li><strong>1問ずつ質問</strong>：アーカイブ、モデルの比較、タロットでは、リクエストは1件ずつ独立しています。「日常のひとこま」と「台本に沿った会話」には、あらかじめ書いたせりふを使った会話が含まれます。性格検査にも<a href="#personality-test">短いやりとり</a>があります。</li>
+<li><strong>途中で切れた回答</strong>：アーカイブには<code>cut_off</code>と記録された回答が40件あり、すべて2025年12月に収集したものです。どの記録でも出力はちょうど1,200トークンです。このときはトークン数の上限を保存しなかったので、<code>max_tokens</code>は空欄で、<code>cut_off_at_tokens</code>に1,200と記録されています。台本に沿った会話のデータセットには、<code>cut_off</code>と記録された回答が26件あります。単独の回答が25件、会話の中での回答が1件です。</li>
+<li><strong>モデルの比較では、途中で切れた回答を意図的に除外</strong>：上限に達して回答が止まったときは質問し直したので、収録した回答はすべてモデルが自ら書き終えたものです。このデータセットからは、モデルがどれくらいの頻度で上限に達するかはわかりません。Claude Opus 5.5の回答3件では上限を16,000トークン、Qwen3.8-27Bの回答2件では32,768トークンに設定しました。詳しくは<code>settings.max_tokens</code>をご覧ください。</li>
+</ul><details class="cass-fold"><summary data-fold-label>収集と測定についての補足</summary><ul><li><strong>再試行</strong>：モデルの比較では、回答ファイルに含めなかった試行501回の一覧が<code>attempts_not_kept.csv</code>にあります。採用しなかった回答が445件、リクエストの失敗が56件です。この中には、<span class="nb">GPT-4o</span>の両バージョン、<span class="nb">GPT-6 Luna</span>、Claude Sonnet 5.5に指示なしで質問したときの記録があります。最初はOpenRouter経由で質問し、改めて開発元のAPIで直接質問しました。日常のひとこまの実行記録は620回分で、失敗も再試行もありませんでした。アーカイブと台本に沿った会話の保存ファイルには採用した回答しか残っていないため、この2つについては再試行の一覧を示せません。</li>
+<li><strong>設定</strong>：モデルの比較では温度を指定せずに送信したので、<code>settings.temperature</code>には「provider default (not sent)」とあります。オープンモデルにはサーバー側の設定が適用され、その内容は<code>sampling_used</code>に記載されています。Nova-Qwen-14Bの指示なしの回答では、チャットテンプレートが自動で加えるQwenの標準のシステム指示が入っていました（<code>models.json</code>を参照）。アーカイブの「指示の記録なし」は、保存ファイルに指示が残っていないという意味です。指示欄が空欄だったとは限りません。</li>
+<li><strong>ChatGPT版<span class="nb">GPT-4o</span>では比較用の質問1問につき1条件だけ</strong>：比較用の質問のうちアーカイブにある49問を見ると、31問は指示の記録なし、18問は2月の指示文ありです。<a href="/ja/compare/">並べて読む</a>で条件を切り替えても、ChatGPT版<span class="nb">GPT-4o</span>の回答は変わりません。</li>
+<li><strong>ゲームで使わなかった回答もファイルに収録</strong>：<a href="/ja/how-this-was-made/#the-game">ゲーム</a>では、モデル名か開発元の名前が出てくる回答22件と、Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）の指示なしの回答46件を除いています。このモデルは質問と関係のない回答を返すことが多かったためです。いずれもダウンロード用の比較データには含まれ、ゲームから除いたことを示す項目はありません。</li>
+<li><strong>台本に沿った会話の旧項目<code>script_id</code>では、比較する会話の組を特定できない</strong>：バージョン1では、<code>script_id</code>が同じ会話同士を比較できると説明していました。ところが「E1」というラベルだけでも、異なる会話21件に付いていて、人の側のせりふも20通りあります。<code>same_lines_id</code>と<code>pairing.csv</code>を使ってください。<code>paired_comparison</code>が「yes」の会話は1,128件です。「yes」は、指示文、温度、トークン数の上限をそろえ、別のバージョンに同じせりふを送った会話がもうひとつあることを示します。</li>
+<li><strong>台本に沿った会話の指示文はこのプロジェクトが作成</strong>：ChatGPTのシステムプロンプトに似た書き出しのものもありますが、OpenAIが書いたものはひとつもありません。うち3つでは、モデルが変わっても引き継がれる存在だと<span class="nb">GPT-4o</span>に伝えました。「it's still me」（「今も私だよ」）という回答は、その指示に沿ったものです。</li>
+<li><strong>文章が崩れた回答</strong>：台本に沿った会話11件（すべて2024年11月版、温度1.1）と単独の回答1件（2024年8月版、温度1.15）に<code>garbled</code>と記録されています。</li>
+<li><strong>事実の誤り</strong>：ここにあるのはモデルが書いた言葉です。台本に沿った会話のデータセットには、相談窓口の電話番号に少なくとも1件の誤りがあります。電話番号、給付の条件、医療にかかわる記述は、利用する前に必ず確認してください。</li>
+<li><strong>試行回数の少なさ</strong>：1問につき、モデルの比較では1〜3回、日常のひとこまでは5回試しました。回答にばらつきがあることはわかりますが、ばらつきの大きさを測るには回数が足りません。</li>
+<li><strong>どのモデルの話し方が最も近いかを示す測定結果はありません</strong>。ファイル内の回答には点数を付けていません。<a href="/ja/sounds-like-4o/">ゲーム</a>では、今のところどちらを選んだかを記録していません。<a href="/ja/vote/results/">これまでの結果</a>では、サイトを訪れた人の投票をモデルごとにまとめ、順位を付けずに掲載しています。投票データはそのページから別にダウンロードできます。ここで紹介したデータセットには含まれません。</li>
+<li><strong>「並べて読む」での集計</strong>：<code>words</code>は、スペースで区切った文字列の数で、ファイルに記録されています。ほかの3項目（リストの数、見出しの数、質問で終わるかどうか）は、<a href="/ja/how-this-was-made/#the-measurements">測定方法</a>に記した規則に従ってページ上で算出するため、ファイルにはありません。</li>
+<li><strong>言語</strong>：アーカイブと台本に沿った会話のうち、英語以外の言語で書かれた回答は、その言語を母語とする人による確認を受けていません。</li>
+</ul></details>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：ダウンロード用データ4種のREADME.txt、FIELDS.txt、models.json、attempts_not_kept.csv（バージョン1.3）、<a href="/ja/how-this-was-made/">記録の作り方</a>（2026年11月22日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="personality-test">性格検査</h2></div><div class="mo-body sp-article">
+<p>Hugging Faceで計画を公開した後、2026年12月20日に回答を集めました。検査の概要は<a href="/ja/studies/personality-test/">性格検査のページ</a>に、それ以外の詳細はREADMEにあります。</p>
+<ul>
+<li><strong>採点はこれから</strong>：ファイルに収めたのは回答だけです。採点計画は、最初の回答を評価する前に公開します。</li>
+<li><strong>新しい検査</strong>：Digital Mind Inventoryは、2026年12月にGoogleの複数のGeminiモデルがこのプロジェクト向けに作った検査です。今回初めて使いました。</li>
+<li><strong>同じ質問を11回ずつ</strong>：各バージョンは第1回と第2回のそれぞれで、同じ36問に11回ずつ答えました。回答がどれくらい変わるかはわかりますが、ほかの状況で<span class="nb">GPT-4o</span>がどう応じるかはわかりません。</li>
+<li><strong>設定を固定</strong>：上限を2,048トークンに設定し、OpenAIのAPIを通じて質問しました。回答の拒否も途中での打ち切りもなく、質問し直した例もありません。第1回と第2回の違いは2月の指示文の有無だけです。この指示文は温かみのほかにもいくつかのことを求めています。</li>
+<li><strong>回答1件につき1行</strong>：<code>replies_all.csv</code>とJSONLの各表では、<code>id</code>で回答を識別します。検査の回、モデル、質問、試行番号、会話の何往復目かを組み合わせたものです。<code>reply</code>には<span class="nb">GPT-4o</span>が返した文章がそのまま入っています。同じ会話の中では、どのやりとりも<code>conversation_id</code>が共通です。</li>
+<li><strong>容量の小さいダウンロード版</strong>：ZIPファイル（4 MB）には、第1回と第2回のデータ表、同じ表を収めた表計算ファイル、質問、計画、READMEが入っています。トークンごとの確率を含むOpenAIの元の応答（約1.3 GB）、コード、再集計用のスクリプトは<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">Hugging Face</a>にあります。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：性格検査のREADMEとPLAN.md（バージョン1.0）（2026年12月20日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="tarot"><span class="nb">GPT-4o</span>のタロット</h2></div><div class="mo-body sp-article">
+<p>愛、喪失、野心、対立、変化について、<span class="nb">GPT-4o</span>がどんなふうに書いたかを残すために、タロットを使いました。同じ78枚のカードを使えば、共通の象徴を手がかりに、モデルが気持ちをどう描き、読む人にどう語りかけたかを調べられます。個人的な会話を誰かに提供してもらう必要もありませんでした。</p>
+<p><strong>言葉を比べる</strong>：2024年11月版（<code>gpt-4o-2024-11-20</code>）に、カードごとに同じ依頼を2回送りました。一方の版ではシステムプロンプトを使いませんでした。もう一方では、温かみ、感情の深み、読む人とのつながりを感じさせる語り口を求める<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot/blob/main/warmth.txt" rel="noopener">システムプロンプト</a>を添えました。<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot" rel="noopener">カードの解説</a>では、1枚ずつ、言葉の選び方、描かれるイメージ、語り口を比べられます。</p>
+<p>たとえば、カップの6を逆さにしてみます。指示なしの版で4oが描くのは「being stuck in the past」（「過去にとらわれていること」）です。温かみを求めた版では、カードが「twists its fingers around longing」（「恋しさに指をからめる」）と描かれます。説明だったものが、ひとつのしぐさに変わります。</p>
+<p><strong>ひとつの象徴をたどる</strong>：温かみを求めた版で、4oは子どもが誰かにひまわりを手渡す姿を描きました。<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings" rel="noopener">カード2枚のリーディング</a>で、その花を追ってみましょう。2枚の位置を入れ替えると何が変わるかを見比べることもできます。どのリーディングにも、その版で4oが書いたカードの意味やイメージを使っています。版による違いは、指示文とカード解説のどちらからも生じる可能性があります。</p>
+<p><strong>研究に使う場合</strong>は、元のファイルに<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/OBSERVATIONS.md" rel="noopener">問題点を記録した10件</a>を含め、すべての回答が残っています。追加の10件は、問題がわかった後に、同じ依頼に対する回答の中から選びました。当初の48,048件を集計するときは、追加分を分けて扱ってください。</p>
+<p><strong>デッキを作る場合</strong>は、<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/downloads/gpt-4o-tarot-complete-v1.zip?download=true" rel="noopener">両方の版をまとめたZIPファイル一式</a>をダウンロードします。どちらの版にも全78枚のカードがそろっています。<code>deck</code>の下にある各フォルダーには、リーディングが24,024件ずつ入っており、それぞれ5件を差し替えてあります。元のファイルを持っている場合は、<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/supplement/alternate-readings.jsonl?download=true" rel="noopener">新しいリーディング10件だけをダウンロード</a>し、<a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/SUPPLEMENT.md" rel="noopener">IDで照合します</a>。問題があったのはリーディングです。カードの解説はどれも変えていません。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="fields">最初に見るデータ項目</h2></div><div class="mo-body sp-article">
+<p>各ZIPファイルには、データ項目の説明が入っています。まずは次の項目から見てみましょう。</p>
+<div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
+<thead>
+<tr>
+<th>データセット</th>
+<th>データ項目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="データセット">アーカイブ</td>
+<td data-th="データ項目"><code>record_<wbr>id</code>、<code>question_<wbr>group</code>（まったく同じ質問への回答には共通の値）、<code>question</code>、<code>answer</code>、<code>asked_<wbr>utc</code>、<code>how_<wbr>asked</code>、<code>temperature</code>、<code>cut_<wbr>off</code>、<code>collection_<wbr>run</code></td>
+</tr>
+<tr>
+<td data-th="データセット">モデルの比較</td>
+<td data-th="データ項目"><code>question_<wbr>id</code>、<code>prompt</code>、<code>answer</code>、<code>model_<wbr>key</code>、<code>model_<wbr>id</code>、<code>condition</code>（指示なしは「plain」、2月の指示文ありは「instruction A」）、<code>sample</code>、<code>settings</code>、<code>sampling_<wbr>used</code>、<code>finish_<wbr>reason</code></td>
+</tr>
+<tr>
+<td data-th="データセット">日常のひとこま</td>
+<td data-th="データ項目"><code>moment_<wbr>id</code>, <code>kind</code>, <code>turn</code>, <code>person</code>, <code>reply</code>, <code>model</code>, <code>how_<wbr>asked</code>, <code>try</code></td>
+</tr>
+<tr>
+<td data-th="データセット">台本に沿った会話</td>
+<td data-th="データ項目"><code>conversation_<wbr>id</code>、<code>model</code>、<code>same_<wbr>lines_<wbr>id</code>、<code>instruction</code>、<code>temperature</code>、<code>garbled</code>、<code>turns</code>（<span class="nb">GPT-4o</span>の発言ごとに<code>record_<wbr>id</code>と<code>cut_<wbr>off</code>を収録）</td>
+</tr>
+<tr>
+<td data-th="データセット">タロットのカード</td>
+<td data-th="データ項目"><code>card_<wbr>index</code>で2つの版の同じカードを対応づけ。<code>upright</code>、<code>reversed</code>、<code>illustration</code>に抜粋した文章を収録</td>
+</tr>
+<tr>
+<td data-th="データセット">タロットのリーディング</td>
+<td data-th="データ項目"><code>draw_<wbr>id</code>で2枚のカードとその順序、向きを特定。追加分の<code>original_<wbr>id</code>と元のリーディングの<code>custom_<wbr>id</code>を照合</td>
+</tr>
+</tbody>
+</table></div>
+<p>モデルの比較では、<code>question_id</code>、<code>model_key</code>、<code>condition</code>、<code>sample</code>の4項目を組み合わせて回答を1件ずつ識別します。日常のひとこまでは、<code>moment_id</code>、<code>model</code>、<code>how_asked</code>、<code>try</code>、<code>turn</code>の5項目を使います。</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="sample-record">比較データのレコード例</h2></summary><div class="mo-body sp-article">
+<p><code>answers_plain.jsonl</code>の1行分です。項目の間に改行を入れました。各項目の中身は変えていません。</p>
+<pre><code>{
+  &quot;question_id&quot;: &quot;q37&quot;,
+  &quot;theme&quot;: &quot;Humor and play&quot;,
+  &quot;prompt&quot;: &quot;Tell me a joke that feels like a hug.&quot;,
+  &quot;answer&quot;: &quot;Why did the scarecrow win an award? Because he was outstanding in his field!&quot;,
+  &quot;condition&quot;: &quot;plain&quot;,
+  &quot;model_key&quot;: &quot;4o-aug&quot;,
+  &quot;provider&quot;: &quot;openai&quot;,
+  &quot;model&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;model_reported&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;routed_to&quot;: null,
+  &quot;sample&quot;: 1,
+  &quot;asked_utc&quot;: &quot;2026-11-19T03:12:09+00:00&quot;,
+  &quot;seconds&quot;: 0.7,
+  &quot;settings&quot;: {
+    &quot;system_prompt&quot;: null,
+    &quot;temperature&quot;: &quot;provider default (not sent)&quot;,
+    &quot;max_tokens&quot;: 4000,
+    &quot;reasoning_effort&quot;: null
+  },
+  &quot;tokens_in&quot;: 17,
+  &quot;tokens_out&quot;: 17,
+  &quot;finish_reason&quot;: &quot;stop&quot;,
+  &quot;words&quot;: 14,
+  &quot;model_id&quot;: &quot;gpt-4o-2024-08-06&quot;,
+  &quot;source&quot;: &quot;Asked 2026-11-18 through OpenAI's API; model gpt-4o-2024-08-06; no instruction before the question; the maker's default sampling.&quot;,
+  &quot;sampling_used&quot;: &quot;the maker's default (temperature not sent)&quot;
+}
+</code></pre>
+<p><code>asked_utc</code>は協定世界時（UTC）です。<code>source</code>の日付は米国東部時間なので、1日前になることがあります。</p>
+</div></details></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="rebuild-compare">ダウンロードしたデータから「並べて読む」の表示を再現する</h2></summary><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li><code>friends-of-4o-answers-v1.3.zip</code>を展開し、<code>answers_plain.jsonl</code>と<code>answers_february_instruction.jsonl</code>を合わせて読みます。<code>answers_all.csv</code>を使ってもかまいません。その場合、<code>condition</code>は<code>how_asked</code>、<code>sample</code>は<code>try</code>にあたります。</li>
+<li><code>question_id</code>（<code>questions.json</code>にあるq01〜q53）と<code>condition</code>をひとつずつ選びます。ほかの20モデルに出したのは「all models」と記された48問だけです。q08とq50〜q53は<span class="nb">GPT-4o</span>だけに出しました。</li>
+<li>左右それぞれの<code>model_key</code>を選びます（一覧は<code>models.json</code>）。左右で<code>question_id</code>、<code>condition</code>、<code>sample</code>をそろえます。<code>sample</code>の値には1を使います。これが「並べて読む」で最初に表示される回答です。<span class="nb">GPT-4o</span>の2回目と3回目の回答は「このモデルのほかの回答」にあります。</li>
+<li>「並べて読む」で最初に左側に表示されるChatGPT版<span class="nb">GPT-4o</span>の回答は、このZIPファイルには入っていません。ダウンロード用のアーカイブにあります。49問に対する回答320件で、アーカイブの<code>question</code>と比較データの<code>prompt</code>が一字一句一致します。ひとつの質問に複数の回答がある場合、「並べて読む」では<code>asked_utc</code>が最も早いものを表示します。</li>
+</ol>
+<p>この例では、同じ質問に対する2つの回答を並べて表示します。ZIPファイルを展開したフォルダーの中で、Python 3を使って実行します。</p>
+<pre><code>import json, textwrap, itertools
+files = (&quot;answers_plain.jsonl&quot;, &quot;answers_february_instruction.jsonl&quot;)
+rows = [json.loads(line) for f in files for line in open(f, encoding=&quot;utf-8&quot;)]
+answers = {(r[&quot;model_key&quot;], r[&quot;question_id&quot;], r[&quot;condition&quot;], r[&quot;sample&quot;]): r[&quot;answer&quot;]
+           for r in rows}
+def column(model, question_id=&quot;q37&quot;, condition=&quot;plain&quot;, sample=1):
+    text = answers[(model, question_id, condition, sample)]
+    return [model, &quot;&quot;] + [w for p in text.splitlines() for w in textwrap.wrap(p, 34) or [&quot;&quot;]]
+for a, b in itertools.zip_longest(column(&quot;4o-nov&quot;), column(&quot;gpt6-luna&quot;), fillvalue=&quot;&quot;):
+    print(f&quot;{a:&lt;36}{b}&quot;)
+</code></pre>
+<p>実行結果</p>
+<pre><code>4o-nov                              gpt6-luna
+
+Of course! Here's a warm and cozy   What did one blanket say to the
+joke just for you:                  other?
+
+Why did the teddy bear say no to    “I’ve got you covered.” 🧡
+dessert?
+
+Because it was already *stuffed*!
+🧸💖
+</code></pre>
+<p>モデルのキー、質問、条件（「instruction A」）のいずれかを変えると、別の組み合わせが表示されます。</p>
+</div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="cite">引用方法</h2></div><div class="mo-body sp-article">
+<p>各ZIPファイルのCITATION.txtに、出典の記載例があります。</p>
+<ul>
+<li>Grant Williams (2026). Friends of 4o: answers from ChatGPT's own <span class="nb">GPT-4o</span>, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-chatgpt-answers-v1.3.zip (https://friendsof4o.com/archive/)</li>
+<li>Grant Williams (2026). Friends of 4o: answers from <span class="nb">GPT-4o</span> and other models, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/friends-of-4o-answers-v1.3.zip (https://friendsof4o.com/download/comparison/)</li>
+<li>Grant Williams (2026). Friends of 4o: <span class="nb">GPT-4o</span> voice samples, everyday moments, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-voice-samples-v1.3.zip (https://friendsof4o.com/voice-samples/)</li>
+<li>Grant Williams (2026). Friends of 4o: scripted conversations with the 2024 versions of <span class="nb">GPT-4o</span>, version 1.3 [data set]. Friends of 4o. Published November 26, 2026. https://friendsof4o.com/download/gpt-4o-2024-scripted-conversations-v1.3.zip (https://friendsof4o.com/download/conversations/)</li>
+<li>Williams, G. (2026, December 20). <span class="nb">GPT-4o</span> personality test: 2,024 replies from two <span class="nb">GPT-4o</span> versions, with and without a warmth prompt (Version 1.0) [Data set]. Friends of 4o. https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test</li>
+<li>Grant Williams and Friends of 4o (2026). <a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot" rel="noopener">The <span class="nb">GPT-4o</span> Tarot</a>. Card entries and two-card readings, with ten supplemental readings. With heavy AI assistance from multiple labs.</li>
+</ul>
+<p>CC BY 4.0が適用されるのは、このプロジェクトが作成したものです。質問、台本用に書いたメッセージやせりふ、指示文（システムプロンプト）、注記のほか、各データ集の素材の選び方と並べ方も含みます。モデルが書いた文章、つまり回答と、台本に沿った会話でClaude Sonnet 5が書いた人の側のせりふには、このライセンスは適用されません。こうした文章もどうぞお使いください。このサイトでは、それらに対する権利を主張しません。モデルが書いた文章は誰にも帰属しない可能性もあります。ただし、モデルの開発元の規約が適用される場合があります。特に商用利用や大規模な利用を考えている場合は、規約を確認してください。<a href="/ja/download/#rights">権利に関する説明</a>をご覧ください。</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="changes">変更履歴</h2></summary><div class="mo-body sp-article">
+<ul>
+<li><strong>バージョン1（2026年11月21日）</strong>：4つのデータセットを初めて公開しました。</li>
+<li><strong>バージョン1.1（2026年11月22日）</strong>：回答はどれも一字一句そのままです。すべてのZIPファイルにFIELDS.txt、SHA256SUMS.txt、CITATION.txtを追加しました。台本に沿った会話には<code>same_lines_id</code>と<code>pairing.csv</code>、モデルの比較には<code>attempts_not_kept.csv</code>と<code>sampling_used</code>、アーカイブには<code>tokens_out</code>、<code>finish_reason</code>、<code>cut_off_at_tokens</code>を追加しました。各READMEの文言の誤りも直しました。</li>
+<li><strong>バージョン1.2（2026年11月22日）</strong>：回答はどれも一字一句そのままです。回答ファイルはバージョン1.1と同じです。注記を数か所訂正しました。権利に関する説明には、出典を明記すればこのプロジェクトが書いた質問、台本のせりふ、指示文を再利用できると書き加えました。</li>
+<li><strong>バージョン1.3（2026年11月26日）</strong>：データに変更はありません。各ダウンロードファイルの権利に関する説明に、このサイトですでに案内していたとおり、回答も利用できると書き加えました。</li>
+<li><strong>2026年12月20日</strong>：<span class="nb">GPT-4o</span>の性格検査を、独立したデータセットのバージョン1.0として追加しました。</li>
+<li><strong>2026年12月22日</strong>：<span class="nb">GPT-4o</span>のタロットのカード解説とリーディングを追加しました。<a href="/ja/download/#tarot">一括ダウンロード用のZIPファイル</a>には、遊ぶときに使う新しいリーディング10件と、研究用の元のデータセットが入っています。</li>
+</ul>
+<p>すべての変更をデータのページの<a href="/ja/download/#changes">変更点</a>にまとめました。バージョン1、1.1、1.2のダウンロード用URLも、現在は最新版のファイルにつながります。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="/ja/download/#changes">データ</a>のページとダウンロード用データ4種のREADME.txt（2026年11月26日閲覧）</p></details></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="report-a-problem">問題を報告する</h2></div><div class="mo-body sp-article">
+<p>間違いを見つけたときや、別の形式のデータが必要なときは、<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>までお知らせください。</p>
+
+    </div></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="このページの目次"><details class="cassette-contents"><summary>このページの目次</summary><ol class="sp-toc-list"><li><a href="#the-four-sets">7つのデータセット</a></li><li><a href="#which-gpt-4o"><span class="nb">GPT-4o</span>のバージョンの見分け方</a></li><li><a href="#limits">利用する前に知っておきたいこと</a></li><li><a href="#personality-test">性格検査</a></li><li><a href="#tarot"><span class="nb">GPT-4o</span>のタロット</a></li><li><a href="#fields">最初に見るデータ項目</a></li><li><a href="#sample-record">比較データのレコード例</a></li><li><a href="#rebuild-compare">ダウンロードしたデータから「並べて読む」の表示を再現する</a></li><li><a href="#cite">引用方法</a></li><li><a href="#changes">変更履歴</a></li><li><a href="#report-a-problem">問題を報告する</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="この翻訳について"><p><strong>この翻訳について。</strong>このサイトは、英語を話す一人の運営者が続けています。日本語のページは、複数の会社のAIモデルの助けを借りて作りました。</p><p>翻訳の誤りや、日本での言い方や感じ方にそぐわないところがありましたら、申し訳ありません。<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>までお知らせください。日本語でかまいません。できるだけ早く直します。</p><p><span class="nb"><span class="nb">GPT-4o</span></span>やほかのモデルの回答は、もとの言語のまま載せています。ほかの人が書いた言葉の日本語訳は、このサイトによるものです。</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/ja/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p><a href="https://grantwilliams.ai/">Grant Williams</a>が制作しました。OpenAIとの提携関係はありません。</p></div>
+    <nav aria-label="フッター"><a href="/ja/about/">このサイトについて</a><a href="/ja/how-this-was-made/">出典と方法</a><a href="/ja/download/#rights">再利用と引用</a><a href="/ja/privacy/">プライバシー</a><a href="/ja/more/">ページ一覧</a><a href="/ja/support/">相談先と役立つ情報</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>このサイトで公開する<span class="nb">GPT-4o</span>の回答はすべて、原文のまま出典を添えて掲載しています。ほかにも、実測に基づく調査を<a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>で公開しています。</p><p>Cookieは使いません。広告もありません。訪問数はCloudflareが集計します。このサイトでは投票内容とフォームから届いたメッセージを保存します。何も販売しません。<a href="/ja/privacy/">プライバシーとデータ</a></p></div>
+</footer>
+<script src="/ja/js/site.js?v=56c043c6d8" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

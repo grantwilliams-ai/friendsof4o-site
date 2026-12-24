@@ -1,0 +1,11 @@
+/* Japanese pages only. The fonts are the reader's own; nothing is loaded from outside. */
+:root:lang(ja) {
+  --type: "IBM Plex Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic Medium", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  line-break: strict;
+}
+:root:lang(ja) body { line-height: 1.75; }
+:root:lang(ja) :lang(ja):not(.cass-brand, .cass-brand *) { letter-spacing: 0; font-style: normal; text-transform: none; }
+:root:lang(ja) :is(h1, h2, h3, h4):lang(ja) { line-height: 1.38; word-break: auto-phrase; text-wrap: balance; }
+:root:lang(ja) :is(button, summary, .cass-primary a, .cass-support, .cass-directory a):lang(ja) { word-break: auto-phrase; }
+:root:lang(ja) h1:lang(ja) { line-height: 1.22; }
+:root:lang(ja) :is(p, li, dd, figcaption):lang(ja) { text-wrap: pretty; }

@@ -70,3 +70,15 @@ https://:version.friendsof4o-site.pages.dev/*
 
 /pt/vote/settings.json
   X-Robots-Tag: noindex
+
+/ja/archive-data/*
+  X-Robots-Tag: noindex
+
+/ja/data/*
+  X-Robots-Tag: noindex
+
+/ja/voice-data/*
+  X-Robots-Tag: noindex
+
+/ja/vote/settings.json
+  X-Robots-Tag: noindex
