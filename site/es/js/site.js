@@ -35,7 +35,7 @@
   /* ---- small helpers the other scripts share ---- */
   function usDate(iso) {            // 2026-12-11 -> December 11, 2026. The data's dates are already US Eastern.
     var p = String(iso).slice(0, 10).split('-');
-    return "{2} de {month1} de {3}".replace('{month1}', MONTHS[Number(p[1]) - 1]).replace('{2}', Number(p[2])).replace('{3}', p[0]);
+    return "{2} de {month1} de {3}".replace('{month1}', MONTHS[Number(p[1]) - 1]).replace('{2}', Number(p[2]) + (Number(p[2]) === 1 ? "" : '')).replace('{3}', p[0]);
   }
   function getJSON(path) {
     return fetch(root + 'data/' + path).then(function (r) {

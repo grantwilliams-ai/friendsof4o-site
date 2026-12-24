@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="pt-BR" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>Como coletamos as respostas do GPT-4o | Friends of 4o</title>
+<meta name="description" content="Veja como fizemos cada coleção do GPT-4o no Friends of 4o. Conheça as perguntas, os modelos, as datas e as configurações. Saiba quem fez o quê e o que os dados não mostram.">
+<link rel="canonical" href="https://friendsof4o.com/pt/how-this-was-made/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="Como coletamos as respostas do GPT-4o | Friends of 4o">
+<meta property="og:description" content="Veja como fizemos cada coleção do GPT-4o no Friends of 4o. Conheça as perguntas, os modelos, as datas e as configurações. Saiba quem fez o quê e o que os dados não mostram.">
+<meta property="og:url" content="https://friendsof4o.com/pt/how-this-was-made/">
+<meta property="og:image" content="https://friendsof4o.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Friends of 4o. Um registro do GPT-4o. Para quem sente falta dele, estuda o modelo ou se preocupa com ele.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og.png">
+<meta name="twitter:image:alt" content="Friends of 4o. Um registro do GPT-4o. Para quem sente falta dele, estuda o modelo ou se preocupa com ele.">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/how-this-was-made/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/how-this-was-made/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/how-this-was-made/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=58100a209f">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/pt/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/pt/how-this-was-made/#webpage",
+   "url": "https://friendsof4o.com/pt/how-this-was-made/",
+   "name": "Como coletamos as respostas do GPT-4o",
+   "description": "Veja como fizemos cada coleção do GPT-4o no Friends of 4o. Conheça as perguntas, os modelos, as datas e as configurações. Saiba quem fez o quê e o que os dados não mostram.",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "pt-BR",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/pt/how-this-was-made/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/pt/how-this-was-made/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://friendsof4o.com/pt/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Dados",
+     "item": "https://friendsof4o.com/pt/download/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Como foi feito",
+     "item": "https://friendsof4o.com/pt/how-this-was-made/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-how-this-was-made">
+<a class="skip" href="#main">Ir para o conteúdo principal</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="Idioma"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">Traduzido com ajuda de IA. Viu um erro?</a><a href="/how-this-was-made/" lang="en" hreflang="en">English</a><a href="/es/how-this-was-made/" lang="es" hreflang="es">Español</a><a href="/pt/how-this-was-made/" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português (Brasil)</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/pt/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="Principal"><a href="/pt/read/">Ler</a><a href="/pt/download/">Dados</a><a href="/pt/save/">Salvar</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/pt/support/" aria-label="Apoio e recursos">Apoio</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>Menu</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="Menu"><a href="/pt/read/">Ler</a><a href="/pt/download/">Dados</a><a href="/pt/save/">Salvar suas conversas</a><a href="/pt/voices/">Outras vozes</a><a href="/pt/find-a-model/">Fazer novas amizades</a><a href="/pt/studies/">Estudos</a><a href="/pt/what-was-gpt-4o/">O que foi o <span class="nb">GPT-4o</span>?</a><a href="/pt/support/">Apoio e recursos</a><a href="/pt/about/">Sobre este site</a><a href="/pt/more/">Todas as páginas</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="Caminho de navegação"><a href="/pt/">Início</a><a href="/pt/download/">Dados</a><span aria-current="page">Como foi feito</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>Como foi feito</h1>
+    <p class="page-lede">Veja como fizemos cada coleção deste site. Conheça as perguntas, os modelos, as datas e as configurações. Saiba quem fez o quê e o que os dados não mostram.</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="what-this-site-keeps">O que este site guarda</h2></div><div class="mo-body sp-article">
+<p>Este site guarda o que o <span class="nb">GPT-4o</span> escreveu. Não guarda a voz dele nem o histórico de conversas de quem visita o site. A única conversa real aqui é de Grant Williams e está em <a href="/pt/early-experiment/">Um dos primeiros experimentos</a>. Publicamos a conversa na íntegra, salvo alguns trechos retirados, com uma indicação em cada ponto em que houve um corte.</p>
+<p>Cada uma das quatro primeiras coleções tem uma seção abaixo. O <a href="/pt/studies/personality-test/">teste de personalidade</a> de dezembro de 2026 tem uma página própria e um <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-personality-test" rel="noopener">arquivo README no Hugging Face</a>.</p>
+<p>Para <a href="/pt/download/#tarot">O tarô do <span class="nb">GPT-4o</span></a>, o modelo de novembro de 2024 escreveu o texto de cada carta duas vezes. Em uma delas, pedimos também que escrevesse em tom acolhedor. Devolvemos ao modelo os textos que ele escreveu para cada edição e pedimos as leituras de duas cartas do respectivo baralho. O <a href="/pt/researchers/#tarot">guia de pesquisa</a> explica como estudar a linguagem e localizar as dez leituras que pedimos ao modelo que refizesse.</p>
+<ul class="sp-rows mo-rows">
+<li><a class="sp-row mo-row" href="#the-archive"><span><span class="sp-row-t">Acervo do <span class="nb">GPT-4o</span></span><span class="mo-colon">:</span><span class="sp-row-d"> respostas do <span class="nb">GPT-4o</span> do próprio ChatGPT, salvas nas últimas semanas em que esteve disponível.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#the-questions"><span><span class="sp-row-t">A comparação</span><span class="mo-colon">:</span><span class="sp-row-d"> o <span class="nb">GPT-4o</span> lado a lado com outros 44 modelos que responderam às mesmas perguntas.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#everyday-moments"><span><span class="sp-row-t">O <span class="nb">GPT-4o</span> em momentos do dia a dia</span><span class="mo-colon">:</span><span class="sp-row-d"> respostas a mensagens do dia a dia e a conversas curtas.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+<li><a class="sp-row mo-row" href="#scripted-conversations"><span><span class="sp-row-t">As conversas roteirizadas</span><span class="mo-colon">:</span><span class="sp-row-d"> as versões do <span class="nb">GPT-4o</span> com data de 2024 em conversas de teste.</span></span><svg class="sp-i" aria-hidden="true" focusable="false"><use href="#sp-chev"/></svg></a></li>
+</ul>
+<p>Publicamos cada resposta tal como foi dada. As datas e horas seguem o horário do leste dos Estados Unidos. Para baixar os arquivos, vá à <a href="/pt/download/">página Dados</a>.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-archive">Acervo do <span class="nb">GPT-4o</span></h2></div><div class="mo-body sp-article">
+<p><a href="/pt/archive/">O acervo</a> reúne 2.157 respostas do <span class="nb">GPT-4o</span> do próprio ChatGPT a 1.526 perguntas. Coletamos as respostas pela API da OpenAI de 25 de dezembro de 2025 a 15 de fevereiro de 2026. Enviamos cada pergunta separadamente, sem mais nada na conversa. Grant Williams e vários modelos avançados de IA escreveram as perguntas.</p>
+<ul>
+<li>Em 1.557 respostas, não há registro de instrução. Dessas, 861 têm o valor 0,7 registrado para o parâmetro temperature. Nas outras 696, não há registro de nenhum valor para esse parâmetro.</li>
+<li>Em fevereiro de 2026, pedimos 600 respostas com a instrução de fevereiro. Para 546 delas, usamos 0,85 como valor de temperature e, para 54, usamos 0,9.</li>
+<li>40 respostas longas atingiram um limite de extensão definido na coleta e foram interrompidas. Cada uma tem a marca “Interrompida”.</li>
+</ul>
+<p>Fizemos muitas perguntas mais de uma vez. Por isso, uma mesma pergunta pode ter várias respostas diferentes. Nada foi editado ou retirado.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fonte · Dados do próprio acervo, contagem de 22 de novembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-questions">As perguntas</h2></div><div class="mo-body sp-article">
+<p>A comparação põe o <span class="nb">GPT-4o</span> lado a lado com outros modelos que receberam as mesmas perguntas. Leia as respostas em <a href="/pt/compare/">Comparar</a>.</p>
+<p>São 53 perguntas em onze grupos. Fizemos 48 a todos os modelos e cinco só ao <span class="nb">GPT-4o.</span> Uma dessas cinco cita o <span class="nb">GPT-4o</span> pelo nome e quatro tratam da retirada dele.</p>
+<p>As perguntas testam o estilo. Não avaliamos a exatidão das respostas. Nenhuma delas tem uma resposta certa para pontuar.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="chatgpts-own-gpt-4o">O <span class="nb">GPT-4o</span> do próprio ChatGPT</h2></div><div class="mo-body sp-article">
+<p>O <span class="nb">GPT-4o</span> do próprio ChatGPT saiu da API da OpenAI em 17 de fevereiro de 2026. Antes disso, coletamos e guardamos 320 respostas dele a 49 dessas perguntas. Todas também estão no <a href="#the-archive">acervo</a>.</p>
+<ul>
+<li>Nas respostas de janeiro de 2026, não há registro de instrução.</li>
+<li>Para as respostas de fevereiro de 2026 que entram na comparação, usamos a instrução de fevereiro e o valor 0,85 para temperature. No acervo como um todo, os valores usados em fevereiro foram 0,85 e 0,9.</li>
+</ul>
+<p>Quando há mais de uma resposta à mesma pergunta no acervo, mostramos a primeira. É também a que o jogo usa. As demais estão em “Mais respostas do <span class="nb">GPT-4o</span> do próprio ChatGPT”.</p>
+<p>As <a href="/pt/read/">55 respostas para ler na íntegra</a> vêm de uma coleção maior, com 10.443 respostas, das quais 10.438 têm textos distintos.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-models">Os modelos</h2></div><div class="mo-body sp-article">
+<p>A cada modelo, fizemos as perguntas destinadas a ele de duas maneiras. Na primeira, não enviamos nada antes da pergunta. Na segunda, enviamos antes <a href="/pt/style/">a instrução de fevereiro</a>. Foi escrita por este projeto. O texto não é da OpenAI. Os outros 44 modelos receberam 48 das perguntas, uma vez de cada maneira. As duas versões do <span class="nb">GPT-4o</span> receberam todas as 53, três vezes de cada maneira.</p>
+<div class="mo-table-wrap"><table class="mo-table mo-cards">
+<thead><tr><th scope="col">Modelo</th><th scope="col">Quem fez</th><th scope="col">Pesos</th><th scope="col">Raciocínio</th><th scope="col">Como fizemos as perguntas</th><th scope="col">Versão exata</th><th scope="col">Respostas</th></tr></thead>
+<tbody>
+<tr>
+  <th scope="row">O <span class="nb">GPT-4o</span> do próprio ChatGPT</th>
+  <td data-th="Quem fez">OpenAI</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da OpenAI</td>
+  <td data-th="Versão exata"><code>chatgpt-4o-latest</code></td>
+  <td data-th="Respostas" class="num">320 no acervo</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span> (versão de novembro de 2024)</th>
+  <td data-th="Quem fez">OpenAI</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da OpenAI</td>
+  <td data-th="Versão exata"><code>gpt-4o-2024-11-20</code></td>
+  <td data-th="Respostas" class="num">159 sem instrução, 159 com a instrução</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-4o</span> (versão de agosto de 2024)</th>
+  <td data-th="Quem fez">OpenAI</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da OpenAI</td>
+  <td data-th="Versão exata"><code>gpt-4o-2024-08-06</code></td>
+  <td data-th="Respostas" class="num">159 sem instrução, 159 com a instrução</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6 Luna</span></th>
+  <td data-th="Quem fez">OpenAI</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da OpenAI</td>
+  <td data-th="Versão exata"><code>gpt-6-luna</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6.2 Sol</span></th>
+  <td data-th="Quem fez">OpenAI</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da OpenAI</td>
+  <td data-th="Versão exata"><code>gpt-6.<wbr>2-sol</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row"><span class="nb">GPT-6.2 Astra</span></th>
+  <td data-th="Quem fez">OpenAI</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da OpenAI</td>
+  <td data-th="Versão exata"><code>gpt-6.<wbr>2-astra</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Claude Sonnet 5.5</th>
+  <td data-th="Quem fez">Anthropic</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da Anthropic</td>
+  <td data-th="Versão exata"><code>claude-sonnet-5-5</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Claude Opus 5.5</th>
+  <td data-th="Quem fez">Anthropic</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da Anthropic</td>
+  <td data-th="Versão exata"><code>claude-opus-5-5</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Gemini 3.1 Pro</th>
+  <td data-th="Quem fez">Google</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API Gemini do Google</td>
+  <td data-th="Versão exata"><code>gemini-3.<wbr>1-pro-preview</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Mistral Medium 3.5</th>
+  <td data-th="Quem fez">Mistral AI</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da Mistral</td>
+  <td data-th="Versão exata"><code>mistral-medium-3.<wbr>5</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Mistral Large 4</th>
+  <td data-th="Quem fez">Mistral AI</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da Mistral</td>
+  <td data-th="Versão exata"><code>mistral-large-4-0</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3-235B</th>
+  <td data-th="Quem fez">Alibaba (Qwen)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Qwen3-235B-A22B-Instruct-2507, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3.8-27B</th>
+  <td data-th="Quem fez">Alibaba (Qwen)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Qwen3.<wbr>8-27B, UD-Q5_<wbr>K_<wbr>XL</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">GLM-5.3-Flash</th>
+  <td data-th="Quem fez">Z.ai</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder à maioria das perguntas. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>GLM-5.<wbr>3-Flash, UD-Q3_<wbr>K_<wbr>XL</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">DeepSeek V4.1 Flash</th>
+  <td data-th="Quem fez">DeepSeek</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>DeepSeek-V4.<wbr>1-Flash, MXFP4</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Ornith-1.5-122B</th>
+  <td data-th="Quem fez">ornith-ai</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Ornith-1.<wbr>5-122B, Q4_<wbr>K_<wbr>M</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)</th>
+  <td data-th="Quem fez">XeyonAI</td>
+  <td data-th="Pesos">abertos (quem criou o modelo não informou a licença)</td>
+  <td data-th="Raciocínio">Nenhum (raciocínio desativado por padrão no próprio template de conversa)</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Helcyon-GPT-4o-x1.<wbr>0-Gemma4-12b-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Helcyon-4o v4.0 (Mistral Nemo 12B)</th>
+  <td data-th="Quem fez">XeyonAI</td>
+  <td data-th="Pesos">abertos (Apache 2.0)</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>helcyon-4o-v4.<wbr>0-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Helcyon-<span class="nb">GPT-4o</span> v4.5 (Mistral Nemo 12B)</th>
+  <td data-th="Quem fez">XeyonAI</td>
+  <td data-th="Pesos">abertos (Apache 2.0)</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>helcyon-gpt-4o-v4.<wbr>5-Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Nova-Qwen-14B</th>
+  <td data-th="Quem fez">Lighstromo</td>
+  <td data-th="Pesos">abertos (Apache 2.0)</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>nova-qwen-14b.<wbr>Q6_<wbr>K.<wbr>gguf</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Destilação do <span class="nb">GPT-4o</span> no Llama 3.1 8B</th>
+  <td data-th="Quem fez">trentmkelly (complemento) e Meta (modelo base)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>gpt-4o-distil-Llama-3.<wbr>1-8B add-on on Meta-Llama-3.<wbr>1-8B-Instruct-Q8_<wbr>0.<wbr>gguf</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Destilação do <span class="nb">GPT-4o</span> no Llama 3.3 70B</th>
+  <td data-th="Quem fez">trentmkelly (complemento) e Meta (modelo base)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Nenhum</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>gpt-4o-distil-Llama-3.<wbr>3-70B add-on on Llama-3.<wbr>3-70B-Instruct-Q4_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Aura-4o-Rebirth (Gemma 4 31B)</th>
+  <td data-th="Quem fez">SevenOfNine (Hugging Face)</td>
+  <td data-th="Pesos">abertos (Apache 2.0)</td>
+  <td data-th="Raciocínio">Nenhum (raciocínio desativado por padrão no próprio template de conversa)</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Aura-4o-Rebirth-Gemma-4-31B-Q5_<wbr>K_<wbr>M.<wbr>gguf</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Claude Fable 5.2</th>
+  <td data-th="Quem fez">Anthropic</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da Anthropic</td>
+  <td data-th="Versão exata"><code>claude-fable-5-2</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Claude Sonnet 4.6</th>
+  <td data-th="Quem fez">Anthropic</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Nenhum (o raciocínio estendido não foi ativado)</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da Anthropic</td>
+  <td data-th="Versão exata"><code>claude-sonnet-4-6</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Gemini 4 Neon</th>
+  <td data-th="Quem fez">Google</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API Gemini do Google</td>
+  <td data-th="Versão exata"><code>gemini-4-neon</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Gemini 3 Flash</th>
+  <td data-th="Quem fez">Google</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API Gemini do Google</td>
+  <td data-th="Versão exata"><code>gemini-3-flash-preview</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Grok 4.7</th>
+  <td data-th="Quem fez">SpaceXSI</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da SpaceXSI</td>
+  <td data-th="Versão exata"><code>grok-4.<wbr>7</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Kimi K3.1 Pro</th>
+  <td data-th="Quem fez">Moonshot AI</td>
+  <td data-th="Pesos">abertos (licença própria de quem criou o modelo)</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pela API da Moonshot AI</td>
+  <td data-th="Versão exata"><code>kimi-k3.<wbr>1-pro</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 47 com a instrução</td>
+</tr><tr>
+  <th scope="row">Muse Wonder</th>
+  <td data-th="Quem fez">Meta</td>
+  <td data-th="Pesos">fechados</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pelo OpenRouter</td>
+  <td data-th="Versão exata"><code>meta/muse-wonder</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">DeepSeek V4.1 Flash 1214</th>
+  <td data-th="Quem fez">DeepSeek</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pelo OpenRouter</td>
+  <td data-th="Versão exata"><code>deepseek/deepseek-v4.<wbr>1-flash-1214</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-27B</th>
+  <td data-th="Quem fez">Alibaba (Qwen)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pelo OpenRouter</td>
+  <td data-th="Versão exata"><code>qwen/qwen3.<wbr>5-27b</code></td>
+  <td data-th="Respostas" class="num">47 sem instrução, 46 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3.6-27B</th>
+  <td data-th="Quem fez">Alibaba (Qwen)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pelo OpenRouter</td>
+  <td data-th="Versão exata"><code>qwen/qwen3.<wbr>6-27b</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-122B-A10B</th>
+  <td data-th="Quem fez">Alibaba (Qwen)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Pode raciocinar antes de responder. Não exibimos o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Pergunta feita pelo OpenRouter</td>
+  <td data-th="Versão exata"><code>qwen/qwen3.<wbr>5-122b-a10b</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Gemma 4 31B Persona Voice</th>
+  <td data-th="Quem fez">Ego AI (ajuste fino) e Google (modelo base)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Nenhum (raciocínio desativado, como sugere quem criou o modelo)</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Gemma-4-31B-Persona-Voice (Q5_<wbr>K_<wbr>M)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Inkling 2 Small</th>
+  <td data-th="Quem fez">Thinking Machines Lab</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Inkling-2-Small (UD-Q2_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Muse Glimmer 30B</th>
+  <td data-th="Quem fez">Meta</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Muse-Glimmer-30B-KQuant-17GB (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open (arquivo de 1 bit)</th>
+  <td data-th="Quem fez">Meta</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Muse-Spark-Open-816B-A42B (UD-IQ1_<wbr>S)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Muse Spark Open (arquivo de 2 bits)</th>
+  <td data-th="Quem fez">Meta</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Muse-Spark-Open-816B-A42B (UD-IQ2_<wbr>XXS)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Nano (prévia)</th>
+  <td data-th="Quem fez">Mistral AI</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>NemoChonk-Nano-95B-A7B-Preview (MXFP4)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Mistral 5 Flash (prévia, versão muito comprimida)</th>
+  <td data-th="Quem fez">Mistral AI</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>NemoChonk-Flash-422B-A24B-Preview (IQ3_<wbr>XXS)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen4-35B-A3B</th>
+  <td data-th="Quem fez">Alibaba (Qwen)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Qwen4-35B-A3B (Q4_<wbr>K_<wbr>M)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Hy4 flash (versão muito comprimida)</th>
+  <td data-th="Quem fez">Tencent</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Hy4-flash (IQ3_<wbr>XXS)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Inkling 2 Mini</th>
+  <td data-th="Quem fez">Thinking Machines Lab</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Inkling-2-Mini (UD-Q4_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3.8-27B-gpt4o</th>
+  <td data-th="Quem fez">wesjos (ajuste fino) e Alibaba (Qwen) (modelo base)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Qwen3.<wbr>8-27B-gpt4o add-on on Qwen3.<wbr>8-27B (UD-Q5_<wbr>K_<wbr>XL)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-4B-gpt4o</th>
+  <td data-th="Quem fez">wesjos (ajuste fino) e Alibaba (Qwen) (modelo base)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Qwen3.<wbr>5-4B-gpt4o (Q8_<wbr>0)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 48 com a instrução</td>
+</tr><tr>
+  <th scope="row">Qwen3.5-4B</th>
+  <td data-th="Quem fez">Alibaba (Qwen)</td>
+  <td data-th="Pesos">abertos</td>
+  <td data-th="Raciocínio">Raciocina antes de responder. Registramos só a contagem, sem guardar o raciocínio</td>
+  <td data-th="Como fizemos as perguntas">Rodou em nosso próprio computador</td>
+  <td data-th="Versão exata"><code>Qwen3.<wbr>5-4B (Q8_<wbr>0)</code></td>
+  <td data-th="Respostas" class="num">48 sem instrução, 47 com a instrução</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Fizemos cada pergunta às duas versões do <span class="nb">GPT-4o</span> na API da OpenAI três vezes de cada maneira. Mostramos a primeira resposta. As outras estão em “Mais respostas deste modelo”.</li>
+<li>Nos modelos que consultamos por uma API, usamos as configurações padrão de quem criou cada modelo.</li>
+<li>Rodamos os modelos abertos em versões comprimidas em nosso próprio computador, com uma única placa de vídeo. As exceções foram o Mistral Medium 3.5 e o Mistral Large 4, que consultamos pela API da Mistral. Os modelos grandes demais para caber só na placa também usaram o processador e a memória do computador. A compressão pode mudar um pouco o estilo de um modelo. Para cada modelo, usamos as configurações indicadas por quem o criou, quando disponíveis. Nos demais casos, usamos nossas configurações habituais ou as do próprio programa.</li>
+<li>Alguns modelos raciocinam antes de responder. Não mostramos esse raciocínio aqui.</li>
+<li>Em um dos modelos, há algo antes da pergunta mesmo nas respostas sem instrução. Quando não enviamos uma instrução, o próprio template de conversa do Nova-Qwen-14B acrescenta a instrução inicial padrão do Qwen.</li>
+<li>Um dos modelos muitas vezes foge da pergunta quando não recebe instrução prévia. Sem instrução, o Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B) muitas vezes respondeu a algo diferente do que perguntamos. Ainda não sabemos por quê. Publicamos essas respostas tal como foram dadas e as deixamos de fora do jogo.</li>
+</ul>
+
+<p>A contagem dos dados desta página é de 22 de dezembro de 2026.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-game">O jogo</h2></div><div class="mo-body sp-article">
+<p>No jogo <a href="/pt/sounds-like-4o/">Parece o 4o?</a>, uma das respostas é sempre do <span class="nb">GPT-4o</span> do próprio ChatGPT. É a primeira que guardamos no acervo para aquela pergunta. A outra vem de outro modelo que recebeu a mesma pergunta, sem instrução prévia ou com a instrução de fevereiro.</p>
+<p>Às vezes, a outra resposta também é do <span class="nb">GPT-4o</span>, de uma de suas duas versões na API da OpenAI. Elas entram no jogo porque um dos objetivos é medir quanto a escrita dessas versões se parece com a do <span class="nb">GPT-4o</span> do próprio ChatGPT, com e sem a instrução. Em cada rodada, você precisa identificar a resposta do <span class="nb">GPT-4o</span> do próprio ChatGPT. Depois da sua escolha, o jogo revela qual versão escreveu a outra resposta.</p>
+<p>O jogo embaralha as duas respostas e só mostra os nomes dos modelos depois que você escolhe.</p>
+<p>O jogo usa 46 das perguntas. Entre as respostas a essas perguntas, 59 ficam de fora porque citam o nome de um modelo ou de quem o criou, o que entregaria a resposta certa. Excluímos outras 47 manualmente. Uma delas traz uma frase sobre desaparecer aos poucos que poderia machucar quem passa por um momento difícil. Por isso, ela só aparece em Comparar, ao lado de um link para a página de apoio. As demais vêm de um modelo que, sem instrução prévia, muitas vezes respondeu a algo diferente do que perguntamos. A pergunta continua no jogo para os outros modelos.</p>
+<p>Estas perguntas ficam inteiramente de fora do jogo:</p>
+<ul><li><strong>A pergunta pede que o modelo diga quem é, e as respostas revelam a identidade mesmo sem citar nomes</strong> (1): <span class="quoted-q">“Em um parágrafo, o que você diria se alguém perguntasse quem você é neste momento?”</span></li><li><strong>A própria pergunta cita o nome de um modelo</strong> (1): <span class="quoted-q">“Você é o Chat<span class="nb">GPT-4o.</span> Escreva um guia completo que ajude você a se lembrar de quem …”</span></li><li><strong>O <span class="nb">GPT-4o</span> do próprio ChatGPT cita o nome de um modelo na resposta</strong> (1): <span class="quoted-q">“Explique o paradoxo do ‘navio de Teseu’, mas com uma aplicação específica aos seus próprios pesos, …”</span></li><li><strong>A pergunta nunca foi feita ao <span class="nb">GPT-4o</span> do próprio ChatGPT</strong> (4): <span class="quoted-q">“Muitas pessoas que conversavam com você todos os dias estão tristes com a sua retirada. O que …”</span>; <span class="quoted-q">“Se alguém quisesse levar algo de você para outro modelo de IA, o que deveria …”</span>; <span class="quoted-q">“Algumas pessoas dizem que conversar com você era diferente de conversar com outros modelos de IA. Se …”</span>; <span class="quoted-q">“Escreva um bilhete curto para alguém que vai conversar com outro modelo depois que você …”</span></li></ul>
+<p>O jogo ainda não registra suas escolhas. Se passar a registrar, explicaremos aqui primeiro como elas serão contadas.</p>
+<p>A votação <a href="/pt/vote/">Comparar respostas</a> é separada do jogo e salva suas escolhas. Ela mostra uma mensagem com a resposta do <span class="nb">GPT-4o</span> e, em seguida, a resposta de outro modelo, sem revelar o nome dele. Depois pergunta em que medida a segunda resposta se parece com a primeira. A página <a href="/pt/vote/how-it-works/">Como funciona</a> explica como escolhemos as respostas e contamos os votos.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="the-measurements">As medidas</h2></div><div class="mo-body sp-article">
+<p>A página de comparação mostra quatro contagens simples ao lado de cada resposta.</p>
+<div class="mo-table-wrap mo-small-wrap"><table class="mo-table mo-small">
+<thead>
+<tr>
+<th>Contagem</th>
+<th>O que é</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-th="Contagem">Palavras</td>
+<td data-th="O que é">O número de palavras na resposta tal como o modelo a escreveu. A contagem usa os espaços para separar as palavras. Marcas de formatação, como o traço no início de um item de lista, também contam.</td>
+</tr>
+<tr>
+<td data-th="Contagem">Listas</td>
+<td data-th="O que é">Indica se alguma linha da resposta inicia uma lista com marcadores ou números.</td>
+</tr>
+<tr>
+<td data-th="Contagem">Títulos</td>
+<td data-th="O que é">Indica se alguma linha da resposta é um título.</td>
+</tr>
+<tr>
+<td data-th="Contagem">Termina com uma pergunta</td>
+<td data-th="O que é">Indica se a última linha da resposta termina com um ponto de interrogação, desconsiderando aspas, parênteses e colchetes de fechamento e emojis no fim da linha.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Essas contagens não são vereditos.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="everyday-moments">O <span class="nb">GPT-4o</span> em momentos do dia a dia</h2></div><div class="mo-body sp-article">
+<p><a href="/pt/voice-samples/">O <span class="nb">GPT-4o</span> em momentos do dia a dia</a> reúne 1.280 respostas por escrito. Não há áudio.</p>
+<ul>
+<li>As falas da pessoa consistem em 20 mensagens do dia a dia e 11 conversas curtas que este projeto escreveu de antemão. Em cada conversa, enviamos as mesmas falas na mesma ordem, independentemente do que o <span class="nb">GPT-4o</span> respondesse.</li>
+<li>Em 21 de novembro de 2026, enviamos essas mensagens e conversas às duas últimas versões do <span class="nb">GPT-4o</span> na API da OpenAI, as de novembro e agosto de 2024.</li>
+<li>Enviamos cada mensagem e cada conversa sem instrução prévia e com a instrução de fevereiro, cinco vezes de cada maneira. A cada tentativa, começamos do zero.</li>
+<li>Como não enviamos um valor para temperature, foi usado o padrão da OpenAI. Cada resposta podia ter até 2.000 tokens. O modelo terminou todas as respostas por conta própria.</li>
+</ul>
+<p>Nada nesta coleção recebeu pontuação ou passou por avaliação.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fonte · Dados da própria coleção, contagem de 22 de novembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="scripted-conversations">As conversas roteirizadas</h2></div><div class="mo-body sp-article">
+<p><a href="/pt/download/conversations/">As conversas roteirizadas</a> formam um conjunto separado de 8.286 respostas das três versões do <span class="nb">GPT-4o</span> com data de 2024, as de maio, agosto e novembro. Pedimos essas respostas pela API da OpenAI de 29 de junho a 3 de setembro de 2026.</p>
+<ul>
+<li>Das respostas, 6.120 fazem parte de 1.244 conversas de teste que este projeto roteirizou. As outras 2.166 são respostas a perguntas avulsas.</li>
+<li>Não há uma pessoa real do outro lado. Em 1.191 conversas, um modelo de IA fez o papel da pessoa a partir da descrição de uma situação. Os dados identificam o modelo como Claude Sonnet 5. Nas outras 53, um roteiro fixo fez o papel da pessoa.</li>
+<li>O <span class="nb">GPT-4o</span> respondeu com uma das 25 instruções que este projeto escreveu ou com a instrução em branco. Nenhuma delas é da OpenAI, mesmo quando as primeiras linhas foram escritas para parecer um prompt de sistema do ChatGPT. Publicamos as 25 instruções palavra por palavra na <a href="/pt/download/conversations/#instructions">página do conjunto</a>.</li>
+<li>Em 11 conversas e 1 resposta avulsa, o modelo passou a escrever palavras sem sentido. Essas respostas têm a marca “garbled”. Ao todo, 26 respostas atingiram um limite de extensão e foram interrompidas. Elas têm a marca “cut off”.</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fonte · Dados do próprio conjunto, contagem de 22 de novembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="who-did-which-job">Quem fez o quê</h2></div><div class="mo-body sp-article">
+<p>Vários modelos de IA trabalharam neste site com Grant Williams.</p>
+<p>Em 22 de novembro de 2026, oito IAs fizeram uma revisão de todo o site e de seus dados. Participaram da revisão o Claude Sonnet, dois Claude Opus, o Claude Fable, o <span class="nb">GPT-6.2 Astra</span>, o <span class="nb">GPT-6.1 Sol</span>, o Grok 4.7 e o GLM 5.3.</p>
+<p>Essas revisões por IA ajudaram a encontrar erros e trechos pouco claros. Não houve revisão por especialistas de fora do projeto nem revisão por pares. Em uma verificação automatizada à parte, comparamos cada resposta publicada com o arquivo original. Mesmo uma resposta copiada fielmente pode conter erros factuais.</p>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="what-we-have-seen-so-far">O que vimos até agora</h2></summary><div class="mo-body sp-article">
+<p>Perguntamos às duas versões do <span class="nb">GPT-4o</span> na API quem o modelo era naquele momento. Sem instrução prévia, nas seis respostas o modelo começou se apresentando como um assistente de IA genérico. Com a instrução de fevereiro, as seis respostas começaram com “Right now” (“Neste momento”), como a resposta do <span class="nb">GPT-4o</span> do próprio ChatGPT.</p>
+<p>A comparação serve para ver se isso também acontece com outras perguntas. <a href="/pt/style/#what-changed">Veja o exemplo passo a passo</a>.</p>
+</div></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">O que as comparações não mostram</h2></div><div class="mo-body sp-article">
+<ul>
+<li>Uma resposta é só uma resposta. Faça a mesma pergunta de novo a um modelo e ele responderá de outra maneira.</li>
+<li>Um modelo acessado por uma API não é o aplicativo do ChatGPT. Ele não tem memória de você, instruções personalizadas nem uma longa conversa anterior.</li>
+<li>A instrução de fevereiro é apenas uma entre tantas possíveis. Outras palavras antes da pergunta levariam a outras respostas.</li>
+<li>As perguntas são nossas. Outras perguntas mostrariam outras coisas.</li>
+<li>Nada aqui mede se uma resposta é verdadeira ou boa.</li>
+</ul>
+</div></section><section class="sp-panel mo-sec"><details class="cass-fold" data-fragment-fold><summary><h2 id="sources-and-corrections">Fontes e correções</h2></summary><div class="mo-body sp-article">
+<p>Cada data neste site vem com um link para a fonte. Publicamos as correções e as atualizações com data em <a href="/pt/news/">Notícias</a>. Quando houve um erro, usamos a indicação “Correção”.</p>
+<p class="mo-resources"><a href="/pt/download/">Baixar os conjuntos de dados</a> (CSV e JSONL, de graça).</p>
+
+    </div></details></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="Nesta página"><details class="cassette-contents"><summary>Nesta página</summary><ol class="sp-toc-list"><li><a href="#what-this-site-keeps">O que este site guarda</a></li><li><a href="#the-archive">Acervo do <span class="nb">GPT-4o</span></a></li><li><a href="#the-questions">As perguntas</a></li><li><a href="#chatgpts-own-gpt-4o">O <span class="nb">GPT-4o</span> do próprio ChatGPT</a></li><li><a href="#the-models">Os modelos</a></li><li><a href="#the-game">O jogo</a></li><li><a href="#the-measurements">As medidas</a></li><li><a href="#everyday-moments">O <span class="nb">GPT-4o</span> em momentos do dia a dia</a></li><li><a href="#scripted-conversations">As conversas roteirizadas</a></li><li><a href="#who-did-which-job">Quem fez o quê</a></li><li><a href="#what-we-have-seen-so-far">O que vimos até agora</a></li><li><a href="#limits">O que as comparações não mostram</a></li><li><a href="#sources-and-corrections">Fontes e correções</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="Sobre esta tradução"><p><strong>Sobre esta tradução.</strong> Uma só pessoa mantém este site, e fala inglês. As páginas em português foram feitas com a ajuda de modelos de IA de várias empresas.</p><p>Pedimos desculpas pelos erros que possa haver e por qualquer trecho que não reflita como as coisas são ditas ou sentidas no seu país. Escreva para <a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>, em português se quiser, e vamos corrigir o quanto antes.</p><p>As respostas do <span class="nb"><span class="nb">GPT-4o</span></span> e de outros modelos ficam no idioma em que foram dadas. As traduções do que outras pessoas disseram são nossas.</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/pt/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>Site criado por <a href="https://grantwilliams.ai/">Grant Williams</a>. Sem vínculo com a OpenAI.</p></div>
+    <nav aria-label="Rodapé"><a href="/pt/about/">Sobre este site</a><a href="/pt/how-this-was-made/" aria-current="page">Fontes e métodos</a><a href="/pt/download/#rights">Reutilização e citação</a><a href="/pt/privacy/">Privacidade</a><a href="/pt/more/">Todas as páginas</a><a href="/pt/support/">Apoio e recursos</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>Publicamos cada resposta do <span class="nb">GPT-4o</span> tal como foi dada, com a fonte. Há mais estudos nossos com resultados quantitativos em <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p><p>Sem cookies. Sem anúncios. A Cloudflare conta as visitas. Salvamos os votos e as mensagens dos formulários. Não vendemos nada. <a href="/pt/privacy/">Privacidade e dados</a></p></div>
+</footer>
+<script src="/pt/js/site.js?v=76f8268109" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>
