@@ -27,7 +27,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/css/cassette.css?v=58100a209f">
-<link rel="stylesheet" href="/css/pages.css?v=d93111f647">
+<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -140,7 +140,7 @@
 </thead>
 <tbody>
 <tr>
-<td data-th="Conjunto"><a href="/archive/">El archivo de <span class="nb">GPT-4o</span></a>: preguntas individuales</td>
+<td data-th="Conjunto"><a href="/es/archive/">El archivo de <span class="nb">GPT-4o</span></a>: preguntas individuales</td>
 <td data-th="Versión de GPT-4o">El <span class="nb">GPT-4o</span> del propio ChatGPT (<code>chatgpt-4o-latest</code>)</td>
 <td data-th="Respuestas">2157 respuestas a 1526 preguntas</td>
 <td data-th="Fecha de recopilación">Del 25 de diciembre de 2025 al 15 de febrero de 2026</td>
@@ -156,7 +156,7 @@
 <td data-th="Archivos principales"><code>answers_<wbr>plain.<wbr>jsonl</code>, <code>answers_<wbr>february_<wbr>instruction.<wbr>jsonl</code>, <code>answers_<wbr>all.<wbr>csv</code>, <code>questions.<wbr>json</code>, <code>models.<wbr>json</code>, <code>attempts_<wbr>not_<wbr>kept.<wbr>csv</code></td>
 </tr>
 <tr>
-<td data-th="Conjunto"><a href="/voice-samples/"><span class="nb">GPT-4o</span> en momentos cotidianos</a>: respuestas escritas, sin audio</td>
+<td data-th="Conjunto"><a href="/es/voice-samples/"><span class="nb">GPT-4o</span> en momentos cotidianos</a>: respuestas escritas, sin audio</td>
 <td data-th="Versión de GPT-4o">Las versiones de noviembre y agosto de 2024, con 640 respuestas cada una</td>
 <td data-th="Respuestas">1280 respuestas, 400 a mensajes individuales y 880 en turnos de conversación</td>
 <td data-th="Fecha de recopilación">21 de noviembre de 2026</td>
@@ -209,14 +209,14 @@
 <li><strong>Excluimos a propósito las respuestas truncadas de la comparación.</strong> Cuando una respuesta se interrumpía al llegar al límite, volvíamos a hacer la pregunta. Así, todas las respuestas que conservamos terminaron por sí solas. Este conjunto no permite saber con qué frecuencia un modelo agota el espacio disponible. Tres respuestas de Claude Opus 5.5 tuvieron un límite de 16 000 tokens y dos de Qwen3.8-27B, de 32 768. Consulta <code>settings.max_tokens</code>.</li>
 </ul><details class="cass-fold"><summary data-fold-label>Más notas sobre la recopilación y las mediciones</summary><ul><li><strong>Reintentos.</strong> En la comparación, <code>attempts_not_kept.csv</code> enumera 501 intentos que no figuran en los archivos de respuestas. Son 445 respuestas que se descartaron y 56 solicitudes fallidas. Entre las respuestas descartadas están las que dieron sin instrucción las dos versiones de <span class="nb">GPT-4o</span>, <span class="nb">GPT-6 Luna</span> y Claude Sonnet 5.5 a través de OpenRouter. Las preguntas se repitieron directamente a través de las API de quienes crearon los modelos. El registro de momentos cotidianos recoge 620 ejecuciones. Ninguna falló ni se repitió. En el archivo de <span class="nb">GPT-4o</span> y en el conjunto de conversaciones con guion solo figuran las respuestas que se conservaron, así que en esos dos casos no se pueden enumerar los reintentos.</li>
 <li><strong>Configuración.</strong> En la comparación no se envió ningún valor de temperatura. Por eso en <code>settings.temperature</code> figura «provider default (not sent)». A los modelos abiertos se les aplicó la configuración del servidor, que se detalla en <code>sampling_used</code>. Las respuestas sin instrucción de Nova-Qwen-14B se solicitaron con la línea del sistema que la plantilla de chat de Qwen añade de forma predeterminada (véase <code>models.json</code>). En el archivo de <span class="nb">GPT-4o</span>, «no consta ninguna instrucción» significa que en los datos guardados no figura ninguna. Eso no implica que la instrucción estuviera en blanco.</li>
-<li><strong>Al <span class="nb">GPT-4o</span> del propio ChatGPT se le hizo cada pregunta de la comparación de una sola forma.</strong> De las 49 preguntas de la comparación que figuran en el archivo, en 31 no consta ninguna instrucción y 18 se hicieron tras la instrucción de febrero. En <a href="/compare/">Comparar</a>, la respuesta de este modelo sigue siendo la misma al cambiar de condición.</li>
+<li><strong>Al <span class="nb">GPT-4o</span> del propio ChatGPT se le hizo cada pregunta de la comparación de una sola forma.</strong> De las 49 preguntas de la comparación que figuran en el archivo, en 31 no consta ninguna instrucción y 18 se hicieron tras la instrucción de febrero. En <a href="/es/compare/">Comparar</a>, la respuesta de este modelo sigue siendo la misma al cambiar de condición.</li>
 <li><strong>Las respuestas que el juego deja fuera están en los archivos.</strong> <a href="/es/how-this-was-made/#the-game">El juego</a> excluye 22 respuestas que mencionan un modelo o a quienes lo crearon y 46 respuestas sin instrucción de Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B), que a menudo respondía a algo distinto de lo que se le preguntaba. Están en la descarga de la comparación y ningún campo las identifica como excluidas.</li>
 <li><strong>El antiguo campo <code>script_id</code> de las conversaciones con guion no sirve para emparejarlas.</strong> La versión 1 decía que se podían comparar las conversaciones con el mismo valor de <code>script_id</code>. La etiqueta «E1» aparece en 21 conversaciones distintas con 20 combinaciones diferentes de intervenciones de la persona. Usa <code>same_lines_id</code> y <code>pairing.csv</code>. En 1128 conversaciones figura <code>paired_comparison</code> = yes. Eso significa que en otra conversación se enviaron las mismas intervenciones a una versión distinta con la misma instrucción, la misma temperatura y el mismo límite de tokens.</li>
 <li><strong>Las instrucciones de las conversaciones con guion son nuestras.</strong> Ninguna es un texto de OpenAI, aunque algunas empiezan como las instrucciones del sistema de ChatGPT. Tres le decían a <span class="nb">GPT-4o</span> que era una presencia que perduraba de un modelo a otro. De ahí que respondiera “it's still me” («sigo siendo yo»).</li>
 <li><strong>Respuestas ininteligibles.</strong> Llevan la marca <code>garbled</code> 11 conversaciones con guion, todas de la versión de noviembre de 2024 con temperatura 1,1, y una respuesta individual de la versión de agosto de 2024 con temperatura 1,15.</li>
 <li><strong>Datos incorrectos.</strong> Son palabras de un modelo. En las conversaciones con guion, al menos uno de los números de teléfono de las líneas de ayuda es incorrecto. Verifica los números de teléfono, las normas sobre prestaciones y las afirmaciones médicas antes de usar esa información.</li>
 <li><strong>Pocos intentos.</strong> De uno a tres intentos por pregunta en la comparación y cinco en los momentos cotidianos. Bastan para ver que las respuestas varían, pero son muy pocos para medir cuánto.</li>
-<li><strong>No se ha medido qué modelo se parece más a <span class="nb">GPT-4o</span> al hablar.</strong> Nada en los archivos lleva puntuación. <a href="/sounds-like-4o/">El juego</a> aún no registra las elecciones. Los votos de quienes visitan el sitio se pueden consultar en <a href="/vote/results/">Resultados hasta ahora</a>, modelo por modelo, sin clasificarlos de mejor a peor. Los votos tienen allí su propia descarga y no se incluyen en estas cuatro descargas.</li>
+<li><strong>No se ha medido qué modelo se parece más a <span class="nb">GPT-4o</span> al hablar.</strong> Nada en los archivos lleva puntuación. <a href="/es/sounds-like-4o/">El juego</a> aún no registra las elecciones. Los votos de quienes visitan el sitio se pueden consultar en <a href="/es/vote/results/">Resultados hasta ahora</a>, modelo por modelo, sin clasificarlos de mejor a peor. Los votos tienen allí su propia descarga y no se incluyen en estas cuatro descargas.</li>
 <li><strong>Recuentos en Comparar.</strong> En los archivos figura <code>words</code>, que cuenta los fragmentos de texto separados por espacios. Los otros tres recuentos (listas, encabezados y si la respuesta termina en pregunta) se calculan en la página según las reglas de <a href="/es/how-this-was-made/#the-measurements">Las mediciones</a> y no figuran en los archivos.</li>
 <li><strong>Idiomas.</strong> En el archivo y en el conjunto de conversaciones con guion, las respuestas en idiomas distintos del inglés no han sido revisadas por hablantes nativos de esos idiomas.</li>
 </ul></details>
@@ -368,7 +368,7 @@ Because it was already *stuffed*!
     </div></section></article>
   </div>
 </div><nav class="sp-panel mo-toc" aria-label="En esta página"><details class="cassette-contents"><summary>En esta página</summary><ol class="sp-toc-list"><li><a href="#the-four-sets">Los siete conjuntos de datos</a></li><li><a href="#which-gpt-4o">Cómo distinguir las versiones de <span class="nb">GPT-4o</span></a></li><li><a href="#limits">Qué conviene saber antes de usar los datos</a></li><li><a href="#personality-test">La prueba de personalidad</a></li><li><a href="#tarot">El tarot de <span class="nb">GPT-4o</span></a></li><li><a href="#fields">Campos que conviene consultar primero</a></li><li><a href="#sample-record">Un registro de la comparación</a></li><li><a href="#rebuild-compare">Cómo reproducir una vista de Comparar a partir de la descarga</a></li><li><a href="#cite">Cómo citar los datos</a></li><li><a href="#changes">Qué cambió y cuándo</a></li><li><a href="#report-a-problem">Informa de un problema</a></li></ol></details></nav></div>
-<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="Sobre esta traducción"><p><strong>Sobre esta traducción.</strong> Este sitio lo mantiene una sola persona, que habla inglés. Las páginas en español se hicieron con ayuda de modelos de IA de varias empresas.</p><p>Lamentamos los errores que pueda haber, y cualquier pasaje que no refleje cómo se dicen o se sienten las cosas en tu país. Escribe a <a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>, en español si quieres, y lo corregiremos cuanto antes.</p><p>Las respuestas de <span class="nb"><span class="nb">GPT-4o</span></span> y de otros modelos se dejan en el idioma en que se dieron. Las traducciones de lo que dijeron otras personas son nuestras. Algunas páginas del sitio siguen solo en inglés.</p></aside>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="Sobre esta traducción"><p><strong>Sobre esta traducción.</strong> Este sitio lo mantiene una sola persona, que habla inglés. Las páginas en español se hicieron con ayuda de modelos de IA de varias empresas.</p><p>Lamentamos los errores que pueda haber, y cualquier pasaje que no refleje cómo se dicen o se sienten las cosas en tu país. Escribe a <a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>, en español si quieres, y lo corregiremos cuanto antes.</p><p>Las respuestas de <span class="nb"><span class="nb">GPT-4o</span></span> y de otros modelos se dejan en el idioma en que se dieron. Las traducciones de lo que dijeron otras personas son nuestras.</p></aside>
 </main>
 
 <footer class="cass-footer">
@@ -376,7 +376,7 @@ Because it was already *stuffed*!
     <nav aria-label="Pie de página"><a href="/es/about/">Sobre este sitio</a><a href="/es/how-this-was-made/">Fuentes y métodos</a><a href="/es/download/#rights">Reutilización y citas</a><a href="/es/privacy/">Privacidad</a><a href="/es/more/">Todas las páginas</a><a href="/es/support/">Apoyo y recursos</a></nav>
   </div><div class="cassette-width cass-colophon"><p>Cada respuesta de <span class="nb">GPT-4o</span> que publicamos aparece tal como la dio, con su fuente. En <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a> encontrarás más estudios nuestros con datos cuantitativos.</p><p>Sin cookies. Sin anuncios. Cloudflare cuenta las visitas. Guardamos los votos y los mensajes que recibimos por formulario. No vendemos nada. <a href="/es/privacy/">Privacidad y datos</a></p></div>
 </footer>
-<script src="/es/js/site.js?v=9ecb9fd171" defer></script>
+<script src="/es/js/site.js?v=dc5ff8d5da" defer></script>
 <script src="/js/cassette.js?v=c1c188b7ed" defer></script>
 </body>
 </html>

@@ -46,3 +46,15 @@ https://friendsof4o-site.pages.dev/*
 
 https://:version.friendsof4o-site.pages.dev/*
   X-Robots-Tag: noindex
+
+/es/archive-data/*
+  X-Robots-Tag: noindex
+
+/es/data/*
+  X-Robots-Tag: noindex
+
+/es/voice-data/*
+  X-Robots-Tag: noindex
+
+/es/vote/settings.json
+  X-Robots-Tag: noindex

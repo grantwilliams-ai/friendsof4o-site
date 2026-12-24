@@ -2274,7 +2274,7 @@
      "label": "Mistral API",
      "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04",
      "needs": "API key and credit",
-     "note": "Marked deprecated since 06/09/2026; Mistral's table lists retirement on 05/03/2027.",
+     "note": "Marked deprecated on October 31, 2026. Mistral's table lists retirement on April 30, 2027.",
      "checked": "2026-11-25"
     },
     {

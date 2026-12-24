@@ -585,3 +585,7 @@ html:has(.rd-keep[data-on]) { scroll-padding-block-start: 5rem; }
 
 /* A question GPT-4o was asked, in its own words under the translated one */
 .cassette-interior .rd-q-original { margin: .5rem 0 0; font-size: 1rem; line-height: 1.5; color: var(--muted); }
+.cassette-interior .q-row-original { font-weight: 400; font-size: 1rem; line-height: 1.45; color: var(--muted); }
+.cassette-interior .chat-turn-b > .q + .rd-q-original { margin-top: .35rem; }
+/* the vote's last list writes its own numbers */
+.cassette-interior li.vote-card { list-style: none; }

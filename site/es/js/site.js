@@ -2,8 +2,7 @@
   'use strict';
 
   var root = document.documentElement.getAttribute('data-root') || '';
-  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
-    'November', 'December'];
+  var MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
   /* ---- hooks ---- */
   // A send that gets no clear answer (the connection drops, 30 seconds pass, or a reply that is not the site's own)
@@ -36,7 +35,7 @@
   /* ---- small helpers the other scripts share ---- */
   function usDate(iso) {            // 2026-12-11 -> December 11, 2026. The data's dates are already US Eastern.
     var p = String(iso).slice(0, 10).split('-');
-    return MONTHS[Number(p[1]) - 1] + ' ' + Number(p[2]) + ', ' + p[0];
+    return "{2} de {month1} de {3}".replace('{month1}', MONTHS[Number(p[1]) - 1]).replace('{2}', Number(p[2])).replace('{3}', p[0]);
   }
   function getJSON(path) {
     return fetch(root + 'data/' + path).then(function (r) {
