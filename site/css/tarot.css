@@ -4,6 +4,8 @@
 .tarot-study .gs-lede { font-size: 1.27rem; line-height: 1.48; }
 .tarot-study .tt-shortcuts { display: flex; flex-wrap: wrap; gap: 2px 24px; margin: 8px 0 18px; }
 .tt-shortcuts a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; font-weight: 600; text-underline-offset: .19em; }
+.tarot-study .tt-shortcuts .tt-play { background: #193451; color: #ffedc9; padding: 10px 17px; border-radius: 7px; text-decoration: none; }
+.tarot-study .tt-shortcuts .tt-play:hover { background: #102339; text-decoration: underline; }
 .tarot-study .tt-example { margin: 4px auto 8px; background: radial-gradient(ellipse at 18% 12%,#284965,transparent 48%),linear-gradient(125deg,#17293d,#132831 78%); color: #fff8df; border: 1px solid #0d2231; padding: clamp(17px,3vw,35px); border-radius: 14px; }
 .tarot-study .tt-example h2 { color: inherit; border: 0; padding: 0; margin: 0; font-size: clamp(1.38rem,3.5vw,1.83rem); letter-spacing: -.02em; }
 .tarot-study .tt-example h2 + p { margin: 5px 0 20px; font-size: 1.035rem; color: #d1e4e6; line-height: 1.46; }

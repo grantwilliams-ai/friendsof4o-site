@@ -28,7 +28,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/css/cassette.css?v=58100a209f">
 <link rel="stylesheet" href="/css/glyphs.css?v=becfc18f62">
-<link rel="stylesheet" href="/css/tarot.css?v=c053d4b512">
+<link rel="stylesheet" href="/css/tarot.css?v=d07dff0305">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -118,7 +118,7 @@
 <p class="gs-lede">Le pedimos dos veces a <span class="nb">GPT-4o</span> que escribiera los textos de una baraja de tarot para conservar su manera de hablar de lo que es enamorarse, vivir el duelo por una pérdida y volver a empezar.</p>
 <p>Las 78 cartas del tarot nos permitieron explorar esas experiencias sin usar las conversaciones privadas de nadie. Podíamos hacer la misma pregunta sobre cada carta y observar cómo cambiaba el lenguaje de 4o.</p>
 <p>Para la edición <strong>Sin instrucción</strong>, le enviamos solo la tarea. Para la edición <strong>Con calidez</strong>, añadimos un texto breve a modo de instrucciones del sistema (system prompt). Le pedimos calidez, profundidad emocional y que creara una sensación de cercanía con quien leyera el texto. El mismo modelo escribió los textos de ambas barajas y las 48 048 lecturas de dos cartas.</p>
-<nav class="tt-shortcuts" aria-label="En esta página"><a href="#try">Prueba con dos cartas</a><a href="#words">Compara los textos</a><a href="#files">Descarga los archivos</a></nav>
+<nav class="tt-shortcuts" aria-label="La baraja y el estudio"><a class="tt-play" href="https://grantwilliams.ai/games/gpt-4o-tarot/play/">Jugar con la baraja completa</a><a href="#try">Prueba la comparación</a><a href="#words">Compara los textos</a><a href="#files">Descarga los archivos</a></nav>
 </header>
 
 <section id="try" class="tt-example" aria-labelledby="tt-try-heading">
@@ -204,9 +204,13 @@ Describe the single image you would choose for this card. Give an illustrator en
 <p>Compara la misma carta en las dos ediciones para ver qué pasó cuando solo cambiaron las instrucciones del sistema. Si el modelo volviera a generar el texto, la respuesta podría ser distinta.</p>
 </details>
 
-<h2 id="files">Llévate la colección</h2>
-<p>Un solo ZIP contiene los textos de ambas barajas con las diez correcciones y los archivos originales de la investigación. Las ilustraciones de esta muestra se hicieron para el adelanto. El juego completo con ilustraciones llegará más adelante.</p>
-<a class="tt-download" href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/downloads/gpt-4o-tarot-complete-v1.zip?download=true">Descargar todo · ZIP · 139 MB</a>
+<h2 id="files">Guarda la baraja ilustrada</h2>
+<p>El juego usa la edición que llamamos <strong>Con calidez</strong>. <span class="nb">GPT-4o</span> imaginó cada escena y escribió de antemano las 24 024 lecturas. Tanto el juego como las lecturas están en inglés. Las dos ilustraciones de la comparación de arriba se hicieron para el adelanto anterior.</p>
+<p>Visita <a href="https://grantwilliams.ai/games/gpt-4o-tarot/">la baraja en el sitio de Grant Williams</a> y elige <strong>Download deck (Descargar la baraja)</strong> para guardar las 78 pinturas y todas las lecturas en un solo archivo HTML (86 MB). También puedes <a href="https://huggingface.co/spaces/grantwilliams-ai/gpt-4o-tarot-full-deck">jugar en Hugging Face</a>.</p>
+
+<h2>Descarga los textos de las dos ediciones</h2>
+<p>El ZIP para investigación incluye los textos de las dos barajas, con las diez lecturas corregidas, y todas las respuestas originales.</p>
+<a class="tt-download" href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/downloads/gpt-4o-tarot-complete-v1.zip?download=true">Descargar los textos · ZIP · 139 MB</a>
 <p class="tt-note">El archivo se descarga directamente de Hugging Face. Puedes quedarte en esta página.</p>
 <ul>
 <li><strong>¿Estás creando una baraja?</strong> Elige <code>deck/warmth</code> o <code>deck/plain</code>. Cada edición tiene 78 fichas de cartas y 24 024 lecturas listas para usar como texto.</li>
@@ -214,7 +218,7 @@ Describe the single image you would choose for this card. Give an illustrator en
 </ul>
 <details id="fixes" class="tt-more"><summary>¿Qué corregimos en diez lecturas?</summary>
 <p>En una lectura le dimos a 4o el Tres y el Nueve de Oros y en su lugar interpretó el Dos de Oros y el Nueve de Bastos. Otra respuesta terminó con palabras incomprensibles. En seis se equivocó en el nombre de una carta y en dos mezcló alfabetos en una misma palabra.</p>
-<p>Enviamos cada una de esas diez peticiones al mismo modelo una vez más. Cada baraja usa cinco de las respuestas nuevas. Las dos ediciones ya tenían sus 78 fichas. Si tienes el ZIP completo de arriba, ya lo tienes todo.</p>
+<p>Enviamos cada una de esas diez peticiones al mismo modelo una vez más. Cada baraja usa cinco de las respuestas nuevas. Las dos ediciones ya tenían las 78 fichas de las cartas. El ZIP de textos de arriba incluye las diez correcciones.</p>
 <p><strong>¿Ya tienes los archivos anteriores?</strong> <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/resolve/main/supplement/alternate-readings.jsonl?download=true">Descarga solo las diez lecturas nuevas (JSONL, 91 KB)</a>. Busca el valor de <code>original_id</code> de cada respuesta nueva en el campo <code>custom_id</code> de la lectura anterior. <a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/SUPPLEMENT.md">Consulta las diez correspondencias en Hugging Face</a>.</p>
 </details>
 <details class="tt-more"><summary>Planes del estudio, datos originales y reutilización</summary>
@@ -222,7 +226,7 @@ Describe the single image you would choose for this card. Give an illustrator en
 <p><a href="/es/researchers/#tarot">Lee nuestra guía de investigación</a>. En Hugging Face encontrarás los planes originales, las peticiones y respuestas exactas, las sumas de verificación y las instrucciones para comprobar los recuentos.</p>
 <div class="tt-links"><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot">Fichas de las cartas</a><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings">Lecturas de dos cartas</a><a href="https://huggingface.co/collections/grantwilliams-ai/the-gpt-4o-tarot">Colección completa</a><a href="https://huggingface.co/datasets/grantwilliams-ai/gpt-4o-tarot-readings/blob/main/LICENSE.md">Créditos y reutilización</a></div>
 </details>
-<p class="gs-credit">Por Grant Williams y Friends of 4o, con mucha ayuda de modelos de IA de varios laboratorios. <span class="nb">GPT-4o</span> escribió los textos de las cartas y las lecturas. Codex creó las dos ilustraciones de muestra. Diciembre de 2026.</p>
+<p class="gs-credit">Por Grant Williams y Friends of 4o, con mucha ayuda de modelos de IA de varios laboratorios. <span class="nb">GPT-4o</span> escribió los textos de las cartas y las lecturas. Codex ilustró la baraja y los dos ejemplos anteriores. Diciembre de 2026.</p>
 </div>
 </div>
 

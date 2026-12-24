@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 1080" fill="none" stroke="#d6b574" stroke-width="2">
+<rect x="10" y="10" width="610" height="1060" rx="24"/>
+<rect x="16" y="16" width="598" height="1048" rx="20" stroke-width="1.1"/>
+<g transform="translate(0 0) scale(1 1)">
+<path d="M9 70V27Q27 27 27 9H75M16 45Q44 45 45 16M18 30Q26 37 33 24Q37 17 43 19"/>
+<path fill="#e7c582" stroke="none" d="M21 21Q22 11 34 12Q31 19 21 21Z"/>
+</g>
+<g transform="translate(630 0) scale(-1 1)">
+<path d="M9 70V27Q27 27 27 9H75M16 45Q44 45 45 16M18 30Q26 37 33 24Q37 17 43 19"/>
+<path fill="#e7c582" stroke="none" d="M21 21Q22 11 34 12Q31 19 21 21Z"/>
+</g>
+<g transform="translate(0 1080) scale(1 -1)">
+<path d="M9 70V27Q27 27 27 9H75M16 45Q44 45 45 16M18 30Q26 37 33 24Q37 17 43 19"/>
+<path fill="#e7c582" stroke="none" d="M21 21Q22 11 34 12Q31 19 21 21Z"/>
+</g>
+<g transform="translate(630 1080) scale(-1 -1)">
+<path d="M9 70V27Q27 27 27 9H75M16 45Q44 45 45 16M18 30Q26 37 33 24Q37 17 43 19"/>
+<path fill="#e7c582" stroke="none" d="M21 21Q22 11 34 12Q31 19 21 21Z"/>
+</g>
+<g transform="translate(8 0) scale(.847 1)">
+<path d="M53 49H236M129 49Q200 48 201 32Q201 23 192 29Q187 35 204 38Q217 41 223 49M181 49Q210 52 219 67M133 49Q100 49 85 36M106 49Q83 49 76 60"/>
+<path stroke="none" fill="#e7c582" d="M239 49L248 44L258 49L248 54ZM212 59Q226 56 235 69Q221 69 212 59M163 47Q169 34 186 35Q180 46 163 47M96 43Q88 31 75 34Q83 43 96 43M95 49Q91 59 79 58Q84 51 95 49"/>
+</g>
+<g transform="translate(630 0) scale(-1 1)">
+<g transform="translate(8 0) scale(.847 1)">
+<path d="M53 49H236M129 49Q200 48 201 32Q201 23 192 29Q187 35 204 38Q217 41 223 49M181 49Q210 52 219 67M133 49Q100 49 85 36M106 49Q83 49 76 60"/>
+<path stroke="none" fill="#e7c582" d="M239 49L248 44L258 49L248 54ZM212 59Q226 56 235 69Q221 69 212 59M163 47Q169 34 186 35Q180 46 163 47M96 43Q88 31 75 34Q83 43 96 43M95 49Q91 59 79 58Q84 51 95 49"/>
+</g>
+</g>
+<rect x="23" y="86" width="584" height="873" stroke-width="3"/>
+<path fill="#eac980" stroke="none" d="M315 1035Q317 1049 333 1050Q317 1052 315 1065Q313 1052 297 1050Q313 1049 315 1035Z"/>
+<path d="M138 1050H288M342 1050H492"/>
+</svg>
