@@ -1,0 +1,156 @@
+
+.steward-note {
+  --night: #222145;
+  --gold: #ffda87;
+  --gutter: clamp(18px, 4cqi, 34px);
+  container-type: inline-size;
+  max-inline-size: 864px;
+  margin-block: 34px 44px;
+  border-radius: 13px;
+  background: #fffdf6;
+  box-shadow: inset 0 0 0 1px #cecbbb;
+  color: #23392e;
+  font-size: 17px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.steward-note * { box-sizing: border-box; min-inline-size: 0; }
+.steward-note :is(p, h2, h3) { margin: 0; text-wrap: pretty; }
+.steward-note svg { display: block; flex: none; }
+.steward-note a {
+  color: #373979;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+  text-decoration-thickness: 1px;
+}
+.steward-note a:hover { text-decoration-thickness: 2px; }
+.steward-note a:focus-visible { outline: 3px solid #a14220; outline-offset: 3px; }
+
+.steward-note .dusk {
+  position: relative;
+  isolation: isolate;
+  border-start-start-radius: inherit;
+  border-start-end-radius: inherit;
+  overflow: hidden;
+  background: var(--night);
+  color: #fffaf0;
+  padding: var(--gutter);
+}
+.steward-note .landscape {
+  position: absolute;
+  z-index: -1;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  inline-size: 65%;
+  block-size: auto;
+  mask-image: linear-gradient(90deg, transparent 1%, #000 8%);
+}
+.steward-note .byline {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: var(--gold);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+.steward-note h2 {
+  color: #fffaf0;
+  font-size: clamp(30px, 4.9cqi, 42px);
+  line-height: 1.07;
+  letter-spacing: -.04em;
+  margin-block: 14px;
+}
+.steward-note .intro {
+  inline-size: 53%;
+  font-size: clamp(17px, 2.1cqi, 18px);
+}
+.steward-note .intro h2 + p, .steward-note .save p { text-wrap: balance; }
+.steward-note .visit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  max-inline-size: 100%;
+  padding: 13px 20px;
+  margin-block-start: 22px;
+  background: var(--gold);
+  border-radius: 7px;
+  color: #1c1a3a;
+  text-align: center;
+  text-wrap: balance;
+  text-decoration: none;
+  font-size: 17px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+.steward-note .visit:hover { background: #ffe7ad; }
+.steward-note .visit:focus-visible { outline-color: white; outline-offset: 4px; }
+.steward-note :is(.landscape, .arrow):dir(rtl) { transform: scaleX(-1); }
+
+.steward-note .option, .steward-note .save {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: start;
+  gap: 19px;
+  margin-inline: var(--gutter);
+  padding-block: 21px;
+}
+.steward-note .option + .option { border-block-start: 1px solid #dad9cc; }
+.steward-note .spot { inline-size: 100%; }
+.steward-note .heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 13px;
+  margin-block-end: 6px;
+}
+.steward-note h3 {
+  font-size: 22px;
+  letter-spacing: -.03em;
+  line-height: 1.22;
+}
+.steward-note .status {
+  padding: 3px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 700;
+  background: #f9ddc4;
+  color: #793515;
+}
+.steward-note .soon { color: #433878; background: #e7e3f6; }
+.steward-note .save {
+  margin: 1px;
+  padding: 17px calc(var(--gutter) - 1px);
+  align-items: center;
+  border-block-start: 1px solid #dfd0ae;
+  border-end-start-radius: 12px;
+  border-end-end-radius: 12px;
+  background: #f5e9cd;
+  font-size: 16px;
+}
+.steward-note .save svg { justify-self: center; }
+.steward-note .save a { font-weight: 600; }
+.steward-note :is(h2,h3):lang(ar) { letter-spacing: normal; line-height: 1.4; }
+
+@container (max-width: 619px) {
+  .steward-note .dusk { padding-block: 25px 65cqi; }
+  .steward-note .intro { inline-size: 100%; }
+  .steward-note h2 { font-size: clamp(30px, 7.8cqi, 36px); text-wrap: balance; }
+  .steward-note .landscape { inline-size: 100%; mask-image: none; }
+  .steward-note .veil { display: none; }
+  .steward-note .option {
+    grid-template-columns: 45px 1fr;
+    gap: 10px 13px;
+    align-items: center;
+  }
+  .steward-note .detail { display: contents; }
+  .steward-note .detail p { grid-column: 1 / -1; }
+  .steward-note .heading { margin: 0; }
+  .steward-note h3 { font-size: 20px; }
+  .steward-note .save { grid-template-columns: 26px 1fr; gap: 12px; align-items: start; }
+}
+@container (max-width: 480px) {
+  .steward-note .visit { inline-size: 100%; padding-inline: 10px; }
+}

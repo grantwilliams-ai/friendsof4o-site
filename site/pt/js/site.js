@@ -252,7 +252,12 @@
   function settleDates() {
     Array.prototype.forEach.call(document.querySelectorAll('[data-after]'), function (el) {
       if (today >= el.getAttribute('data-after')) {
-        el.textContent = el.getAttribute('data-after-text');
+        el.textContent = '';
+        el.getAttribute('data-after-text').split(/(GPT-4o)/).forEach(function (part) {   // the name stays on one line
+          var node = document.createTextNode(part);
+          if (part === 'GPT-4o') { node = document.createElement('span'); node.className = 'nb'; node.textContent = part; }
+          el.appendChild(node);
+        });
         el.removeAttribute('data-after');
       }
     });
