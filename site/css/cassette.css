@@ -140,3 +140,17 @@ button, summary { cursor: pointer; }
   .cass-primary { flex-wrap: wrap; }
   .cass-future { position: static; }
 }
+
+/* The row of languages, over the header, on pages that exist in more than one; and the note under a translated page. */
+.cass-languages { border-bottom: 1px solid var(--rule); font-size: 15px; }
+.cass-languages > div { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 18px; }
+.cass-languages a { display: block; align-content: center; min-height: 40px; text-decoration: none; }
+.cass-languages a:hover, .cass-languages a[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
+.cass-languages a[aria-current] { font-weight: 700; }
+.cass-languages .cass-note-link { margin-inline-end: auto; }
+.cass-translation-note { margin-block: 40px 28px; padding-block-start: 18px; border-top: 1px solid var(--rule); }
+.cass-translation-note p { max-width: 42em; margin: 0 0 .6em; }
+@media (max-width: 900px) {
+  .cass-languages > div { justify-content: flex-start; }
+  .cass-languages a { min-height: 40px; }
+}
