@@ -579,3 +579,5 @@ html:has(.rd-keep[data-on]) { scroll-padding-block-start: 5rem; }
   .pg-read-care .rd-care > p { margin-block: .25rem; line-height: 1.45; }
   .pg-read-care .rd-care + .rd-item { padding-top: .5rem; }
 }
+/* The February instruction in five more languages: room between one version and the next. */
+.cassette-interior .sm-copy + .sm-copy { margin-top: 2rem; }
