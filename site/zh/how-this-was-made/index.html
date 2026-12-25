@@ -31,7 +31,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/css/cassette.css?v=1cb404f778">
-<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<link rel="stylesheet" href="/css/pages.css?v=73bac25d23">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -544,7 +544,7 @@
 <ul>
 <li>对OpenAI的API上这两个版本的<span class="nb">GPT-4o</span>，我们用每种方式各问了三次。页面展示第一条回答，其余的在“这个模型的更多回答”下。</li>
 <li>通过API提问的模型都使用了各自开发者的默认设置。</li>
-<li>开放模型中，Mistral Medium 3.5和Mistral Large 4是通过Mistral的API提问的。其余的都用压缩版，在我们自己的电脑上用一张显卡运行。模型太大、显存装不下时，还用到了电脑的处理器和内存（RAM）。压缩可能会让模型的文风略有变化。开发者给出设置的，就按开发者的设置运行。没有给出的，就用我们平时的设置或程序的默认设置。</li>
+<li>标有“在我们自己的电脑上运行”的模型都用压缩版。模型太大、显存装不下时，还用到了电脑的处理器和内存（RAM）。有几个模型还用到了第二台电脑。压缩可能会让模型的文风略有变化。开发者给出设置的，就按开发者的设置运行。没有给出的，就用我们平时的设置或程序的默认设置。</li>
 <li>有些模型回答前会先思考。这里不显示思考过程。</li>
 <li>有一个模型，即使不加指令直接提问，问题前也会多出一段话。Nova-Qwen-14B自带的聊天模板会在没有指令时自动加上Qwen的标准开场指令。</li>
 <li>有一个模型在不加指令时经常答非所问。直接问Helcyon <span class="nb">GPT-4o</span> (Gemma 4 12B)，它常常答的是别的问题。原因我们还不清楚。这些回答都照原样刊出，游戏里没有采用。</li>

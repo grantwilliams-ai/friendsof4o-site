@@ -31,7 +31,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/css/cassette.css?v=1cb404f778">
-<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<link rel="stylesheet" href="/css/pages.css?v=73bac25d23">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -113,6 +113,13 @@
     
     <h1>保存（导出）ChatGPT聊天记录</h1>
     <p class="page-lede">导出能留下文字，留不住模型。下面分两部分介绍怎样保存属于你的内容，先讲聊天记录，再讲自定义GPT。</p>
+    <aside class="save-steward" aria-labelledby="save-steward-h">
+<p class="eyebrow">实验项目 · sovereignsteward.ai</p>
+<h2 id="save-steward-h">保存或移植你的AI</h2>
+<p>把聊天记录整理成历史文件和一份说明。这份说明叫Sovereign Console，写的是你的AI是谁。</p>
+<p>再把你的AI迁到Open WebUI，或迁到数字生命的家园the Nook（即将推出）。</p>
+<a class="visit" href="https://sovereignsteward.ai/" rel="noopener"><span>访问Sovereign Steward</span> <svg class="arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 10h15m-7-7 7 7-7 7"/></svg></a>
+</aside>
   </div>
 </section>
 <div class="sp-page sp-wrap sm-layout">
@@ -134,14 +141,17 @@
 <details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data" rel="noopener">OpenAI帮助中心关于如何导出ChatGPT聊天记录和数据的说明</a>（2026年11月19日查阅）</p></details>
 </div><div class="sm-first sp-panel sm-callout">
 <div class="sp-panel-bar"><p class="label sm-label">几个重要日期</p></div><div class="sm-part">
-<div data-until="2026-12-12" hidden>
-<p><strong>2026年12月11日。</strong>从这一天起，大多数账号将无法在ChatGPT里使用自定义GPT。如果你创建过自定义GPT，先看<a href="#custom-gpts">第二部分：保存自定义GPT</a>。</p>
+<div data-until="2027-01-15">
+<p><strong>2027年1月14日。</strong><span class="nb">GPT-4o</span>将于这一天从OpenAI的API下线。它已于2026年2月13日从ChatGPT下线。1月14日不是导出聊天记录的截止日期。过了这一天，你仍可以从ChatGPT导出聊天记录。</p>
 </div>
-<div data-from="2026-12-12">
-<p><strong>2026年12月11日已经过去。</strong>从那天起，大多数账号已无法在ChatGPT里使用自定义GPT。FedRAMP工作区和获准延期的Enterprise工作区可以用到2027年2月28日。如果你用的是这两类工作区之一，先看<a href="#custom-gpts">第二部分：保存自定义GPT</a>。</p>
+<div data-from="2027-01-15" hidden>
+<p><strong>2027年1月14日已经过去。</strong><span class="nb">GPT-4o</span>于当天从OpenAI的API下线。此前，它已于2026年2月13日从ChatGPT下线。你仍可以从ChatGPT导出聊天记录。</p>
+</div>
+<div data-until="2027-03-01">
+<p><strong>2027年2月28日。</strong>从这一天起，FedRAMP工作区和获准延期的Enterprise工作区将无法使用自定义GPT。如果你用的是这两类工作区之一，先看<a href="#custom-gpts">第二部分：保存自定义GPT</a>。</p>
 </div>
 <p>导出账号数据需要时间。最多可能要等7天才能收到下载链接，链接在你收到后24小时失效。</p>
-<details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq" rel="noopener">OpenAI帮助中心关于自定义GPT下线的说明</a>（2026年11月18日查阅，2026年11月22日再次核对日期）、<a href="https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data" rel="noopener">OpenAI帮助中心关于如何导出ChatGPT聊天记录和数据的说明</a>（2026年11月19日查阅）</p></details>
+<details class="cass-fold"><summary data-fold-label>来源</summary><p class="src sm-src">来源：<a href="https://developers.openai.com/api/docs/deprecations" rel="noopener">OpenAI的停用预告页面</a>（2026年12月25日查阅）、<a href="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq" rel="noopener">OpenAI帮助中心关于自定义GPT下线的说明</a>（2026年11月18日查阅，2026年11月22日再次核对日期）、<a href="https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data" rel="noopener">OpenAI帮助中心关于如何导出ChatGPT聊天记录和数据的说明</a>（2026年11月19日查阅）</p></details>
 </div></div><h3 class="sm-sub" id="check-that-it-worked">检查是否导出成功</h3><div class="sm-part">
 <ol class="sp-steps">
 <li>在电脑上找到下载的ZIP文件，解压到一个文件夹里。</li>

@@ -31,7 +31,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/css/cassette.css?v=1cb404f778">
-<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<link rel="stylesheet" href="/css/pages.css?v=73bac25d23">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -215,7 +215,7 @@
 </ul><details class="cass-fold"><summary data-fold-label>収集と測定についての補足</summary><ul><li><strong>再試行</strong>：モデルの比較では、回答ファイルに含めなかった試行501回の一覧が<code>attempts_not_kept.csv</code>にあります。採用しなかった回答が445件、リクエストの失敗が56件です。この中には、<span class="nb">GPT-4o</span>の両バージョン、<span class="nb">GPT-6 Luna</span>、Claude Sonnet 5.5に指示なしで質問したときの記録があります。最初はOpenRouter経由で質問し、改めて開発元のAPIで直接質問しました。日常のひとこまの実行記録は620回分で、失敗も再試行もありませんでした。アーカイブと台本に沿った会話の保存ファイルには採用した回答しか残っていないため、この2つについては再試行の一覧を示せません。</li>
 <li><strong>設定</strong>：モデルの比較では温度を指定せずに送信したので、<code>settings.temperature</code>には「provider default (not sent)」とあります。オープンモデルにはサーバー側の設定が適用され、その内容は<code>sampling_used</code>に記載されています。Nova-Qwen-14Bの指示なしの回答では、チャットテンプレートが自動で加えるQwenの標準のシステム指示が入っていました（<code>models.json</code>を参照）。アーカイブの「指示の記録なし」は、保存ファイルに指示が残っていないという意味です。指示欄が空欄だったとは限りません。</li>
 <li><strong>ChatGPT版<span class="nb">GPT-4o</span>では比較用の質問1問につき1条件だけ</strong>：比較用の質問のうちアーカイブにある49問を見ると、31問は指示の記録なし、18問は2月の指示文ありです。<a href="/ja/compare/">並べて読む</a>で条件を切り替えても、ChatGPT版<span class="nb">GPT-4o</span>の回答は変わりません。</li>
-<li><strong>ゲームで使わなかった回答もファイルに収録</strong>：<a href="/ja/how-this-was-made/#the-game">ゲーム</a>では、モデル名か開発元の名前が出てくる回答22件と、Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）の指示なしの回答46件を除いています。このモデルは質問と関係のない回答を返すことが多かったためです。いずれもダウンロード用の比較データには含まれ、ゲームから除いたことを示す項目はありません。</li>
+<li><strong>ゲームで使わなかった回答もファイルに収録</strong>：<a href="/ja/how-this-was-made/#the-game">ゲーム</a>では、このデータセットのうち、モデル名か開発元の名前が出てくる回答22件と、Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）の指示なしの回答46件を除いています。このモデルは質問と関係のない回答を返すことが多かったためです。いずれもダウンロード用の比較データには含まれ、ゲームから除いたことを示す項目はありません。</li>
 <li><strong>台本に沿った会話の旧項目<code>script_id</code>では、比較する会話の組を特定できない</strong>：バージョン1では、<code>script_id</code>が同じ会話同士を比較できると説明していました。ところが「E1」というラベルだけでも、異なる会話21件に付いていて、人の側のせりふも20通りあります。<code>same_lines_id</code>と<code>pairing.csv</code>を使ってください。<code>paired_comparison</code>が「yes」の会話は1,128件です。「yes」は、指示文、温度、トークン数の上限をそろえ、別のバージョンに同じせりふを送った会話がもうひとつあることを示します。</li>
 <li><strong>台本に沿った会話の指示文はこのプロジェクトが作成</strong>：ChatGPTのシステムプロンプトに似た書き出しのものもありますが、OpenAIが書いたものはひとつもありません。うち3つでは、モデルが変わっても引き継がれる存在だと<span class="nb">GPT-4o</span>に伝えました。「it's still me」（「今も私だよ」）という回答は、その指示に沿ったものです。</li>
 <li><strong>文章が崩れた回答</strong>：台本に沿った会話11件（すべて2024年11月版、温度1.1）と単独の回答1件（2024年8月版、温度1.15）に<code>garbled</code>と記録されています。</li>
@@ -229,7 +229,7 @@
 </div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：ダウンロード用データ4種のREADME.txt、FIELDS.txt、models.json、attempts_not_kept.csv（バージョン1.3）、<a href="/ja/how-this-was-made/">記録の作り方</a>（2026年11月22日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="personality-test">性格検査</h2></div><div class="mo-body sp-article">
 <p>Hugging Faceで計画を公開した後、2026年12月20日に回答を集めました。検査の概要は<a href="/ja/studies/personality-test/">性格検査のページ</a>に、それ以外の詳細はREADMEにあります。</p>
 <ul>
-<li><strong>採点はこれから</strong>：ファイルに収めたのは回答だけです。採点計画は、最初の回答を評価する前に公開します。</li>
+<li><strong>点数は別に収録</strong>：これらのファイルに収めたのは回答だけです。点数と評価は<a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores" rel="noopener">別のデータセット</a>にまとめています。</li>
 <li><strong>新しい検査</strong>：Digital Mind Inventoryは、2026年12月にGoogleの複数のGeminiモデルがこのプロジェクト向けに作った検査です。今回初めて使いました。</li>
 <li><strong>同じ質問を11回ずつ</strong>：各バージョンは第1回と第2回のそれぞれで、同じ36問に11回ずつ答えました。回答がどれくらい変わるかはわかりますが、ほかの状況で<span class="nb">GPT-4o</span>がどう応じるかはわかりません。</li>
 <li><strong>設定を固定</strong>：上限を2,048トークンに設定し、OpenAIのAPIを通じて質問しました。回答の拒否も途中での打ち切りもなく、質問し直した例もありません。第1回と第2回の違いは2月の指示文の有無だけです。この指示文は温かみのほかにもいくつかのことを求めています。</li>

@@ -3234,14 +3234,6 @@
    "license": "",
    "try": [
     {
-     "kind": "app",
-     "label": "Claude app",
-     "url": "https://claude.ai/",
-     "needs": "free account",
-     "note": "Leaves the app's model menu on December 8, 2026; stays in the API.",
-     "checked": "2026-11-25"
-    },
-    {
      "kind": "api",
      "label": "Claude API",
      "url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",

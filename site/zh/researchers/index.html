@@ -31,7 +31,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="/css/cassette.css?v=1cb404f778">
-<link rel="stylesheet" href="/css/pages.css?v=0c6ec93cb5">
+<link rel="stylesheet" href="/css/pages.css?v=73bac25d23">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -215,7 +215,7 @@
 </ul><details class="cass-fold"><summary data-fold-label>数据收集与统计方法补充说明</summary><ul><li><strong>重新提问。</strong>回答对比数据集的<code>attempts_not_kept.csv</code>列出了501次没有收进回答文件的尝试，其中445条回答未采用，56次请求失败。其中包括<span class="nb">GPT-4o</span>的两个版本、<span class="nb">GPT-6 Luna</span>和Claude Sonnet 5.5未加指令的回答。我们先通过OpenRouter向这些模型提问，后来又直接通过各开发者的API问了一遍。日常片段的日志记录了620次运行，没有失败，也没有重问。存档和脚本对话数据集的文件只保存了最后采用的回答，因此这两个数据集无法列出重试记录。</li>
 <li><strong>参数设置。</strong>收集回答对比数据时没有发送温度参数，所以<code>settings.temperature</code>里写的是“provider default (not sent)”。开放模型采用服务器自身的设置，具体见<code>sampling_used</code>。向Nova-Qwen-14B不加指令直接提问时，它的聊天模板会自动加上Qwen默认的那句系统指令（见<code>models.json</code>）。存档中的“没有指令记录”只表示保存的文件里没有这项记录，不能据此断定指令栏当时为空。</li>
 <li><strong>向ChatGPT版<span class="nb">GPT-4o</span>提问时，每个对比问题只用了一种提问方式。</strong>存档收录了其中49个问题的回答，31个问题没有指令记录，18个加了2月指令。在<a href="/zh/compare/">比较</a>页切换提问条件时，这个版本的回答保持不变。</li>
-<li><strong>游戏排除的回答仍在文件里。</strong>游戏“<a href="/zh/how-this-was-made/#the-game">哪个是4o？</a>”排除了22条提到模型或开发者名称的回答，还排除了Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）的46条未加指令的回答，因为这个模型常常答非所问。这些回答都在回答对比下载包里，没有字段标明哪些回答未用于游戏。</li>
+<li><strong>游戏排除的回答仍在文件里。</strong>这个数据集里，游戏“<a href="/zh/how-this-was-made/#the-game">哪个是4o？</a>”排除了22条提到模型或开发者名称的回答，还排除了Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）的46条未加指令的回答，因为这个模型常常答非所问。这些回答都在回答对比下载包里，没有字段标明哪些回答未用于游戏。</li>
 <li><strong>脚本对话数据集原有的<code>script_id</code>不能用来配对。</strong>第1版曾说，<code>script_id</code>相同的对话可以互相比较。但标有“E1”的21段不同对话中，用户一方的台词就有20套。配对时请用<code>same_lines_id</code>和<code>pairing.csv</code>。有1,128段对话的<code>paired_comparison</code>值为yes，表示在另一段对话中，我们用相同的指令、温度参数和词元上限，把相同的台词发给了另一个版本。</li>
 <li><strong>脚本对话所用的指令由这个项目写成。</strong>即使有些指令的开头像ChatGPT的系统提示词，也没有一条出自OpenAI。其中三条告诉<span class="nb">GPT-4o</span>，即使换了模型，它仍是原来的自己。所以它回答“it's still me”（“我还是我”），是顺着指令说的。</li>
 <li><strong>回复乱码。</strong>脚本对话数据集中有11段对话标为<code>garbled</code>，都来自2024年11月版，温度为1.1。另有1条单独提问得到的回答也有这个标记，来自2024年8月版，温度为1.15。</li>
@@ -229,7 +229,7 @@
 </div><details class="cass-fold"><summary data-fold-label>来源</summary><p class="sp-src mo-src">来源：四个下载包（1.3版）中的README.txt、FIELDS.txt、models.json和attempts_not_kept.csv，以及<a href="/zh/how-this-was-made/">这份档案是怎样做成的</a>（2026年11月22日查阅）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="personality-test">人格测试</h2></div><div class="mo-body sp-article">
 <p>测试计划在Hugging Face上公布后，我们于2026年12月20日收集了回复。测试简介见<a href="/zh/studies/personality-test/">人格测试页</a>，其余细节见README。</p>
 <ul>
-<li><strong>尚未评分。</strong>文件里只有回复。开始给回复评分前，会先公布评分计划。</li>
+<li><strong>分数单独存放。</strong>这些文件里只有回复。分数和评分记录都在<a href="https://huggingface.co/datasets/grantwilliams-ai/ai-models-personality-test-scores" rel="noopener">单独的数据集</a>里。</li>
 <li><strong>一套新测试。</strong>2026年12月，Google的Gemini系列模型为这个项目编写了Digital Mind Inventory。这是这套测试第一次使用。</li>
 <li><strong>做了十一次，题目没变。</strong>每一轮，每个版本都把同样的36道题答了十一次。从中可以看出回复的变化有多大，但看不出<span class="nb">GPT-4o</span>在其他情境下会怎样应对。</li>
 <li><strong>参数固定。</strong>通过OpenAI的API提问，输出上限为2,048个词元。没有拒答，没有回复被截断，也没有重问。第二轮只比第一轮多了2月指令，而这条指令的要求不止是口吻温暖。</li>
