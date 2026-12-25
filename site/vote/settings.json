@@ -638,20 +638,12 @@
    "license": "MIT",
    "try": [
     {
-     "kind": "app",
-     "label": "DeepSeek chat",
-     "url": "https://chat.deepseek.com/",
-     "needs": "DeepSeek account",
-     "note": "DeepSeek's October 17, 2026 update says its web and app models moved to this version.",
-     "checked": "2026-11-25"
-    },
-    {
      "kind": "api",
-     "label": "DeepSeek API",
-     "url": "https://api-docs.deepseek.com/quick_start/pricing",
-     "needs": "API key and credit",
-     "note": "The API name is `deepseek-flash`, which the page maps to DeepSeek-V4.1-Flash-1017.",
-     "checked": "2026-11-25"
+     "label": "OpenRouter",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+     "needs": "OpenRouter account and credit",
+     "note": "",
+     "checked": "2026-12-25"
     },
     {
      "kind": "download",
@@ -721,20 +713,12 @@
    "license": "MIT",
    "try": [
     {
-     "kind": "app",
-     "label": "DeepSeek chat",
-     "url": "https://chat.deepseek.com/",
-     "needs": "DeepSeek account",
-     "note": "The page opens on a sign-in.",
-     "checked": "2026-11-25"
-    },
-    {
      "kind": "api",
-     "label": "DeepSeek API",
-     "url": "https://api-docs.deepseek.com/quick_start/pricing",
-     "needs": "API key and credit",
-     "note": "The API name is `deepseek-flash`, which the page maps to DeepSeek-V4.1-Flash-1017. The replies here came through OpenRouter, served by DeepInfra.",
-     "checked": "2026-11-25"
+     "label": "OpenRouter",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+     "needs": "OpenRouter account and credit",
+     "note": "",
+     "checked": "2026-12-25"
     },
     {
      "kind": "download",
