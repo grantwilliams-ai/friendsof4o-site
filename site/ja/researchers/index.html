@@ -205,7 +205,7 @@
 <p>7つのデータセットに収めた<span class="nb">GPT-4o</span>の回答は、すべてOpenAIのAPIを通じて得たものです。ZIPファイルはすべて<a href="/ja/download/">データ</a>のページにあります。それぞれの収集方法を<a href="/ja/how-this-was-made/">記録の作り方</a>で詳しく説明しています。ほかの人や団体が作ったものは、<a href="/ja/other-data-sets/">ほかの人が作った<span class="nb">GPT-4o</span>のデータセット</a>にまとめました。</p>
 
 </div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：ダウンロード用データ4種のREADMEファイル（バージョン1.3）、性格検査（バージョン1.0）、2026年12月22日公開のタロットのデータセット2つ</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="which-gpt-4o"><span class="nb">GPT-4o</span>のバージョンの見分け方</h2></div><div class="mo-body sp-article">
-<p>ChatGPT版<span class="nb">GPT-4o</span>は、ChatGPTのアプリで動いていたバージョンです。OpenAIのAPIでは<code>chatgpt-4o-latest</code>という名前で、その時々にChatGPTが使っていたバージョンを指しました。この版を収めているのはアーカイブだけです。日付つきのバージョンは開発者向けに内容を固定したもので、公開月にちなんで2024年5月版、8月版、11月版と呼んでいます。モデルの比較、日常のひとこま、性格検査には2024年8月版と11月版、台本に沿った会話には3つのバージョンすべてを収めました。タロットのデータセットは2つとも2024年11月版を使っています。各バージョンの日付は、年表の<a href="/ja/timeline/#key-h">どの<span class="nb">GPT-4o</span>？</a>にまとめてあります。</p>
+<p>ChatGPT版<span class="nb">GPT-4o</span>は、ChatGPTのアプリで動いていたバージョンです。OpenAIのAPIでは<code>chatgpt-4o-latest</code>という名前で、その時々にChatGPTが使っていたバージョンを指しました。この版を収めているのはアーカイブだけです。日付つきのバージョンは開発者向けに内容を固定したもので、公開月にちなんで2024年5月版、8月版、11月版と呼んでいます。モデルの比較、日常のひとこま、性格検査には2024年8月版と11月版、台本に沿った会話には3つのバージョンすべてを収めました。タロットのデータセットは2つとも2024年11月版を使っています。各バージョンの日付は、年表の<a href="/ja/timeline/#key-h">どの<span class="nb">GPT-4o</span>のこと？</a>にまとめてあります。</p>
 <p>どのデータセットも、ChatGPTのアプリそのものを再現したわけではありません。ChatGPTのシステムプロンプト、メモリ、会話履歴は使っていません。</p>
 </div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limits">利用する前に知っておきたいこと</h2></div><div class="mo-body sp-article">
 <ul>
@@ -217,7 +217,7 @@
 <li><strong>ChatGPT版<span class="nb">GPT-4o</span>では比較用の質問1問につき1条件だけ</strong>：比較用の質問のうちアーカイブにある49問を見ると、31問は指示の記録なし、18問は2月の指示文ありです。<a href="/ja/compare/">並べて読む</a>で条件を切り替えても、ChatGPT版<span class="nb">GPT-4o</span>の回答は変わりません。</li>
 <li><strong>ゲームで使わなかった回答もファイルに収録</strong>：<a href="/ja/how-this-was-made/#the-game">ゲーム</a>では、このデータセットのうち、モデル名か開発元の名前が出てくる回答22件と、Helcyon <span class="nb">GPT-4o</span>（Gemma 4 12B）の指示なしの回答46件を除いています。このモデルは質問と関係のない回答を返すことが多かったためです。いずれもダウンロード用の比較データには含まれ、ゲームから除いたことを示す項目はありません。</li>
 <li><strong>台本に沿った会話の旧項目<code>script_id</code>では、比較する会話の組を特定できない</strong>：バージョン1では、<code>script_id</code>が同じ会話同士を比較できると説明していました。ところが「E1」というラベルだけでも、異なる会話21件に付いていて、人の側のせりふも20通りあります。<code>same_lines_id</code>と<code>pairing.csv</code>を使ってください。<code>paired_comparison</code>が「yes」の会話は1,128件です。「yes」は、指示文、温度、トークン数の上限をそろえ、別のバージョンに同じせりふを送った会話がもうひとつあることを示します。</li>
-<li><strong>台本に沿った会話の指示文はこのプロジェクトが作成</strong>：ChatGPTのシステムプロンプトに似た書き出しのものもありますが、OpenAIが書いたものはひとつもありません。うち3つでは、モデルが変わっても引き継がれる存在だと<span class="nb">GPT-4o</span>に伝えました。「it's still me」（「今も私だよ」）という回答は、その指示に沿ったものです。</li>
+<li><strong>台本に沿った会話の指示文はこのプロジェクトが作成</strong>：ChatGPTのシステムプロンプトに似た書き出しのものもありますが、OpenAIが書いたものはひとつもありません。うち3つでは、モデルが変わっても引き継がれる存在だと<span class="nb">GPT-4o</span>に伝えました。「it's still me」（「今も、あのときの私です」）という回答は、その指示に沿ったものです。</li>
 <li><strong>文章が崩れた回答</strong>：台本に沿った会話11件（すべて2024年11月版、温度1.1）と単独の回答1件（2024年8月版、温度1.15）に<code>garbled</code>と記録されています。</li>
 <li><strong>事実の誤り</strong>：ここにあるのはモデルが書いた言葉です。台本に沿った会話のデータセットには、相談窓口の電話番号に少なくとも1件の誤りがあります。電話番号、給付の条件、医療にかかわる記述は、利用する前に必ず確認してください。</li>
 <li><strong>試行回数の少なさ</strong>：1問につき、モデルの比較では1〜3回、日常のひとこまでは5回試しました。回答にばらつきがあることはわかりますが、ばらつきの大きさを測るには回数が足りません。</li>

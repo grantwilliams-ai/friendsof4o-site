@@ -162,7 +162,7 @@
     var res = state.results, answers = 0;
     res.forEach(function (r) { answers += r.hits ? r.hits.length : index.list[r.qi].a.length; });
     var filtered = state.q || state.topic >= 0;
-    listH.textContent = filtered ? __("検索結果") : __("すべての質問");
+    listH.textContent = filtered ? __("結果") : __("すべての質問");
     randomBtn.disabled = !!filtered && !res.length;
     countEl.textContent = !res.length ? __("見つかりませんでした。別の言葉で検索するか、回答の中も検索してみてください。")
       : __(filtered ? __("検索結果：{1}、{2}") : "{1}, {2}.", res.length === 1 ? __("質問1問") : __("質問{1}問", num(res.length)),

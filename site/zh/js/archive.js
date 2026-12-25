@@ -162,7 +162,7 @@
     var res = state.results, answers = 0;
     res.forEach(function (r) { answers += r.hits ? r.hits.length : index.list[r.qi].a.length; });
     var filtered = state.q || state.topic >= 0;
-    listH.textContent = filtered ? __("搜索结果") : __("全部问题");
+    listH.textContent = filtered ? __("结果") : __("全部问题");
     randomBtn.disabled = !!filtered && !res.length;
     countEl.textContent = !res.length ? __("没有找到。换个词试试，或同时搜索回答正文。")
       : __(filtered ? __("找到{1}，{2}。") : "{1}, {2}.", res.length === 1 ? __("1个问题") : __("{1}个问题", num(res.length)),
