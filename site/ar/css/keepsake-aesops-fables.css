@@ -1,0 +1,145 @@
+
+@font-face{font-family:Cormorant;src:url('/tarot/deck/cormorant.woff2') format('woff2');font-style:normal;font-weight:300 700;font-display:swap}
+
+@font-face{font-family:"Aesop Names";font-weight:400;src:url("/keepsakes/aesops-fables/play/fonts/aesop-names-name-ar.woff2") format("woff2");font-display:swap;unicode-range:U+627,U+628,U+629,U+631,U+639,U+644,U+64A}
+@font-face{font-family:"Aesop Names";font-weight:400;src:url("/keepsakes/aesops-fables/play/fonts/aesop-names-name-hi.woff2") format("woff2");font-display:swap;unicode-range:U+902,U+926,U+939,U+93F,U+940}
+@font-face{font-family:"Aesop Names";font-weight:400;src:url("/keepsakes/aesops-fables/play/fonts/aesop-names-name-ja.woff2") format("woff2");font-display:swap;unicode-range:U+65E5,U+672C,U+8A9E}
+@font-face{font-family:"Aesop Names";font-weight:400;src:url("/keepsakes/aesops-fables/play/fonts/aesop-names-name-ko.woff2") format("woff2");font-display:swap;unicode-range:U+AD6D,U+C5B4,U+D55C}
+@font-face{font-family:"Aesop Names";font-weight:400;src:url("/keepsakes/aesops-fables/play/fonts/aesop-names-name-zh-Hans.woff2") format("woff2");font-display:swap;unicode-range:U+4E2D,U+4F53,U+6587,U+7B80}
+.ks-aesops-fables{color-scheme:dark;--ground:#12171a;--panel:#1c2327;--paper:#f3ecdc;--text:#d3ccbc;--accent:#d8b46a;--line:#d9ccb23d;--button:#efe6d2;--on-button:#1c211e;--title:Cormorant,Georgia,serif;--sans:var(--type);--wide:var(--type);font:16px/1.55 var(--sans);color:var(--paper);background:var(--ground)}
+.ks-aesops-fables .leaf{color-scheme:light;--ground:#f5eedf;--panel:#fbf6ea;--paper:#2a2119;--text:#4d4136;--accent:#7a5410;--line:#cdbf9f;--button:#35503c;--on-button:#fbf6ea;color:var(--paper);background: linear-gradient(230deg,#f8f2e4,#ebe0c8)}
+.ks-aesops-fables h1,.ks-aesops-fables h2,.ks-aesops-fables h3,.ks-aesops-fables p,.ks-aesops-fables blockquote,.ks-aesops-fables figure,.ks-aesops-fables ul{margin:0}
+.ks-aesops-fables a,.ks-aesops-fables button{-webkit-tap-highlight-color:transparent;color:inherit;font:inherit;text-underline-offset:5px;touch-action:manipulation;cursor:pointer;transition:color .2s,background .2s,box-shadow .2s}
+.ks-aesops-fables button{border:0;padding:0;background:none}
+.ks-aesops-fables a{text-decoration-color:var(--line)}
+.ks-aesops-fables a svg,.ks-aesops-fables button svg{flex:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;fill:none;width:1.22em;vertical-align:middle}
+.ks-aesops-fables .opening{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line)}
+.ks-aesops-fables .scene{position:absolute;z-index:-1;top:0;inset-inline-end: 0;width:80%;height:100%;object-fit:cover;object-position:50% 62%;-webkit-mask-image:linear-gradient(90deg,transparent 2%,#0005 24%,#000 52%);mask-image:linear-gradient(90deg,transparent 2%,#0005 24%,#000 52%)}
+.ks-aesops-fables .mast{display:grid;align-content:center;min-height:clamp(600px,49vw,760px);padding:clamp(62px,6.4vw,96px) 0}
+.ks-aesops-fables .kicker{display:flex;align-items:center;gap:12px;font:600 14px/1.3 var(--wide);color:var(--accent);letter-spacing:.17em;text-transform:uppercase}
+.ks-aesops-fables .rule{display:inline-block;flex:none;width:34px;height:2px;background:currentColor}
+.ks-aesops-fables .kicker a{text-decoration:none}
+.ks-aesops-fables .kicker a:hover{text-decoration:underline}
+.ks-aesops-fables h1,.ks-aesops-fables h2{font:500 1em/1.03 var(--title);letter-spacing:-.03em;text-wrap:balance}
+.ks-aesops-fables h1{font-size:clamp(46px,5.2vw,78px);margin:22px 0 20px}
+.ks-aesops-fables h1>.nb{display:block}
+.ks-aesops-fables h2{font-size:clamp(40px,4.05vw,61px);margin:14px 0 20px}
+.ks-aesops-fables p{color:var(--text);line-height:1.65;font-size:clamp(16px,1.23vw,18px);text-wrap:pretty}
+.ks-aesops-fables .invitation{font:500 clamp(26px,2.35vw,34px)/1.25 var(--title);color:var(--paper);max-width:26ch;text-wrap:balance}
+.ks-aesops-fables .nb{white-space:nowrap}
+.ks-aesops-fables .summary{margin-top:16px;max-width:45ch}
+.ks-aesops-fables .actions{margin-top:30px}
+.ks-aesops-fables .buttons,.ks-aesops-fables .sample-links{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.ks-aesops-fables .primary,.ks-aesops-fables .second,.ks-aesops-fables #swap{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;border-radius:4px;min-height:56px;padding:13px clamp(20px,2vw,34px);font:600 16px/1.3 var(--sans);border:1px solid var(--line)}
+.ks-aesops-fables .primary{color:var(--on-button);background:var(--button);border-color:var(--button);min-width:178px}
+.ks-aesops-fables .primary:hover{box-shadow:0 0 0 3px var(--accent)}
+.ks-aesops-fables .second{background:#12171ab8;border-color:#efe6d28c}
+.ks-aesops-fables .second:hover,.ks-aesops-fables #swap:hover{color:var(--on-button);background:var(--button)}
+.ks-aesops-fables .details{margin-top:19px;font-size:14px;color:#d6cfc0}
+.ks-aesops-fables .details i{margin:0 7px;font-style:normal;color:var(--accent)}
+.ks-aesops-fables .opening:after{content:"";position:absolute;z-index:-1;inset-inline-end: 0;bottom:0;width:54%;height:42%;pointer-events:none;background:radial-gradient(ellipse at 78% 100%,#0c1012e0,#0c101299 38%,transparent 72%)}
+.ks-aesops-fables .named{position:absolute;inset-inline-end: max(5%,calc(50% - 664px));bottom:30px;display:flex;align-items:center;gap:18px;text-align: end;text-decoration:none;font:600 23px/1.15 var(--title);text-shadow:0 1px 10px #000b}
+.ks-aesops-fables .named small{display:block;margin-top:5px;font:500 14px/1.4 var(--sans);color:#e4dccb}
+.ks-aesops-fables .named:hover span{text-decoration:underline;text-decoration-thickness:1px}
+.ks-aesops-fables .sample,.ks-aesops-fables .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7%;align-items:center;padding:clamp(69px,7.2vw,112px) 0}
+.ks-aesops-fables .stage{width:100%;max-width:470px;justify-self:center}
+.ks-aesops-fables .views{position:relative;overflow:hidden;border-radius:4px;box-shadow:0 14px 34px #3c280a33}
+.ks-aesops-fables .views img{display:block;width:100%;height:auto}
+.ks-aesops-fables .views .after{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.ks-aesops-fables .swapped .views .after{opacity:1}
+.ks-aesops-fables .tellings{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.ks-aesops-fables .tellings button{min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;font:600 14px/1.3 var(--wide);letter-spacing:.12em;text-transform:uppercase;color:var(--text);transition:color .4s,background .4s,border-color .4s}
+.ks-aesops-fables .tellings .one,.ks-aesops-fables .swapped .tellings .two{color:var(--on-button);background:var(--button);border-color:var(--button)}
+.ks-aesops-fables .swapped .tellings .one{color:var(--text);background:none;border-color:var(--line)}
+.ks-aesops-fables .excerpt{border-inline-start: 2px solid var(--accent);padding-block: 0; padding-inline: 22px 0;margin:26px 0 30px}
+.ks-aesops-fables h3{font:600 1.1rem/1.4 var(--wide);color:var(--accent)}
+.ks-aesops-fables blockquote{margin-top:9px;font:500 clamp(25px,2.2vw,33px)/1.27 var(--title);color:var(--paper);text-wrap:pretty}
+.ks-aesops-fables #swap{padding:10px 19px;min-height:48px;border-color:#8f8266;min-width:192px}
+.ks-aesops-fables .sample-links{gap:11px 27px}
+.ks-aesops-fables .more{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-size:16px;font-weight:600;text-decoration:none;min-height:44px}
+.ks-aesops-fables .more:hover{text-decoration:underline}
+.ks-aesops-fables .story p+p,.ks-aesops-fables .story .more{margin-top:18px}
+.ks-aesops-fables .story figure{width:100%;max-width:480px;justify-self:center}
+.ks-aesops-fables .story figure>a{display:block}
+.ks-aesops-fables .story img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.ks-aesops-fables .story figcaption{position:relative;width:91%;margin:-52px auto 0;padding:21px 23px;background:var(--panel);border:1px solid var(--line);box-shadow:0 5px 30px #0004;border-radius:4px;font:500 clamp(25px,2.2vw,32px)/1.16 var(--title);text-wrap:balance}
+.ks-aesops-fables .story figcaption a{display:block;font:500 15px/1.45 var(--sans);margin-top:12px;color:var(--accent);text-decoration:none}
+.ks-aesops-fables .story figcaption a:hover{text-decoration:underline}
+.ks-aesops-fables .keep{border-top:1px solid var(--line);padding:clamp(69px,7.2vw,112px) 0}
+.ks-aesops-fables .book-head{display:flex;align-items:end;justify-content:space-between;gap:28px 60px}
+.ks-aesops-fables .book-head p{max-width:56ch}
+.ks-aesops-fables .book-head .primary{flex:none}
+.ks-aesops-fables .tongues-title{margin-top:40px}
+.ks-aesops-fables .tongues{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ks-aesops-fables .tongues a{display:inline-flex;align-items:center;min-height:46px;padding:8px 19px;border:1px solid var(--line);border-radius:999px;background:var(--panel);text-decoration:none;font:600 17px/1.2 var(--sans)}
+.ks-aesops-fables .tongues a:lang(ar){font-family:"Aesop Names","Noto Naskh Arabic","Geeza Pro","Traditional Arabic",serif;font-size:20px}
+.ks-aesops-fables .tongues a:lang(hi){font-family:"Aesop Names","Noto Serif Devanagari","Kohinoor Devanagari",Mangal,serif}
+.ks-aesops-fables .tongues a:lang(ja){font-family:"Aesop Names","Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho",serif}
+.ks-aesops-fables .tongues a:lang(zh-Hans){font-family:"Aesop Names","Noto Serif CJK SC","Songti SC",SimSun,serif}
+.ks-aesops-fables .tongues a:lang(ko){font-family:"Aesop Names","Noto Serif CJK KR",AppleMyungjo,Batang,serif}
+.ks-aesops-fables .tongues a:hover{color:var(--on-button);background:var(--button);border-color:var(--button)}
+.ks-aesops-fables .wall{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px 20px;margin-top:40px}
+.ks-aesops-fables .wall a{display:block;text-decoration:none;font:600 22px/1.15 var(--title)}
+.ks-aesops-fables .wall img{display:block;width:100%;height:auto;border-radius:3px;margin-bottom:11px;transition:box-shadow .2s}
+.ks-aesops-fables .wall a:hover img{box-shadow:0 0 0 3px var(--button)}
+.ks-aesops-fables .fineprint{display:grid;grid-template-columns:1fr 1fr;gap:28px 8%;border-top:1px solid var(--line);margin-top:56px;padding-top:36px}
+.ks-aesops-fables .fineprint p{font-size:16px;margin-top:7px}
+.ks-aesops-fables .fineprint a{color:var(--accent);text-decoration-color:currentColor}
+@media(max-width:1000px){
+ .ks-aesops-fables .scene{object-position:40% 62%}
+ .ks-aesops-fables .sample,.ks-aesops-fables .story{gap:5%}
+ .ks-aesops-fables .summary{max-width:38ch}
+ .ks-aesops-fables .book-head{display:block}
+ .ks-aesops-fables .book-head .primary{margin-top:24px}
+}
+@media(max-width:760px){
+ .ks-aesops-fables .scene{position:static;display:block;width:100%;height:auto;aspect-ratio:1.36;object-position:50% 60%;-webkit-mask-image:linear-gradient(#000 66%,transparent);mask-image:linear-gradient(#000 66%,transparent)}
+ .ks-aesops-fables .mast{min-height:0;padding:0 0 38px;margin-top:-26px;text-align:center}
+ .ks-aesops-fables .intro .kicker,.ks-aesops-fables .buttons{justify-content:center}
+ .ks-aesops-fables .kicker{letter-spacing:.12em;gap:9px}
+ .ks-aesops-fables h1{font-size:clamp(34px,10.2vw,60px);margin:12px 0}
+ .ks-aesops-fables h2{font-size:clamp(37px,8.3vw,51px);margin-bottom:15px}
+ .ks-aesops-fables .invitation{font-size:clamp(23px,6.3vw,30px);margin:0 auto}
+ .ks-aesops-fables .summary{margin:12px auto 0;max-width:41ch;line-height:1.5}
+ .ks-aesops-fables .actions{margin-top:22px}
+ .ks-aesops-fables .buttons{gap:10px}
+ .ks-aesops-fables .primary,.ks-aesops-fables .second{min-height:52px;padding:12px 18px}
+ .ks-aesops-fables .buttons .primary,.ks-aesops-fables .buttons .second{min-width:0;padding:12px 15px;gap:9px}
+ .ks-aesops-fables .details{margin-top:15px}
+ .ks-aesops-fables .details i{margin:0 3px}
+ .ks-aesops-fables .named,.ks-aesops-fables .opening:after{display:none}
+ .ks-aesops-fables .sample,.ks-aesops-fables .story{grid-template-columns:1fr;gap:34px;padding:52px 0}
+ .ks-aesops-fables .sample .words{display:contents}
+ .ks-aesops-fables .sample{grid-template-areas:'label' 'title' 'copy' 'cards' 'quote' 'actions';gap:0}
+ .ks-aesops-fables .words .kicker{grid-area:label}
+ .ks-aesops-fables .words h2{grid-area:title}
+ .ks-aesops-fables .words>p{grid-area:copy}
+ .ks-aesops-fables .stage{grid-area:cards;margin-top:27px}
+ .ks-aesops-fables .excerpt{grid-area:quote;margin:22px 0 16px;padding-inline-start: 16px}
+ .ks-aesops-fables .sample-links{grid-area:actions}
+ .ks-aesops-fables .keep{padding:52px 0}
+ .ks-aesops-fables .tongues-title{margin-top:30px}
+ .ks-aesops-fables .tongues a{font-size:16px;padding:8px 15px}
+ .ks-aesops-fables .wall{grid-template-columns:1fr 1fr;gap:20px 14px;margin-top:30px}
+ .ks-aesops-fables .wall a{font-size:20px}
+ .ks-aesops-fables .fineprint{grid-template-columns:1fr;margin-top:38px;padding-top:28px}
+}
+@media(max-width:368px){
+ .ks-aesops-fables .buttons .primary,.ks-aesops-fables .buttons .second{font-size:15px;padding:9px 10px;gap:7px}
+ .ks-aesops-fables .buttons{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){.ks-aesops-fables *{transition:none!important;animation:none!important}}
+.ks-aesops-fables .credit{padding:30px 0 44px;background:#0c1012}
+.ks-aesops-fables .credit p{font-size:14px;line-height:1.6;color:#c9c2b2;max-width:104ch}
+.ks-aesops-fables .credit p+p{margin-top:10px}
+.ks-aesops-fables .credit a{color:#e4c795}
+@media(max-width:760px){.ks-aesops-fables .cassette-width{width:min(100% - 36px,590px)}}
+
+.ks-aesops-fables .ks-told{display:block;margin-top:12px;font:400 17px/1.6 var(--sans);letter-spacing:0;color:var(--text)}
+.ks-aesops-fables figcaption .ks-told{margin-top:8px;font-size:16px;line-height:1.5}
+.ks-aesops-fables .ks-said:is(span){display:block}
+
+@media(min-width:761px){[dir=rtl] .ks-aesops-fables .scene{transform:scaleX(-1)}}
+[dir=rtl] .ks-aesops-fables .opening:after{background:radial-gradient(ellipse at 22% 100%,#07110ee0,#07110e99 38%,transparent 72%)}
+[dir=rtl] .ks-aesops-fables :is(.more,.primary,figcaption a) svg:last-child{transform:scaleX(-1)}
+[dir=rtl] .ks-aesops-fables h1>.nb{direction:rtl}

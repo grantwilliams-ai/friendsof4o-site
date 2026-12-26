@@ -47,6 +47,30 @@ https://friendsof4o-site.pages.dev/*
 https://:version.friendsof4o-site.pages.dev/*
   X-Robots-Tag: noindex
 
+/keepsakes/tarot/play/*
+  X-Robots-Tag: noindex
+
+/keepsakes/tarot/download/*
+  X-Robots-Tag: noindex
+
+/keepsakes/i-ching/play/*
+  X-Robots-Tag: noindex
+
+/keepsakes/i-ching/download/*
+  X-Robots-Tag: noindex
+
+/keepsakes/aesops-fables/play/*
+  X-Robots-Tag: noindex
+
+/keepsakes/aesops-fables/download/*
+  X-Robots-Tag: noindex
+
+/keepsakes/i-ching/play/The-GPT-4o-I-Ching
+  Content-Disposition: attachment; filename="The-GPT-4o-I-Ching.html"
+
+/keepsakes/aesops-fables/play/Aesops-Fables-as-told-by-GPT-4o
+  Content-Disposition: attachment; filename="Aesops-Fables-as-told-by-GPT-4o.html"
+
 /es/archive-data/*
   X-Robots-Tag: noindex
 

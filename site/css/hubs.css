@@ -451,3 +451,9 @@
   .hub-home .studies-group .study-band { padding: 12px 48px 12px 14px; }
   .hub-home .studies-group .studysigns { max-height: 80px; }
 }
+
+/* Home: the line over the three keepsakes (Grant, 2026-12-26) */
+.hub-home .keepsakes-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 26px 0 4px; }
+.hub-home .keepsakes-head h2 { font-size: clamp(23px,2vw,31px); font-weight: 600; letter-spacing: -.035em; line-height: 1.15; }
+.hub-home .keepsakes-head h2 a { display: inline-block; align-content: center; text-decoration: none; }
+.hub-home .keepsakes-head h2 a:hover { text-decoration: underline; }

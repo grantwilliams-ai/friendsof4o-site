@@ -1,0 +1,159 @@
+/* /keepsakes/tarot/. The page Grant approved for the keepsake in December 2026, in this site’s frame and type. */
+@font-face{font-family:Cormorant;src:url('/tarot/deck/cormorant.woff2') format('woff2');font-style:normal;font-weight:300 700;font-display:swap}
+.ks-tarot .plate{position:relative;padding:0;display:block;width:100%;border:0;aspect-ratio:630/1080;cursor:zoom-in;border-radius:5.1%/3%;background:url("/tarot/deck/frame.svg") center/100% 100% no-repeat,radial-gradient(ellipse at 50% 0%,#223c55,#111e35 60%,#162741);box-shadow:0 6px 13px #25150626,0 2px 4px #24140614}
+.ks-tarot .plate:hover{background:url("/tarot/deck/frame.svg") center/100% 100% no-repeat,radial-gradient(ellipse at 50% 0%,#294462,#111e35 60%,#162741);outline:2px solid #c9974d;outline-offset:1px}
+.ks-tarot .plate img{position:absolute;top:8.24074074%;left:4.126984127%;width:91.746031746%;height:80.277777778%;object-fit:contain}
+.ks-tarot .plate .edges{position:absolute;inset:0;width:100%;height:100%}
+.ks-tarot .plate text{fill:#f7e5b9;stroke:none;text-anchor:middle;font-family:Cormorant,Georgia,serif;letter-spacing:.5px;font-weight:600}
+.ks-tarot .plate .number{font-size:56px;letter-spacing:2px}
+.ks-tarot{color-scheme:dark;--paper:#fff3dd;--gold:#f2d099;--text:#d7dfec;--line:#ebc58042;--title:Cormorant,Georgia,serif;--sans:var(--type);--wide:var(--type);font:16px/1.55 var(--sans);color:var(--paper);background:#091428}
+.ks-tarot h1,.ks-tarot h2,.ks-tarot h3,.ks-tarot p,.ks-tarot blockquote,.ks-tarot figure{margin:0}
+.ks-tarot a,.ks-tarot button{-webkit-tap-highlight-color:transparent;color:inherit;font:inherit;text-underline-offset:5px;touch-action:manipulation;cursor:pointer}
+.ks-tarot button{border:0;padding:0;background:none}
+.ks-tarot a:hover,.ks-tarot button:enabled:hover{color:white}
+.ks-tarot button:disabled{opacity:.85;cursor:progress}
+.ks-tarot button,.ks-tarot a{transition:color .2s,background .2s,box-shadow .2s}
+.ks-tarot a{text-decoration-color:var(--line)}
+.ks-tarot a svg,.ks-tarot button svg{flex:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;fill:none;width:1.22em;vertical-align:middle}
+.ks-tarot .opening{position:relative;isolation:isolate;overflow:hidden;background:#0c1d35;border-bottom:1px solid var(--line)}
+.ks-tarot .opening:before,.ks-tarot .opening:after,.ks-tarot .dust{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1}
+.ks-tarot .opening:before{background:url('/keepsakes/tarot/play/assets/art/43.webp') center 13% /cover;opacity:.42}
+.ks-tarot .opening:after{background:radial-gradient(ellipse at 78% 50%,#08204800 0%,#08163121 40%,#050e1f9c),linear-gradient(90deg,#071327df,transparent 75%),linear-gradient(0deg,#091328cf,transparent 50%);z-index:-1}
+.ks-tarot .dust{background:url("/tarot/deck/stars.svg") center/100% 100%;z-index:0;color:var(--gold);-webkit-mask-image:linear-gradient(90deg,transparent 42%,#000 62%);mask-image:linear-gradient(90deg,transparent 42%,#000 62%)}
+.ks-tarot .mast{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);grid-template-rows:auto auto;align-content:center;align-items:center;gap:0 3%;min-height:clamp(580px,47vw,745px);padding:clamp(62px,6.4vw,96px) 0}
+.ks-tarot .intro{align-self:end}
+.ks-tarot .kicker{display:flex;align-items:center;gap:12px;font:600 14px/1.3 var(--wide);color:var(--gold);letter-spacing:.17em;text-transform:uppercase}
+.ks-tarot .kicker svg{height:21px;width:21px}
+.ks-tarot .kicker a{text-decoration:none}
+.ks-tarot .kicker a:hover{text-decoration:underline}
+.ks-tarot h1,.ks-tarot h2{font:500 1.03em/1.03 var(--title);letter-spacing:-.04em;text-wrap:balance}
+.ks-tarot h1{font-size:clamp(54px,6.36vw,93px);margin:22px 0 20px 0;white-space:nowrap}
+.ks-tarot h2{font-size:clamp(40px,4.05vw,61px);margin:14px 0 20px}
+.ks-tarot p{color:var(--text);line-height:1.65;font-size:clamp(16px,1.23vw,18px);text-wrap:pretty}
+.ks-tarot .invitation{font:400 clamp(22px,2vw,30px)/1.37 Georgia,serif;color:#ffefcc;max-width:32ch;text-wrap:balance;letter-spacing:-.019em}
+.ks-tarot .summary{margin-top:16px;max-width:50ch}
+.ks-tarot .actions{align-self:start;margin-top:30px}
+.ks-tarot .buttons,.ks-tarot .sample-links{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.ks-tarot .primary,.ks-tarot #get,.ks-tarot #swap{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;border-radius:7px;min-height:56px;padding:13px clamp(20px,2vw,34px);font:600 16px/1.3 var(--sans);border:1px solid #eec883a8;color:#f8d89d;background:#102138b0}
+.ks-tarot .primary,.ks-tarot #get:hover:enabled,.ks-tarot #swap:hover{color:#0d192a;background:linear-gradient(152deg,#ffeab9,#e8be76)}
+.ks-tarot .primary{min-width:178px}
+.ks-tarot .primary:hover{color:#071328;background:#ffebb7;box-shadow:0 0 27px #eec17b2b}
+.ks-tarot .details{margin-top:19px;font-size:14px;letter-spacing:.04em;color:#d6d4d2}
+.ks-tarot .details i{color:var(--gold);margin:0 7px;font-style:normal;font-size:14px}
+.ks-tarot #saveStatus>*:not([hidden]){display:block;margin-top:14px;color:var(--gold);font-size:15px;max-width:48ch}
+.ks-tarot .fan{position:relative;grid-area:1/2/3/3;width:100%;display:grid;place-items:center;aspect-ratio:1.28;isolation:isolate}
+.ks-tarot .orbit,.ks-tarot .orbit:before,.ks-tarot .orbit:after{position:absolute;content:'';border:1px solid #eec67761;border-radius:50%}
+.ks-tarot .orbit{width:118%;height:71%;transform:rotate(-16deg)}
+.ks-tarot .orbit:before{inset:3% -3%;transform:rotate(32deg);border-color:#f1c17348}
+.ks-tarot .orbit:after{width:7px;aspect-ratio:1;background:#ffebbf;box-shadow:0 0 9px 2px #ffdd9dcc;left:1.8%;top:34%}
+.ks-tarot .fan .plate,.ks-tarot .fan .back{grid-row:1;grid-column:1;width:39%;height:auto;position:relative;pointer-events:none;box-shadow:-5px 4px 17px #020614a6,0 14px 36px #0107148c;border-radius:5.1%/3%}
+.ks-tarot .fan .plate:first-of-type{transform:translate(-72%,5%) rotate(-13deg);z-index:2}
+.ks-tarot .fan .plate:last-of-type{transform:translate(72%,5%) rotate(13deg);z-index:1}
+.ks-tarot .fan .back{transform:translateY(-3%);z-index:3}
+.ks-tarot #sample,.ks-tarot .keep{background:linear-gradient(130deg,#142642,#0f2036);border-bottom:1px solid var(--line)}
+.ks-tarot .sample,.ks-tarot .story,.ks-tarot .end{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:8%;align-items:center;padding:clamp(69px,7.2vw,112px) 0}
+.ks-tarot .pair{display:flex;align-items:center;justify-content:center;gap:4%}
+.ks-tarot .pair>a{display:block;min-width:0;width:48%;transition:transform .48s cubic-bezier(.18,.7,.24,1)}
+.ks-tarot .pair .plate{pointer-events:none;box-shadow:0 14px 30px #040b1890}
+.ks-tarot .pair a:hover .plate{outline:1px solid var(--gold);outline-offset:2px}
+.ks-tarot .pair.swapped a:first-child{transform:translateX(108.33333%)}
+.ks-tarot .pair.swapped a:last-child{transform:translateX(-108.33333%)}
+.ks-tarot .excerpt{border-left:1px solid #debe8585;padding:0 0 0 22px;margin:24px 0 30px}
+.ks-tarot h3{font:600 1.1rem/1.4 var(--wide);color:var(--gold)}
+.ks-tarot blockquote{margin-top:9px;font:400 clamp(18px,1.5vw,22px)/1.53 Georgia,serif;color:#fff0d8}
+.ks-tarot #swap{font-size:15px;padding:10px 19px;min-height:46px}
+.ks-tarot .sample-links{gap:11px 27px}
+.ks-tarot .more{display:inline-flex;justify-content:center;align-items:center;gap:9px;color:#f4d69d;font-size:16px;font-weight:500;text-decoration:none;min-height:44px}
+.ks-tarot .more:hover{text-decoration:underline}
+.ks-tarot .story{grid-template-columns:minmax(0,1fr) minmax(0,.84fr);gap:10%}
+.ks-tarot .story p+p,.ks-tarot .story .more{margin-top:18px}
+.ks-tarot .story figure{position:relative;isolation:isolate;margin:0}
+.ks-tarot .story img{display:block;width:100%;height:auto;aspect-ratio:1.04;object-fit:cover;object-position:50% 52%;border-radius:9px;outline:1px solid #f3d79659;outline-offset:-7px}
+.ks-tarot .story figure a:focus-visible{display:block}
+.ks-tarot .story figure>a{display:block}
+.ks-tarot .story figcaption{position:relative;width:91%;margin:-52px auto 0;padding:21px 23px;background:#14243a;border:1px solid var(--line);box-shadow:0 5px 30px #0003;border-radius:7px;font:500 clamp(24px,2.2vw,32px)/1.16 var(--title);text-wrap:balance}
+.ks-tarot .story figcaption a{display:block;font:500 14px/1.45 var(--sans);margin-top:13px;color:var(--gold);text-decoration:none}
+.ks-tarot .story figcaption a:hover{text-decoration:underline}
+.ks-tarot .keep .primary{margin-top:24px}
+.ks-tarot .fineprint{padding-left:10%;border-left:1px solid var(--line)}
+.ks-tarot .fineprint p{font-size:16px;margin-top:7px}
+.ks-tarot .fineprint p+h3{margin-top:24px}
+.ks-tarot .fineprint a{color:var(--gold)}
+@media (max-width:1100px){
+ .ks-tarot .mast{min-height:548px}
+ .ks-tarot .buttons{gap:10px}
+ .ks-tarot .buttons>*{font-size:15px}
+ .ks-tarot .primary,.ks-tarot #get{padding:13px 19px;min-width:138px}
+ .ks-tarot .sample,.ks-tarot .story,.ks-tarot .end{gap:6%}
+ .ks-tarot .sample-links{gap:9px 16px}
+ .ks-tarot .more,.ks-tarot #swap{font-size:15px}
+}
+@media (max-width:910px){
+ .ks-tarot .mast{grid-template-columns:minmax(0,1.1fr) minmax(0,.95fr);min-height:490px;padding:46px 0}
+ .ks-tarot h1{font-size:6.75vw}
+ .ks-tarot .primary,.ks-tarot #get{padding:12px 15px;gap:8px;font-size:15px;min-width:auto}
+ .ks-tarot .story,.ks-tarot .sample{gap:5%;grid-template-columns:40fr 55fr}
+ .ks-tarot .story{grid-template-columns:1fr .8fr}
+}
+@media(max-width:760px){
+ .ks-tarot .mast{display:flex;flex-direction:column;padding:34px 0 37px;text-align:center;min-height:0}
+ .ks-tarot .mast .intro,.ks-tarot .actions{align-self:center}
+ .ks-tarot .kicker{font-size:14px;letter-spacing:.14em;gap:9px}
+ .ks-tarot .intro .kicker,.ks-tarot .buttons{justify-content:center}
+ .ks-tarot h1{font-size:clamp(38px,11.55vw,69px);margin:13px 0}
+ .ks-tarot h2{font-size:clamp(37px,8.3vw,51px);margin-bottom:15px}
+ .ks-tarot .invitation{font-size:clamp(19px,4.85vw,25px);margin:0 auto;line-height:1.34}
+ .ks-tarot .summary{margin:12px auto 0;font-size:16px;max-width:41ch;line-height:1.5;text-wrap:balance}
+ .ks-tarot .fan{margin:20px auto 21px;width:min(87%,413px);aspect-ratio:1.33}
+ .ks-tarot .opening:before{background-position:50% 6%}
+ .ks-tarot .opening:after{background:linear-gradient(0deg,#071324d6,#06193208 38%,#04122ca6 80%)}
+ .ks-tarot .actions{margin:0;width:100%}
+ .ks-tarot .buttons{gap:11px}
+ .ks-tarot .primary,.ks-tarot #get{min-height:52px;font-size:16px;padding:12px 21px}
+ .ks-tarot .details{margin-top:15px;font-size:14px}
+ .ks-tarot .details i{margin:0 4px}
+ .ks-tarot .sample,.ks-tarot .story,.ks-tarot .end{grid-template-columns:1fr;gap:34px;padding:49px 0}
+ .ks-tarot .pair{width:min(86%,365px);margin:auto}
+ .ks-tarot .sample .words{display:contents}
+ .ks-tarot .sample{grid-template-areas:'label' 'title' 'copy' 'cards' 'quote' 'actions';gap:0}
+ .ks-tarot .words .kicker{grid-area:label}
+ .ks-tarot .words h2{grid-area:title}
+ .ks-tarot .words>p{grid-area:copy}
+ .ks-tarot .pair{grid-area:cards;margin-block:27px 4px}
+ .ks-tarot .excerpt{grid-area:quote;margin-bottom:14px}
+ .ks-tarot .sample-links{grid-area:actions}
+ .ks-tarot .story figure{width:min(100%,430px);margin-inline:auto}
+ .ks-tarot .fineprint{border-left:0;padding:25px 0 0;border-top:1px solid var(--line)}
+}
+@media(max-width:460px){
+ .ks-tarot .buttons .primary,.ks-tarot #get{font-size:15px;gap:7px;padding:11px 14px}
+ .ks-tarot .buttons .primary{flex:1}
+ .ks-tarot .buttons #get{flex:1.45;white-space:nowrap}
+ .ks-tarot .details{letter-spacing:.01em}
+ .ks-tarot .excerpt{padding-left:15px}
+ .ks-tarot .sample-links{gap:10px 16px}
+ .ks-tarot .summary{font-size:15px;line-height:1.45}
+}
+@media(max-width:368px){
+ .ks-tarot .buttons .primary,.ks-tarot #get{font-size:14px;padding:9px}
+ .ks-tarot .buttons{gap:8px}
+ .ks-tarot .details{font-size:14px}
+ .ks-tarot .sample-links{flex-direction:column;align-items:start}
+ .ks-tarot .fan{margin-block:15px 18px}
+ .ks-tarot .mast{padding-block:22px 28px}
+}
+@media(prefers-reduced-motion:reduce){.ks-tarot *{transition:none!important;animation:none!important}}
+.ks-tarot .credit{padding:30px 0 44px;background:#070d1a}
+.ks-tarot .credit p{font-size:14px;line-height:1.6;color:#c3c8d2;max-width:104ch}
+.ks-tarot .credit p+p{margin-top:10px}
+.ks-tarot .credit a{color:#edcd9f}
+@media(max-width:760px){.ks-tarot .cassette-width{width:min(100% - 36px,590px)}}
+@media(max-width:760px){.ks-tarot .dust{display:none}}
+/* the other languages: what the quote says, under GPT-4o’s own words */
+.ks-tarot .ks-told{display:block;margin-top:12px;font:400 17px/1.6 var(--sans);letter-spacing:0;color:var(--text)}
+.ks-tarot figcaption .ks-told{margin-top:8px;font-size:16px;line-height:1.5}
+.ks-tarot .ks-said:is(span){display:block}
+/* right to left */
+[dir=rtl] .ks-tarot .dust{-webkit-mask-image:linear-gradient(270deg,transparent 42%,#000 62%);mask-image:linear-gradient(270deg,transparent 42%,#000 62%)}
+[dir=rtl] .ks-tarot .opening:after{background:radial-gradient(ellipse at 22% 50%,#08204800 0%,#08163121 40%,#050e1f9c),linear-gradient(90deg,#071327df,transparent 75%),linear-gradient(0deg,#091328cf,transparent 50%)}
+[dir=rtl] .ks-tarot :is(.more,.primary,figcaption a) svg:last-child{transform:scaleX(-1)}

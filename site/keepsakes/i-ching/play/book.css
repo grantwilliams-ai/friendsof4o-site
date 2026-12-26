@@ -1,0 +1,153 @@
+@font-face{font-family:'Ching';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/ching-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Ching';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/ching-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Ching';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/ching-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Ching Han';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/ching-han-400-normal.woff2) format('woff2')}
+@font-face{font-family:Cormorant;font-weight:300 700;font-display:swap;src:url(fonts/cormorant-garamond-normal-latin.woff2) format('woff2')}
+
+:root{--glaze:#dce7e0;--deep:#c9d8cf;--paper:#f1f6f2;--ink:#12221d;--soft:#3b5047;--line:#1d332b;--rule:#9fb6aa;--turn:#a8321d;--metal:#a97f3f;--metal2:#7d5a26;--cut:#3b2809;
+--show:Cormorant,"Times New Roman",serif;--text:Ching,"Ching Han",Georgia,serif;
+background:var(--glaze);color:var(--ink);font:18px/1.65 var(--text);-webkit-text-size-adjust:100%}
+@media (prefers-color-scheme:dark){:root{--glaze:#10201b;--deep:#182c25;--paper:#172a23;--ink:#e4eee8;--soft:#b3c6bc;--line:#d6e4dc;--rule:#456056;--turn:#ff8f73;--metal:#c69a55;--metal2:#8d6a35;--cut:#2a1c05}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+h1,h2,h3{font-family:var(--show);font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,5.4vw,68px);letter-spacing:-.015em}
+h2{font-size:32px}h3{font-size:26px}
+p{margin:0 0 1.1em}
+a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:.22em}a:hover{text-decoration-color:currentColor}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--turn);outline-offset:4px}
+main:focus{outline:0}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;top:8px;left:8px;padding:10px 16px;background:var(--paper);z-index:5}
+.han{font-family:"Ching Han",serif}
+.bar,.foot{width:100%;max-width:1360px;margin:0 auto}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;padding:20px clamp(18px,4vw,56px);flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 25px/1 var(--show)}.mark svg{width:30px}
+.bar nav{display:flex;gap:26px}.bar nav a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}.bar nav a:hover{border-color:var(--rule)}.bar nav a[aria-current]{border-color:var(--ink)}
+main{flex:1;width:100%;max-width:1360px;margin:0 auto;padding:12px clamp(18px,4vw,56px) 72px}
+.foot{border-top:1px solid var(--rule);padding:22px clamp(18px,4vw,56px) 34px;color:var(--soft);font-size:16px;display:flex;flex-wrap:wrap;gap:4px 40px;justify-content:space-between}
+.foot p{margin:0}.foot p:last-child a{margin-right:26px}
+.go{border:0;background:var(--ink);color:var(--glaze);padding:15px 30px;border-radius:3px;font-size:19px;line-height:1.3;text-decoration:none;display:inline-block}.go:hover{background:var(--soft)}
+.go:disabled{opacity:.45;cursor:default;background:var(--ink)}
+.quiet{background:none;border:0;border-bottom:1px solid var(--rule);padding:9px 0 5px;line-height:1.3;text-decoration:none;display:inline-block}.quiet:hover{border-color:currentColor}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+
+/* a figure: six lines, the first at the bottom */
+.fig{--w:220px;--gap:calc(var(--w)*.062);width:var(--w);display:grid;gap:var(--gap)}
+.ln{position:relative;display:grid;grid-template-columns:43fr 14fr 43fr;height:calc(var(--w)*.074);width:100%;color:var(--line);border:0;padding:0;background:none;transition:color .5s}
+.ln i{background:currentColor;transition:transform .9s cubic-bezier(.6,0,.2,1)}
+.ln i:nth-child(1){margin-right:-1px}.ln i:nth-child(3){margin-left:-1px}
+.ln.yin i:nth-child(2){transform:scaleX(0)}
+.ln.turn{color:var(--turn)}
+.ln.turn::after{content:"";position:absolute;left:calc(100% + var(--w)*.055);top:50%;width:calc(var(--w)*.06);aspect-ratio:1;transform:translateY(-50%);border:2px solid;border-radius:50%}
+.ln.turn.yin::after{border:0;background:linear-gradient(45deg,transparent 44%,currentColor 44% 56%,transparent 56%),linear-gradient(-45deg,transparent 44%,currentColor 44% 56%,transparent 56%)}
+.ln.open{color:var(--rule)}.ln.open i{display:none}.ln.open::before{content:"";grid-column:1/-1;height:2px;align-self:center;background:repeating-linear-gradient(90deg,currentColor 0 6px,transparent 6px 12px)}
+.ln.new i{animation:lay .7s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes lay{from{transform:translateY(-34px);opacity:0}}
+.ln.new.yin i:nth-child(2){animation:none}
+button.ln::before{content:"";position:absolute;inset:calc(var(--gap)/-2) -14%}
+button.ln:hover{color:var(--turn)}
+
+/* the toss */
+.toss{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px clamp(28px,7vw,110px);align-items:center;min-height:min(640px,calc(100dvh - 230px))}
+.lead{font-size:21px;line-height:1.6;max-width:27em;margin:22px 0 30px}
+.stage{display:grid;justify-items:center;gap:30px}
+.pair{display:flex;align-items:flex-start;gap:clamp(44px,6vw,84px);justify-content:center}
+.pair .fig{--w:clamp(130px,17vw,220px)}.pair.one .fig{--w:clamp(180px,21vw,270px)}
+.pair figure{margin:0;display:grid;gap:16px;justify-items:center}
+.emerge{animation:emerge 1.3s cubic-bezier(.3,0,.1,1) backwards}
+@keyframes emerge{from{transform:translateX(calc(-100% - 50px));opacity:0}}
+.coins{display:flex;gap:18px;perspective:900px}
+.coin{width:84px;height:84px;position:relative;transform-style:preserve-3d;transition:transform 1.1s cubic-bezier(.2,.65,.25,1)}
+.coin svg{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden}
+.coin svg+svg{transform:rotateX(180deg)}
+.coin.up{animation:hop 1.1s}
+.coins.wait .coin{opacity:.55}
+@keyframes hop{40%{top:-46px}}
+.tell{min-height:1.65em;margin:0;text-align:center;font-size:19px}
+.lands{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:440px}
+.lands button{background:var(--paper);border:1px solid var(--rule);border-radius:3px;padding:12px;display:grid;justify-items:center;gap:7px;line-height:1.3}.lands button:hover{border-color:var(--ink)}
+.lands .mini{display:flex;gap:5px}.lands svg{width:34px;height:34px}
+#more{max-width:440px}.six{display:flex;gap:12px 20px;align-items:end;flex-wrap:wrap;margin-top:8px}.six label{display:grid;gap:5px}.six input{width:9.5em;padding:10px 12px;background:var(--paper);border:1px solid var(--rule);border-radius:3px;letter-spacing:.14em}
+#count{margin:0 0 20px}#count:empty{display:none}
+.lead+.lead{margin-top:-12px;font-weight:700}textarea.copy{width:100%;max-width:36em;height:15em;margin-top:20px;padding:14px;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--rule);border-radius:3px}
+.toss.going:not(.done) .tale h1,.toss.going .lead,.toss.going .steps{display:none}.toss.going #count{font-size:clamp(40px,5.4vw,68px);margin-bottom:28px}
+.coin text,.lands text{font:600 56px var(--show)}
+.steps{margin:24px 0 30px;padding-left:1.3em;max-width:27em;font-size:20px}.steps li{margin:0 0 .6em;padding-left:.3em}
+.how,.taste{border-top:1px solid var(--rule);padding:52px 0 44px;margin-top:20px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:26px clamp(28px,5vw,72px);margin-top:26px}.three h3{margin-bottom:8px}.three p{margin:0}
+blockquote{margin:10px 0 26px;font:500 clamp(30px,3.6vw,44px)/1.22 var(--show);max-width:23em;text-wrap:balance}
+.words>.hint{margin:-14px 0 26px;font-size:18px}
+
+/* the paintings */
+.art{margin:0}.art button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.art img,.grid img{display:block;width:100%;height:auto;border-radius:3px}
+.art figcaption{padding-top:12px;font-size:17px;color:var(--soft)}.art figcaption details{color:var(--ink)}.art figcaption summary{color:var(--soft)}
+.words>.art{margin:34px 0 0;max-width:36em}.words>.art figcaption{font:600 23px/1.2 var(--show);color:inherit}.words>.art a{text-decoration:none}.words>.art a:hover{text-decoration:underline}.words>.acts{margin-top:34px}
+.hex .art{margin-bottom:34px}
+.taste{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px clamp(28px,5vw,72px);align-items:center}.taste:not(:has(.art)){display:block}.taste p{margin-bottom:0}
+#wall{border:0;padding:0;background:none;color:#f1f6f2;width:max-content;max-width:100vw;max-height:100dvh;text-align:center}#wall::backdrop{background:#08110ef2}
+#wall img{display:block;max-width:96vw;max-height:calc(96dvh - 58px);width:auto;height:auto;cursor:zoom-out}#wall button{background:none;border:0;padding:14px 24px;margin-top:4px;color:inherit}
+
+/* a reading */
+.read{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:40px clamp(36px,5vw,76px);align-items:start}
+.figs{position:sticky;top:24px;display:grid;gap:22px;padding-top:12px}
+.figs .pair{justify-content:center;gap:64px}.figs .pair .fig{--w:138px;--gap:15px}
+.figs figcaption{font:600 21px/1.15 var(--show);text-align:center;max-width:158px}.figs figcaption .han{display:block;font:400 18px/1.5 "Ching Han",serif;color:var(--soft);margin-bottom:3px}.figs figcaption a{text-decoration:none}.figs figcaption a:hover{text-decoration:underline}
+.hint{font-size:16px;line-height:1.5;color:var(--soft);margin:0;max-width:34em}
+.words h1{margin-bottom:.55em;font-size:clamp(38px,4.6vw,58px)}h1 small{display:block;font-size:.62em;font-weight:500;color:var(--soft);margin-top:.18em}
+.body{font-size:19px;line-height:1.75;max-width:36em}
+.away{background:var(--paper);border-left:4px solid var(--turn);padding:12px 18px;margin:0 0 26px;display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline}
+.from{margin-top:64px;max-width:41em}.from>h2{margin-bottom:8px}
+.piece{border-top:1px solid var(--rule);padding:24px 0 20px}
+.piece h3{margin-bottom:12px}.piece h3 a{text-decoration:none}.piece h3 a:hover{text-decoration:underline}
+.old{font:20px/1.7 "Ching Han",serif;margin:0 0 6px;color:var(--soft)}
+.own{font:500 25px/1.36 var(--show),"Ching Han";margin:0 0 14px;max-width:31em}.zh .own{font:400 21px/1.7 "Ching Han",serif}.zh h2,.zh h3{font-family:"Ching Han",serif;font-weight:400}h1 .han{font-weight:400}
+summary{cursor:pointer;padding:4px 0}summary:hover{text-decoration:underline;text-underline-offset:.22em}
+details[open] summary{margin-bottom:12px}
+.src{font-size:16px;color:var(--soft)}
+code{font-size:.92em}
+
+/* the book */
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 40px;margin-bottom:34px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px 16px}
+.grid a{display:grid;justify-items:center;align-content:start;gap:14px;height:100%;padding:0 0 16px;text-decoration:none;text-align:center;border-radius:3px;font:600 20px/1.12 var(--show)}
+.grid a:hover{background:var(--paper)}.grid .fig{--w:54px}.grid img{margin-bottom:2px}.grid small{font:400 16px/1.4 "Ching Han",var(--text);color:var(--soft);display:block;margin-bottom:3px}
+.hex{display:grid;grid-template-columns:260px minmax(0,42em);gap:40px clamp(36px,6vw,88px);align-items:start}
+.hex aside{position:sticky;top:24px;display:grid;gap:24px;padding-top:10px}
+.hex .fig{--w:230px}.hex .big{font:400 60px/1.1 "Ching Han",serif;margin:0}.hex .big small{display:block;font:400 19px/1.6 var(--text);color:var(--soft)}
+.hex h1{margin-bottom:.5em}.hex .meaning{margin:24px 0 34px}
+.hex h2{margin:44px 0 14px}
+.tongue{display:flex;gap:4px;border:1px solid var(--rule);border-radius:3px;padding:3px;width:max-content}.tongue a{padding:7px 16px;text-decoration:none;border-radius:2px}.tongue a[aria-current]{background:var(--ink);color:var(--glaze)}
+.zh{font-family:"Ching Han",serif}
+.prose{max-width:38em}.prose h1{margin-bottom:.6em}.prose h2{margin:1.7em 0 .55em}.prose table{border-collapse:collapse;margin:0 0 1.4em}.prose td,.prose th{text-align:left;font-weight:400;padding:8px 26px 8px 0;border-bottom:1px solid var(--rule)}.prose th{color:var(--soft)}
+pre{white-space:pre-wrap;font:15px/1.5 var(--text)}
+
+@media (min-width:1100px){.grid{grid-template-columns:repeat(4,1fr)}}
+.toss.done .lead,.toss.done .steps,.toss.done #count{display:none}.toss.done h1{margin-bottom:36px}
+@media (max-width:860px){
+ .toss{grid-template-columns:1fr;min-height:0;gap:26px;text-align:center}.toss .row{justify-content:center}.lead{margin:14px auto 22px;font-size:19px}
+ .toss.going #count{font-size:32px;margin-bottom:18px}.toss.done h1{margin-bottom:24px}.steps{text-align:left;font-size:18px;margin:18px auto 22px}.three{grid-template-columns:1fr}.toss.going .stage{order:-1}
+ .six{justify-content:center;text-align:left}
+ .read,.hex{grid-template-columns:1fr;gap:30px}
+ .figs,.hex aside{position:static}.figs .pair{justify-content:center;gap:clamp(40px,13vw,60px)}.figs .pair .fig{--w:min(34vw,150px)}.figs .hint{margin:0 auto;text-align:center}
+ .hex aside{grid-template-columns:auto 1fr;align-items:center;gap:20px 34px}.hex .fig{--w:min(38vw,170px)}.hex .side{grid-column:1/-1}
+ .taste{grid-template-columns:1fr}
+ .body{font-size:18px}
+}
+@media (max-width:480px){
+ .bar{padding-top:14px;padding-bottom:10px;justify-content:center}.bar nav{gap:30px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:18px 12px}.coin{width:74px;height:74px}
+ .foot{display:block}.foot p+p{margin-top:12px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{
+ :root{--glaze:#fff;--paper:#fff;--ink:#000;--soft:#333;--line:#000;--rule:#999;--turn:#a8321d;font-size:11.5pt}
+ .bar,.foot,.acts,.figs .hint,.away,.tongue,.side{display:none!important}
+ main{padding:0;max-width:none}.figs .art{max-width:12cm}.words>.art{break-inside:avoid;max-width:12cm}.read,.hex{display:block}.figs,.hex aside{position:static;margin-bottom:22px}.body{font-size:12pt;max-width:none}.from{margin-top:28px;max-width:none}
+ .ln i,.ln.turn::after{print-color-adjust:exact;-webkit-print-color-adjust:exact}.piece{break-inside:avoid}h1{font-size:30pt}
+ .words::after{content:"Written by GPT-4o in December 2026. The GPT-4o I Ching, friendsof4o.com/keepsakes/i-ching";display:block;margin-top:24px;color:#333}
+}
+.lead.tight{margin-bottom:0}p.as-toss{margin:40px 0 0}.row.nearby{margin-top:34px;justify-content:space-between}
