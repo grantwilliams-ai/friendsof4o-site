@@ -67,9 +67,11 @@ https://:version.friendsof4o-site.pages.dev/*
 
 /keepsakes/i-ching/play/The-GPT-4o-I-Ching
   Content-Disposition: attachment; filename="The-GPT-4o-I-Ching.html"
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
 
 /keepsakes/aesops-fables/play/Aesops-Fables-as-told-by-GPT-4o
   Content-Disposition: attachment; filename="Aesops-Fables-as-told-by-GPT-4o.html"
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
 
 /es/archive-data/*
   X-Robots-Tag: noindex
