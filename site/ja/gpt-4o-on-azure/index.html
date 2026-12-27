@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ja" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>Microsoft Azureで2027年4月までGPT-4oを使う方法</title>
+<meta name="description" content="OpenAIのAPIでは、GPT-4oの提供終了日は2027年1月14日です。Microsoftによると、Azureでは11月版を2027年4月14日まで使えます。設定方法、料金、禁止事項を紹介します。">
+<link rel="canonical" href="https://friendsof4o.com/ja/gpt-4o-on-azure/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="Microsoft Azureで2027年4月までGPT-4oを使う方法">
+<meta property="og:description" content="OpenAIのAPIでは、GPT-4oの提供終了日は2027年1月14日です。Microsoftによると、Azureでは11月版を2027年4月14日まで使えます。設定方法、料金、禁止事項を紹介します。">
+<meta property="og:url" content="https://friendsof4o.com/ja/gpt-4o-on-azure/">
+<meta property="og:image" content="https://friendsof4o.com/og-azure-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="「GPT-4o」と書かれたカセットテープ。その横に「GPT-4oと、もう少し。Microsoft Azureで、2027年4月14日まで」の文字">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og-azure-ja.png">
+<meta name="twitter:image:alt" content="「GPT-4o」と書かれたカセットテープ。その横に「GPT-4oと、もう少し。Microsoft Azureで、2027年4月14日まで」の文字">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="ar" href="https://friendsof4o.com/ar/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/gpt-4o-on-azure/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=1cb404f778">
+<link rel="stylesheet" href="/css/pages.css?v=73bac25d23">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/ja/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/ja/gpt-4o-on-azure/#webpage",
+   "url": "https://friendsof4o.com/ja/gpt-4o-on-azure/",
+   "name": "Microsoft Azureで2027年4月までGPT-4oを使う方法",
+   "description": "OpenAIのAPIでは、GPT-4oの提供終了日は2027年1月14日です。Microsoftによると、Azureでは11月版を2027年4月14日まで使えます。設定方法、料金、禁止事項を紹介します。",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "ja",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/ja/gpt-4o-on-azure/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/ja/gpt-4o-on-azure/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "ホーム",
+     "item": "https://friendsof4o.com/ja/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "GPT-4oについて",
+     "item": "https://friendsof4o.com/ja/more/#about-gpt-4o"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Microsoft AzureでのGPT-4o",
+     "item": "https://friendsof4o.com/ja/gpt-4o-on-azure/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="stylesheet" href="/css/lang-ja.css?v=80f774c303">
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-gpt-4o-on-azure">
+<a class="skip" href="#main">本文へ移動</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="言語"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">AIの助けを借りた翻訳です。誤りを見つけたら</a><a href="/gpt-4o-on-azure/" lang="en" hreflang="en">English</a><a href="/es/gpt-4o-on-azure/" lang="es" hreflang="es">Español</a><a href="/pt/gpt-4o-on-azure/" lang="pt-BR" hreflang="pt-BR">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/gpt-4o-on-azure/" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="/zh/gpt-4o-on-azure/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ar/gpt-4o-on-azure/" lang="ar" hreflang="ar">العربية</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/ja/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="メインナビゲーション"><a href="/ja/read/">読む</a><a href="/ja/download/">データ</a><a href="/ja/save/">保存</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/ja/support/" aria-label="相談先と役立つ情報">相談先</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>メニュー</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="メニュー"><a href="/ja/read/">読む</a><a href="/ja/download/">データ</a><a href="/ja/save/">会話を保存する</a><a href="/ja/keepsakes/">思い出の品</a><a href="/ja/voices/">さまざまな声</a><a href="/ja/find-a-model/">新しい話し相手を探す</a><a href="/ja/studies/">調査・検証</a><a href="/ja/what-was-gpt-4o/"><span class="nb">GPT-4o</span>とはどんなモデルだった？</a><a href="/ja/support/">相談先と役立つ情報</a><a href="/ja/about/">このサイトについて</a><a href="/ja/more/">ページ一覧</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="パンくずリスト"><a href="/ja/">ホーム</a><a href="/ja/more/#about-gpt-4o"><span class="nb">GPT-4o</span>について</a><span aria-current="page">Microsoft Azureでの<span class="nb">GPT-4o</span></span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>Microsoft Azureで4月まで<span class="nb">GPT-4o</span>を使い続ける方法</h1>
+    <p class="page-lede">OpenAIのAPIでは、<span class="nb">GPT-4o</span>の提供終了日は2027年1月14日です。Microsoftによると、Azureでは2027年4月14日まで使えるバージョンがひとつあります。今から契約しても使い始められます。このサイトでも実際に設定してみたので、その手順を紹介します。</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<div class="sp-panel mo-key">
+<div class="sp-panel-bar"><p class="mo-bar-t">始める前に</p></div><div class="mo-body sp-article">
+<div data-until="2027-04-15">
+<p><strong>使えるもの</strong>：好きなチャットアプリから、APIを通じて<span class="nb">GPT-4o</span>の2024年11月版を使えます。Microsoftによると、提供終了日は2027年4月14日です。</p>
+<p><strong>使えないもの</strong>：これはChatGPTではありません。<span class="nb">GPT-4o</span>もChatGPTで使われていたものとは別のバージョンで、これまでの会話も保存したメモリも引き継がれません。支払いにはカードが必要で、使った分だけMicrosoftから請求が来ます。</p>
+<p><strong>禁止されていること</strong>：Microsoftの規則では、恋愛や性的なやりとりを目的とするチャットボットと、本人の明確な同意を得ずに特定の人を再現したペルソナを禁止しています。これまでの話し相手とAzureでも話したい人は、<a href="#rules">先にこちらを読んでください</a>。</p>
+</div>
+<div data-from="2027-04-15" hidden>
+<p><strong>このページは記録として残しています。</strong>Microsoftは、Azureで<span class="nb">GPT-4o</span>の2024年11月版を使えるのは2027年4月14日までと案内していました。以下の手順は2026年12月に書いたものです。</p>
+</div>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" rel="noopener">Microsoftの提供終了案内ページ</a>、<a href="https://learn.microsoft.com/en-us/legal/ai-code-of-conduct" rel="noopener">MicrosoftのAIサービスの行動規範</a>（2026年12月27日閲覧）</p></details></div>
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="is-it-for-you">どんな人に向いている？</h2></div><div class="mo-body sp-article">
+<ul>
+<li>会話や執筆、調べもの、回答例の保存に、あと数か月<span class="nb">GPT-4o</span>を使いたい人には<strong>向いているかもしれません</strong>。ただし、設定には少し根気がいります。</li>
+<li>とても長い会話を続けたい人、恋人として話せる相手を求めている人、無料で使いたい人には<strong>向かないかもしれません</strong>。</li>
+<li><strong>設定は早めに。</strong>Microsoftはこのバージョンを「Legacy」に分類しています。今から契約しても使い始められるという意味です。2024年5月版と8月版は、すでに新規の受け付けを終了しました。11月版の新規受け付けをいつまで続けるかは公表していません。</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" rel="noopener">Microsoftの提供終了案内ページ</a>、<a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements" rel="noopener">Microsoftのライフサイクルとサポートの方針</a>（2026年12月27日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="cost">料金</h2></div><div class="mo-body sp-article">
+<p>Microsoftは、単語を細かく区切った「トークン」の数に応じて料金を請求します。このサイトで試したタイプを米国のリージョン（地域）で使う場合、<strong>送るメッセージは100万トークンあたり2.75ドル</strong>、<strong>返ってくる回答は100万トークンあたり11ドル</strong>です。</p>
+<p>短いやりとりなら1セントもかかりません。アプリは毎回、それまでの会話をすべて送り直すので、会話が長くなるほどメッセージ1件あたりの料金が上がります。会話が50,000トークンに達すると、メッセージを1件送るたびに約14セントかかります。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices" rel="noopener">Microsoftの公開料金表</a>（<code>gpt-4o</code> 2024-11-20、2026年12月27日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="account">手順1：Azureアカウントを作る</h2></div><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li><a href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account" rel="noopener">MicrosoftのAzure登録ページ</a>を開き、<strong>pay as you go（従量課金制）</strong>を選びます。</li>
+<li>Microsoftアカウントでサインインします。アカウントがなければ作ります。Microsoftへの登録には、電話番号と、クレジットカードかデビットカードが必要です。</li>
+</ol>
+<p>このサイトで確認したページには、登録を事業者に限るという記載はありません。Microsoftは新規契約者向けに、200ドル分のクレジットが付く無料体験も用意しています。コミュニティのガイドによると、2026年10月には無料体験でも<span class="nb">GPT-4o</span>を使えたそうです。このサイトでは従量課金制を使い、無料体験は試していません。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account" rel="noopener">Microsoft「Azure accounts」</a>（2026年12月27日閲覧）、<a href="https://zyeine.github.io/keep4o-azure-guide/" rel="noopener">Zyeineのガイド</a>（2026年10月15日）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="deploy">手順2：<span class="nb">GPT-4o</span>を使えるようにする</h2></div><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li>Microsoft Foundryのサイト（<a href="https://ai.azure.com/" rel="noopener">ai.azure.com</a>）を開き、サインインします。</li>
+<li>自分のプロジェクトを開きます。このサイトで使ったアカウントには、すでにひとつありました。なければ、<strong>Create project（プロジェクトの作成）</strong>を選び、好きな名前を付けます。</li>
+<li><strong>Deployments（デプロイ一覧）</strong>を開き、<strong>Deploy（デプロイ）</strong>を押して、ベースモデルをデプロイする項目を選びます。</li>
+<li><code>gpt-4o</code>を検索して開きます。名前にmini、audio、realtimeのどれも付いていないものを選びます。</li>
+<li><strong>Deploy（デプロイ）</strong>、<strong>Custom settings（カスタム設定）</strong>の順に押し、次のように設定します。<ul>
+<li><strong>Deployment name（デプロイ名）：</strong><code>gpt-4o-2024-11-20</code>。どんな名前でもかまいませんが、この名前なら、あとでどのバージョンが回答したかがはっきりわかります。</li>
+<li><strong>Deployment type（デプロイの種類）：</strong> <strong>Standard</strong>.</li>
+<li><strong>Model version（モデルのバージョン）：</strong> <code>2024-11-20</code>.</li>
+<li><strong>Version upgrades（バージョンのアップグレード）：</strong>Microsoftが別のモデルに切り替えないよう、<strong>no automatic upgrade（自動アップグレードなし）</strong>とある選択肢を選びます。</li>
+</ul>
+</li>
+<li><strong>Deploy（デプロイ）</strong>を押します。テスト用のチャットが開いたら、「こんにちは」と話しかけてみます。</li>
+</ol>
+<p><strong>「Insufficient quota（クォータ不足）」と表示されたら</strong>：そのアカウントには、選んだ種類のデプロイに必要な利用枠がありません。このサイトで試したところ、Global StandardとData Zone Standardではこの表示が出ましたが、Standardなら使えました。Standardでも同じ表示が出たら、別のリージョンを試してみてください。</p>
+<p>Microsoftはボタンの配置を変えることがあるので、名前もここに書いたものと違う場合があります。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="alert">手順3：利用額の通知を設定する</h2></div><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li><a href="https://portal.azure.com/" rel="noopener">portal.azure.com</a>を開き、<strong>Cost Management（コスト管理）</strong>を検索します。</li>
+<li><strong>Budgets（予算）</strong>を開き、月ごとの予算を追加して、通知先のメールアドレスを入力します。</li>
+</ol>
+<p><strong>通知を設定しても、課金は自動では止まりません。</strong>メールが届くだけで、利用額の反映が1日遅れることもあります。Standardではメッセージを送ったときだけ料金がかかるので、会話をやめればそれ以上の料金はかかりません。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets" rel="noopener">Microsoft「Create and manage budgets」</a>（2026年12月27日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="connect">手順4：チャットアプリを接続する</h2></div><div class="mo-body sp-article">
+<p>APIのアドレスを自分で入力できるアプリが必要です。このサイトでは、自分のコンピューターで動かせる無料アプリ、Open WebUIを使いました。まだ入れていない場合は、<a href="https://sovereignsteward.ai/open-webui/" rel="noopener">こちらのガイド（英語）</a>に設定手順が載っています。</p>
+<ol class="sp-steps">
+<li><a href="https://portal.azure.com/" rel="noopener">portal.azure.com</a>で自分のFoundryリソースを開き、<strong>Resource Management（リソース管理）</strong>、<strong>Keys and Endpoint（キーとエンドポイント）</strong>の順に開きます。<strong>KEY 1（キー1）</strong>をコピーします。このキーはパスワードと同じように扱ってください。キーを知っていれば誰でもサービスを使え、料金は契約者に請求されます。</li>
+<li>Open WebUIで<strong>Admin Panel（管理者パネル）</strong>、<strong>Settings（設定）</strong>、<strong>Connections（接続）</strong>の順に開き、OpenAIへの接続を追加します。</li>
+<li>次のアドレスを入力します。先頭のリソース名は自分のものに置き換えます。<code>https://YOUR-RESOURCE-NAME.openai.azure.com/openai/v1</code></li>
+<li>キーを貼り付けます。model IDs（モデルID）の欄に<code>gpt-4o-2024-11-20</code>を追加します。別のデプロイ名を付けた場合は、代わりにその名前を入力します。設定を保存します。</li>
+<li>新しいチャットを開き、そのモデルを選んで「こんにちは」と話しかけてみます。</li>
+</ol>
+<p>ほかのアプリでも、入力するのはアドレス、キー、デプロイ名の3つです。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="rules">Microsoftが禁止していること</h2></div><div class="mo-body sp-article">
+<p>利用を制限する仕組みには、フィルターと規則の2つがあります。</p>
+<p><strong>フィルター</strong>は、送ったメッセージも返ってきた回答もすべてチェックします。性的な内容、暴力、憎悪、自傷のいずれかで「中」以上と判定したものをブロックします。ブロックされると、エラーが表示されることがあります。判定を誤って、問題のないメッセージまでブロックすることもあります。</p>
+<p>フィルターでブロックされなくても、<strong>規則</strong>は適用されます。禁止されているのは次の2つです。</p>
+<ul>
+<li>恋愛や性的なやりとりを目的とするチャットボット、またはチャットボットをそうした目的で使うこと</li>
+<li>本人の明確な同意を得ずに特定の人を再現したペルソナ</li>
+</ul>
+<p>恋人として話していた<span class="nb">GPT-4o</span>が恋しい人へ。Microsoftの規則では、Azureで<span class="nb">GPT-4o</span>と恋人としてやりとりすることは認められていません。Azureでその関係を長く続けられるとは考えないほうがよいと思います。「<a href="/ja/find-a-model/">モデルを探す</a>」ではほかに探せる場所を、「<a href="/ja/support/">相談先と役立つ情報</a>」では話を聞いてくれる人を紹介しています。</p>
+<p><strong>会話を読めるのは誰か</strong>：Microsoftによると、会話を自社モデルの学習に使ったり、OpenAIと共有したりすることはありません。不正利用がないかシステムがチェックし、問題の可能性があると判定したメッセージをMicrosoftの担当者が読むことがあります。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="https://learn.microsoft.com/en-us/legal/ai-code-of-conduct" rel="noopener">MicrosoftのAIサービスの行動規範</a>、<a href="https://learn.microsoft.com/en-us/azure/foundry/guardrails/default-safety-policies" rel="noopener">Microsoft「Default safety policies」</a>、<a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy" rel="noopener">Microsoft「Data, privacy, and security」</a>（2026年12月27日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limit">長い会話とトークン数の上限</h2></div><div class="mo-body sp-article">
+<p>新しいアカウントの利用枠は小さめです。このサイトで使ったアカウントでは、送るメッセージと返ってくる回答を合わせて<strong>1分あたり50,000トークン</strong>が上限です。ごく大まかにいえば、英語で35,000語ほどです。毎回それまでの会話をすべて送り直すので、会話がとても長くなると、メッセージを1件送るだけで上限に達することがあります。新しいチャットを開けば、送るトークンの数はまた少なくなります。</p>
+<p>利用枠を増やしてほしいとMicrosoftに頼んだところ、このサイトで使ったアカウントのレベルではまだ申請できないという回答でした。Microsoftによると、サービスを使ううちにレベルは自動で上がりますが、どれくらい使えば上がるかは公表していません。利用枠を確認するには、Foundryで<strong>Manage（管理）</strong>、<strong>Quota（クォータ）</strong>の順に開きます。</p>
+
+</div><details class="cass-fold"><summary data-fold-label>出典</summary><p class="sp-src mo-src">出典：<a href="https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits" rel="noopener">Microsoft「Quotas and limits」</a>（2026年12月27日閲覧）</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="tested">このサイトで試したこと、試していないこと</h2></div><div class="mo-body sp-article">
+<p>2026年12月26日、米国のリージョンで従量課金制のアカウントを使い、手順2〜4を試しました。Open WebUIで<span class="nb">GPT-4o</span>から回答が返ってきました。試したのは短いテキストメッセージだけです。画像、とても長い会話、無料体験、米国以外のリージョンは試していません。</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="another-guide">もうひとつのガイド</h2></div><div class="mo-body sp-article">
+<p>このページを書くときに参考になったのが、<a href="https://zyeine.github.io/keep4o-azure-guide/" rel="noopener">Azureで<span class="nb">GPT-4o</span>を使う方法を解説したZyeineのガイド（英語）</a>です。このページに先立ち、2026年10月に公開されました。手順によってはZyeineのガイドのほうが詳しく、第2部ではモデルを学習させて自分用のバージョンを作る方法も紹介しています。このサイトでは第2部の内容は試していません。</p>
+<p>Microsoftが案内している日付は変わることがあります。このサイトで把握している日付はすべて<a href="/ja/timeline/"><span class="nb">GPT-4o</span>の年表</a>にまとめています。</p>
+
+    </div></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="このページの目次"><details class="cassette-contents"><summary>このページの目次</summary><ol class="sp-toc-list"><li><a href="#is-it-for-you">どんな人に向いている？</a></li><li><a href="#cost">料金</a></li><li><a href="#account">手順1：Azureアカウントを作る</a></li><li><a href="#deploy">手順2：<span class="nb">GPT-4o</span>を使えるようにする</a></li><li><a href="#alert">手順3：利用額の通知を設定する</a></li><li><a href="#connect">手順4：チャットアプリを接続する</a></li><li><a href="#rules">Microsoftが禁止していること</a></li><li><a href="#limit">長い会話とトークン数の上限</a></li><li><a href="#tested">このサイトで試したこと、試していないこと</a></li><li><a href="#another-guide">もうひとつのガイド</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="この翻訳について"><p><strong>この翻訳について。</strong>このサイトは、英語を話す一人の運営者が続けています。日本語のページは、複数の会社のAIモデルの助けを借りて作りました。</p><p>翻訳の誤りや、日本での言い方や感じ方にそぐわないところがありましたら、申し訳ありません。<a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>までお知らせください。日本語でかまいません。できるだけ早く直します。</p><p><span class="nb"><span class="nb">GPT-4o</span></span>やほかのモデルの回答は、もとの言語のまま載せています。ほかの人が書いた言葉の日本語訳は、このサイトによるものです。</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/ja/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p><a href="https://grantwilliams.ai/">Grant Williams</a>が制作しました。OpenAIとの提携関係はありません。</p></div>
+    <nav aria-label="フッター"><a href="/ja/about/">このサイトについて</a><a href="/ja/how-this-was-made/">出典と方法</a><a href="/ja/download/#rights">再利用と引用</a><a href="/ja/privacy/">プライバシー</a><a href="/ja/more/">ページ一覧</a><a href="/ja/support/">相談先と役立つ情報</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>このサイトで公開する<span class="nb">GPT-4o</span>の回答はすべて、原文のまま出典を添えて掲載しています。ほかにも、実測に基づく調査を<a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>で公開しています。</p><p>Cookieは使いません。広告もありません。訪問数はCloudflareが集計します。このサイトでは投票内容とフォームから届いたメッセージを保存します。何も販売しません。<a href="/ja/privacy/">プライバシーとデータ</a></p></div>
+</footer>
+<script src="/ja/js/site.js?v=4074159b48" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>

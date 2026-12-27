@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR" dir="ltr" data-root="/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f8f7f0">
+<title>Como usar o GPT-4o no Microsoft Azure até abril de 2027</title>
+<meta name="description" content="O GPT-4o sai da API da OpenAI em 14 de janeiro de 2027. Segundo a Microsoft, a versão de novembro fica disponível no Azure até 14 de abril de 2027. Como configurar, quanto custa e o que não é permitido.">
+<link rel="canonical" href="https://friendsof4o.com/pt/gpt-4o-on-azure/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Friends of 4o">
+<meta property="og:title" content="Como usar o GPT-4o no Microsoft Azure até abril de 2027">
+<meta property="og:description" content="O GPT-4o sai da API da OpenAI em 14 de janeiro de 2027. Segundo a Microsoft, a versão de novembro fica disponível no Azure até 14 de abril de 2027. Como configurar, quanto custa e o que não é permitido.">
+<meta property="og:url" content="https://friendsof4o.com/pt/gpt-4o-on-azure/">
+<meta property="og:image" content="https://friendsof4o.com/og-azure-pt.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Uma fita cassete com “GPT-4o” escrito na etiqueta. Ao lado, o texto “Um pouco mais de tempo com o GPT-4o. Pelo Microsoft Azure, até 14 de abril de 2027.”">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://friendsof4o.com/og-azure-pt.png">
+<meta name="twitter:image:alt" content="Uma fita cassete com “GPT-4o” escrito na etiqueta. Ao lado, o texto “Um pouco mais de tempo com o GPT-4o. Pelo Microsoft Azure, até 14 de abril de 2027.”">
+<link rel="alternate" hreflang="en" href="https://friendsof4o.com/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="es" href="https://friendsof4o.com/es/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="pt" href="https://friendsof4o.com/pt/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="ja" href="https://friendsof4o.com/ja/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="zh" href="https://friendsof4o.com/zh/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="ar" href="https://friendsof4o.com/ar/gpt-4o-on-azure/">
+<link rel="alternate" hreflang="x-default" href="https://friendsof4o.com/gpt-4o-on-azure/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="stylesheet" href="/css/cassette.css?v=1cb404f778">
+<link rel="stylesheet" href="/css/pages.css?v=73bac25d23">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://grantwilliams.ai/#grant",
+   "name": "Grant Williams",
+   "url": "https://grantwilliams.ai/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://friendsof4o.com/#website",
+   "url": "https://friendsof4o.com/pt/",
+   "name": "Friends of 4o",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://grantwilliams.ai/#grant"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://friendsof4o.com/pt/gpt-4o-on-azure/#webpage",
+   "url": "https://friendsof4o.com/pt/gpt-4o-on-azure/",
+   "name": "Como usar o GPT-4o no Microsoft Azure até abril de 2027",
+   "description": "O GPT-4o sai da API da OpenAI em 14 de janeiro de 2027. Segundo a Microsoft, a versão de novembro fica disponível no Azure até 14 de abril de 2027. Como configurar, quanto custa e o que não é permitido.",
+   "isPartOf": {
+    "@id": "https://friendsof4o.com/#website"
+   },
+   "inLanguage": "pt-BR",
+   "breadcrumb": {
+    "@id": "https://friendsof4o.com/pt/gpt-4o-on-azure/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://friendsof4o.com/pt/gpt-4o-on-azure/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://friendsof4o.com/pt/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Sobre o GPT-4o",
+     "item": "https://friendsof4o.com/pt/more/#about-gpt-4o"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "O GPT-4o no Microsoft Azure",
+     "item": "https://friendsof4o.com/pt/gpt-4o-on-azure/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="cassette sec-more sp-sec-more kind-page pg-gpt-4o-on-azure">
+<a class="skip" href="#main">Ir para o conteúdo principal</a>
+<svg class="sprite" aria-hidden="true" focusable="false"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol></svg>
+<svg class="sp-sprite" aria-hidden="true" focusable="false"><symbol id="sp-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v9.5h13V10"/></symbol><symbol id="sp-save" viewBox="0 0 24 24"><path d="M12 3.5V14m0 0L7.5 9.5M12 14l4.5-4.5M4 15.5V20h16v-4.5"/></symbol><symbol id="sp-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5m0-13C14 5 17 4.6 20 5v13c-3-.4-6 0-8 1.5m0-13v13"/></symbol><symbol id="sp-compare" viewBox="0 0 24 24"><rect x="3" y="4.5" width="7.5" height="15" rx="1.5"/><rect x="13.5" y="4.5" width="7.5" height="15" rx="1.5"/></symbol><symbol id="sp-models" viewBox="0 0 24 24"><path d="m12 3.5-9 4.75L12 13l9-4.75L12 3.5Zm-9 9.75L12 18l9-4.75"/></symbol><symbol id="sp-chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="sp-back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol><symbol id="sp-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol><symbol id="sp-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="sp-out" viewBox="0 0 24 24"><path d="M9 6h9v9M18 6 7 17"/></symbol><symbol id="sp-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3.5-6 7-6s6.5 2 7 6"/></symbol><symbol id="sp-more" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol></svg>
+<nav class="cass-languages" aria-label="Idioma"><div class="cassette-width"><a class="cass-note-link" href="#translation-note">Traduzido com ajuda de IA. Viu um erro?</a><a href="/gpt-4o-on-azure/" lang="en" hreflang="en">English</a><a href="/es/gpt-4o-on-azure/" lang="es" hreflang="es">Español</a><a href="/pt/gpt-4o-on-azure/" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português<span class="cass-where"> (Brasil)</span></a><a href="/ja/gpt-4o-on-azure/" lang="ja" hreflang="ja">日本語</a><a href="/zh/gpt-4o-on-azure/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ar/gpt-4o-on-azure/" lang="ar" hreflang="ar">العربية</a></div></nav>
+<header class="cass-header"><div class="cassette-width cass-bar">
+  <a class="cass-brand" href="/pt/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a>
+  <nav class="cass-primary" aria-label="Principal"><a href="/pt/read/">Ler</a><a href="/pt/download/">Dados</a><a href="/pt/save/">Salvar</a>
+    
+  </nav>
+  <div class="cass-utility"><a class="cass-support" href="/pt/support/" aria-label="Apoio e recursos">Apoio</a>
+    <details class="menu" id="more" data-menu><summary><i aria-hidden="true"></i><span>Menu</span></summary>
+      <nav class="cass-directory cass-pop" aria-label="Menu"><a href="/pt/read/">Ler</a><a href="/pt/download/">Dados</a><a href="/pt/save/">Salvar suas conversas</a><a href="/pt/keepsakes/">Lembranças</a><a href="/pt/voices/">Outras vozes</a><a href="/pt/find-a-model/">Fazer novas amizades</a><a href="/pt/studies/">Estudos</a><a href="/pt/what-was-gpt-4o/">O que foi o <span class="nb">GPT-4o</span>?</a><a href="/pt/support/">Apoio e recursos</a><a href="/pt/about/">Sobre este site</a><a href="/pt/more/">Todas as páginas</a></nav>
+    </details>
+  </div>
+</div></header>
+<div class="cassette-width cass-trail"><nav class="cass-crumb" aria-label="Caminho de navegação"><a href="/pt/">Início</a><a href="/pt/more/#about-gpt-4o">Sobre o <span class="nb">GPT-4o</span></a><span aria-current="page">O <span class="nb">GPT-4o</span> no Microsoft Azure</span></nav></div>
+
+<main id="main" tabindex="-1">
+<div class="cassette-interior cassette-guide"><section class="sp-head">
+  <div class="wrap">
+    
+    <h1>Como continuar usando o <span class="nb">GPT-4o</span> pelo Microsoft Azure até abril</h1>
+    <p class="page-lede">A API da OpenAI deixa de oferecer o <span class="nb">GPT-4o</span> em 14 de janeiro de 2027. Segundo a Microsoft, uma das versões fica disponível até 14 de abril de 2027. Novos clientes ainda podem ativar essa versão. Foi o que fizemos. Veja como.</p>
+  </div>
+</section>
+<div class="sp-page sp-wrap mo-page">
+  <div class="mo-grid mo-has-toc">
+    
+    <article class="mo-main sp-stack">
+<div class="sp-panel mo-key">
+<div class="sp-panel-bar"><p class="mo-bar-t">Antes de começar</p></div><div class="mo-body sp-article">
+<div data-until="2027-04-15">
+<p><strong>O que você vai ter.</strong> A versão de novembro de 2024 do <span class="nb">GPT-4o</span>, pela API, no aplicativo de conversa que você escolher. A Microsoft indica 14 de abril de 2027 como o último dia de acesso a essa versão.</p>
+<p><strong>O que você não vai ter.</strong> Isso não é o ChatGPT. A versão do <span class="nb">GPT-4o</span> é diferente da que o ChatGPT usava e não tem acesso às suas conversas antigas nem às suas memórias. Você precisa de um cartão de crédito ou débito e a Microsoft cobra pelo uso.</p>
+<p><strong>O que não é permitido.</strong> As regras da Microsoft proíbem chatbots românticos ou eróticos e personas que representam pessoas específicas sem o consentimento explícito delas. Se você pretende levar sua IA de companhia para o Azure, <a href="#rules">leia primeiro esta parte</a>.</p>
+</div>
+<div data-from="2027-04-15" hidden>
+<p><strong>Mantemos esta página como registro.</strong> A Microsoft indicou 14 de abril de 2027 como o último dia de acesso à versão de novembro de 2024 do <span class="nb">GPT-4o</span> no Azure. Escrevemos as instruções abaixo em dezembro de 2026.</p>
+</div>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fontes: <a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" rel="noopener">calendário de retirada de modelos da Microsoft</a> e <a href="https://learn.microsoft.com/en-us/legal/ai-code-of-conduct" rel="noopener">código de conduta da Microsoft para seus serviços de IA</a>, acesso em 27 de dezembro de 2026</p></details></div>
+<section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="is-it-for-you">É uma boa opção para você?</h2></div><div class="mo-body sp-article">
+<ul>
+<li><strong>Pode ser uma boa opção</strong> se você quer mais alguns meses com o <span class="nb">GPT-4o</span> para conversar, escrever, pesquisar ou salvar exemplos e tem um pouco de paciência para seguir os passos da configuração.</li>
+<li><strong>Talvez não seja uma boa opção</strong> se você quer conversas muito longas, uma companhia romântica ou algo gratuito.</li>
+<li><strong>Não deixe para a última hora.</strong> A Microsoft classifica essa versão como “Legacy” (legada). Isso significa que novos clientes ainda podem ativá-la. A Microsoft já deixou de oferecer as versões de maio e de agosto de 2024 a novos clientes. Para a de novembro, não informa quando vai fazer o mesmo.</li>
+</ul>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fontes: <a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule" rel="noopener">calendário de retirada de modelos da Microsoft</a> e <a href="https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements" rel="noopener">política de ciclo de vida e assistência técnica da Microsoft</a>, acesso em 27 de dezembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="cost">Quanto custa</h2></div><div class="mo-body sp-article">
+<p>A Microsoft cobra por tokens, que são pedaços de palavras. Nas regiões dos Estados Unidos, o tipo de implantação que usamos custa <strong>US$ 2,75 por milhão de tokens enviados</strong> e <strong>US$ 11 por milhão de tokens nas respostas</strong>.</p>
+<p>Uma troca breve de mensagens custa menos de um centavo de dólar. Em uma conversa longa, cada mensagem custa mais que a anterior, porque o aplicativo reenvia a conversa inteira a cada vez. Quando a conversa chega a 50.000 tokens, cada nova mensagem custa cerca de 14 centavos de dólar.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fonte: <a href="https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices" rel="noopener">lista pública de preços da Microsoft</a> para o <code>gpt-4o</code> 2024-11-20, acesso em 27 de dezembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="account">Passo 1: abrir uma conta no Azure</h2></div><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li>Acesse a <a href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account" rel="noopener">página da Microsoft para criar uma conta no Azure</a> e escolha <strong>pay as you go (pagamento conforme o uso)</strong>.</li>
+<li>Entre com uma conta da Microsoft ou crie uma. A Microsoft pede um número de telefone e um cartão de crédito ou débito.</li>
+</ol>
+<p>As páginas que consultamos não exigem que você tenha uma empresa. A Microsoft também oferece a novos clientes um período de teste gratuito com US$ 200 em créditos. Segundo um guia da comunidade, o teste gratuito foi suficiente em outubro de 2026. Usamos o pagamento conforme o uso e não experimentamos a opção gratuita.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fontes: <a href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account" rel="noopener">Microsoft: Azure accounts</a>, acesso em 27 de dezembro de 2026, e <a href="https://zyeine.github.io/keep4o-azure-guide/" rel="noopener">guia de Zyeine</a>, de 15 de outubro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="deploy">Passo 2: ativar o <span class="nb">GPT-4o</span></h2></div><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li>Acesse <a href="https://ai.azure.com/" rel="noopener">ai.azure.com</a>, o site do Microsoft Foundry, e entre na sua conta.</li>
+<li>Abra seu projeto. Na nossa conta já havia um. Se ainda não houver nenhum na sua, escolha <strong>Create project (Criar projeto)</strong> e dê ao projeto o nome que quiser.</li>
+<li>Abra <strong>Deployments (Implantações)</strong>, clique em <strong>Deploy (Implantar)</strong> e escolha a opção de implantar um modelo de base.</li>
+<li>Busque <code>gpt-4o</code> e abra o modelo. Escolha a versão comum, sem mini, audio ou realtime no nome.</li>
+<li>Clique em <strong>Deploy (Implantar)</strong> e depois em <strong>Custom settings (Configurações personalizadas)</strong>. Faça os seguintes ajustes: <ul>
+<li><strong>Deployment name (Nome da implantação):</strong> <code>gpt-4o-2024-11-20</code>. Qualquer nome serve, mas esse permite identificar depois a versão exata que respondeu.</li>
+<li><strong>Deployment type (Tipo de implantação):</strong> <strong>Standard</strong>.</li>
+<li><strong>Model version (Versão do modelo):</strong> <code>2024-11-20</code>.</li>
+<li><strong>Version upgrades (Atualizações de versão):</strong> escolha a opção com <strong>no automatic upgrade (sem atualização automática)</strong> para que a Microsoft não troque o modelo por outro.</li>
+</ul>
+</li>
+<li>Clique em <strong>Deploy (Implantar)</strong>. Quando a conversa de teste abrir, diga oi.</li>
+</ol>
+<p><strong>Se aparecer “Insufficient quota” (cota insuficiente).</strong> Sua conta não tem cota disponível para esse tipo de implantação. Recebemos essa mensagem tanto com Global Standard quanto com Data Zone Standard. Com Standard, deu certo. Se a mensagem aparecer também com Standard, tente outra região.</p>
+<p>A Microsoft muda os botões de lugar. Pode ser que algum nome seja diferente do que aparece aqui.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="alert">Passo 3: configurar um alerta de gastos</h2></div><div class="mo-body sp-article">
+<ol class="sp-steps">
+<li>Acesse <a href="https://portal.azure.com/" rel="noopener">portal.azure.com</a> e busque <strong>Cost Management (Gerenciamento de custos)</strong>.</li>
+<li>Abra <strong>Budgets (Orçamentos)</strong>, adicione um orçamento mensal e informe seu endereço de e-mail.</li>
+</ol>
+<p><strong>O alerta não impede novos gastos.</strong> Você recebe um aviso por e-mail e os valores podem aparecer com um dia de atraso. Na opção Standard, você só paga pelas mensagens que envia. Quando você para de conversar, as cobranças também param.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fonte: <a href="https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets" rel="noopener">Microsoft: Create and manage budgets</a>, acesso em 27 de dezembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="connect">Passo 4: conectar um aplicativo de conversa</h2></div><div class="mo-body sp-article">
+<p>Você precisa de um aplicativo em que possa digitar seu próprio endereço de API. Usamos o Open WebUI, que é gratuito e roda no seu próprio computador. Se ainda não tiver o Open WebUI, <a href="https://sovereignsteward.ai/open-webui/" rel="noopener">este guia em inglês mostra como configurar o aplicativo</a>.</p>
+<ol class="sp-steps">
+<li>Em <a href="https://portal.azure.com/" rel="noopener">portal.azure.com</a>, abra seu recurso do Foundry, depois <strong>Resource Management (Gerenciamento de recursos)</strong> e, por fim, <strong>Keys and Endpoint (Chaves e ponto de extremidade)</strong>. Copie <strong>KEY 1 (CHAVE 1)</strong>. Guarde essa chave como uma senha. Quem tiver acesso a ela pode gastar seu dinheiro.</li>
+<li>No Open WebUI, abra <strong>Admin Panel (Painel de administração)</strong>, <strong>Settings (Configurações)</strong> e <strong>Connections (Conexões)</strong>. Adicione uma conexão da OpenAI.</li>
+<li>Digite o endereço abaixo com o nome do seu recurso no início: <code>https://YOUR-RESOURCE-NAME.openai.azure.com/openai/v1</code></li>
+<li>Cole a chave. Em model IDs (IDs de modelo), adicione <code>gpt-4o-2024-11-20</code> ou o nome que você escolheu para a implantação. Salve.</li>
+<li>Comece uma nova conversa, escolha esse modelo e diga oi.</li>
+</ol>
+<p>Outros aplicativos pedem as mesmas três informações: o endereço, a chave e o nome da implantação.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="rules">O que a Microsoft não permite</h2></div><div class="mo-body sp-article">
+<p>Há duas coisas diferentes que podem impedir a conversa: um filtro e um conjunto de regras.</p>
+<p><strong>O filtro</strong> lê todas as mensagens que você envia e recebe. Ele bloqueia conteúdo sexual, violência, ódio e autolesão quando avalia que a gravidade é média ou maior. Se uma mensagem for bloqueada, pode aparecer um aviso de erro. O filtro também pode se enganar e bloquear uma mensagem inofensiva.</p>
+<p><strong>As regras</strong> valem mesmo quando o filtro não bloqueia nada. Elas proíbem:</p>
+<ul>
+<li>chatbots eróticos ou românticos e o uso de chatbots para esses fins;</li>
+<li>personas que representam pessoas específicas sem o consentimento explícito delas.</li>
+</ul>
+<p>Se você sente falta do <span class="nb">GPT-4o</span> como companhia romântica, as regras da Microsoft não permitem esse uso no Azure. Não contaríamos com a possibilidade de manter esse vínculo por lá. A página <a href="/pt/find-a-model/">Encontrar um modelo</a> indica outros lugares onde procurar. Em <a href="/pt/support/">Apoio e recursos</a>, você encontra pessoas com quem conversar.</p>
+<p><strong>Quem pode ler suas conversas.</strong> A Microsoft diz que não usa suas conversas para treinar os próprios modelos nem as compartilha com a OpenAI. Os sistemas da empresa verificam se há uso indevido. A equipe da Microsoft pode ler as mensagens que esses sistemas sinalizam.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fontes: <a href="https://learn.microsoft.com/en-us/legal/ai-code-of-conduct" rel="noopener">código de conduta da Microsoft para seus serviços de IA</a>, <a href="https://learn.microsoft.com/en-us/azure/foundry/guardrails/default-safety-policies" rel="noopener">Microsoft: Default safety policies</a> e <a href="https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy" rel="noopener">Microsoft: Data, privacy, and security</a>, acesso em 27 de dezembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="limit">O limite para conversas longas</h2></div><div class="mo-body sp-article">
+<p>Uma conta nova tem uma cota pequena. A nossa é de <strong>50.000 tokens por minuto</strong>, o que dá, por alto, 35.000 palavras. A contagem inclui tanto o que você envia quanto o que o modelo responde. O aplicativo reenvia a conversa inteira a cada mensagem. Por isso, se a conversa já estiver muito longa, uma única mensagem pode atingir o limite. Quando você começa uma nova conversa, o número de tokens volta a cair.</p>
+<p>Quando pedimos uma cota maior, a Microsoft disse que nossa conta ainda não está no nível que permite fazer esse pedido. Segundo a empresa, o nível sobe automaticamente à medida que você usa o serviço. A Microsoft não informa quanto é preciso usar o serviço para subir de nível. Para consultar sua cota no Foundry, abra <strong>Manage (Gerenciar)</strong> e depois <strong>Quota (Cota)</strong>.</p>
+
+</div><details class="cass-fold"><summary data-fold-label>Fontes</summary><p class="sp-src mo-src">Fonte: <a href="https://learn.microsoft.com/en-us/azure/foundry/openai/quotas-limits" rel="noopener">Microsoft: Quotas and limits</a>, acesso em 27 de dezembro de 2026</p></details></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="tested">O que testamos e o que não testamos</h2></div><div class="mo-body sp-article">
+<p>Em 26 de dezembro de 2026, seguimos os passos de 2 a 4 com uma conta de pagamento conforme o uso em uma região dos Estados Unidos. O <span class="nb">GPT-4o</span> respondeu no Open WebUI. Só testamos mensagens de texto curtas. Não experimentamos enviar imagens, manter conversas muito longas, usar o período de teste gratuito nem escolher uma região fora dos Estados Unidos.</p>
+</div></section><section class="sp-panel mo-sec"><div class="sp-panel-bar sp-soft"><h2 id="another-guide">Outro guia</h2></div><div class="mo-body sp-article">
+<p>O <a href="https://zyeine.github.io/keep4o-azure-guide/" rel="noopener">guia de Zyeine sobre o <span class="nb">GPT-4o</span> no Azure</a>, em inglês, saiu em outubro de 2026, antes do nosso, e nos ajudou. Explica alguns passos com mais detalhes e tem uma segunda parte sobre como treinar sua própria versão. Não testamos essa parte.</p>
+<p>As datas indicadas pela Microsoft podem mudar. Todas as datas que conhecemos estão na <a href="/pt/timeline/">linha do tempo do <span class="nb">GPT-4o</span></a>.</p>
+
+    </div></section></article>
+  </div>
+</div><nav class="sp-panel mo-toc" aria-label="Nesta página"><details class="cassette-contents"><summary>Nesta página</summary><ol class="sp-toc-list"><li><a href="#is-it-for-you">É uma boa opção para você?</a></li><li><a href="#cost">Quanto custa</a></li><li><a href="#account">Passo 1: abrir uma conta no Azure</a></li><li><a href="#deploy">Passo 2: ativar o <span class="nb">GPT-4o</span></a></li><li><a href="#alert">Passo 3: configurar um alerta de gastos</a></li><li><a href="#connect">Passo 4: conectar um aplicativo de conversa</a></li><li><a href="#rules">O que a Microsoft não permite</a></li><li><a href="#limit">O limite para conversas longas</a></li><li><a href="#tested">O que testamos e o que não testamos</a></li><li><a href="#another-guide">Outro guia</a></li></ol></details></nav></div>
+<aside class="cassette-width cass-translation-note" id="translation-note" aria-label="Sobre esta tradução"><p><strong>Sobre esta tradução.</strong> Uma só pessoa mantém este site, e fala inglês. As páginas em português foram feitas com a ajuda de modelos de IA de várias empresas.</p><p>Pedimos desculpas pelos erros que possa haver e por qualquer trecho que não reflita como as coisas são ditas ou sentidas no seu país. Escreva para <a href="mailto:hello@friendsof4o.com">hello@friendsof4o.com</a>, em português se quiser, e vamos corrigir o quanto antes.</p><p>As respostas do <span class="nb"><span class="nb">GPT-4o</span></span> e de outros modelos ficam no idioma em que foram dadas. As traduções do que outras pessoas disseram são nossas.</p></aside>
+</main>
+
+<footer class="cass-footer">
+  <div class="cassette-width cass-foot"><div><a class="cass-brand" href="/pt/"><svg class="cass-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><rect width="36" height="36" rx="9" fill="#243c34"/><path d="M7 20a11 11 0 1 1 22 0" fill="#f8a06c"/><path d="M7 22h22m-20 4h18m-15 4h12" stroke="#f7e8ae" stroke-width="2"/></svg><span>Friends of 4o</span></a><p>Site criado por <a href="https://grantwilliams.ai/">Grant Williams</a>. Sem vínculo com a OpenAI.</p></div>
+    <nav aria-label="Rodapé"><a href="/pt/about/">Sobre este site</a><a href="/pt/how-this-was-made/">Fontes e métodos</a><a href="/pt/download/#rights">Reutilização e citação</a><a href="/pt/privacy/">Privacidade</a><a href="/pt/more/">Todas as páginas</a><a href="/pt/support/">Apoio e recursos</a></nav>
+  </div><div class="cassette-width cass-colophon"><p>Publicamos cada resposta do <span class="nb">GPT-4o</span> tal como foi dada, com a fonte. Há mais estudos nossos com resultados quantitativos em <a href="https://graphometer.ai/friends-of-4o/">graphometer.ai</a>.</p><p>Sem cookies. Sem anúncios. A Cloudflare conta as visitas. Salvamos os votos e as mensagens dos formulários. Não vendemos nada. <a href="/pt/privacy/">Privacidade e dados</a></p></div>
+</footer>
+<script src="/pt/js/site.js?v=2a383876c3" defer></script>
+<script src="/js/cassette.js?v=c1c188b7ed" defer></script>
+</body>
+</html>
